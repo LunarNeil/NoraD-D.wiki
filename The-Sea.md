@@ -1,0 +1,7 @@
+The Great Sea, or the Middle Sea, describes the central non-oceanic body of water that divides the continents of the campaign setting. This allows a bridging of multiple culture and trade routes, and is hotly contested militarily as well. The sea is better behaved than the oceans as well.
+
+There are several islands in the middle sea, though these tectonic outcrops do not exist in the center of the sea. There is a lot of activity along the plates, which meet under the big island of Saccoria, as an upwelling along the southern edge that manifests as a line of old volcanoes, a central badlands, and good flat land on the sides.
+
+Other islands are the nearby island of Concallo (which forms the Green Sea with Saccoria and the southern principality (Espasso/Esprad) of main-land of Rovoulio/Rowdlaw to the north and the small series of islands just known as the Pearls, which are mostly white and sandy coral atolls to the south and east, on the far side of the tectonic plate.
+
+The Great Sea is home to a lot of small fish as well. It is not home to especially dangerous sea life, but on average it tends to have rougher weather than the nearby oceans, especially at seasonal shifts and near the borders with other bodies of water. The Green Sea and the Coral Sea are tame by comparison, though the Coral Sea is tragically full of dangerous outcrops that make it hard to travel unknown. In the warm months the sea heats up quite a bit and you get tremendous jellyfish blooms along with the normal dangerous urchins clusters.
