@@ -7,9 +7,17 @@ There are four major religions in the area of The Sea:
 * The Imperial Church is the faith of the Empire to the east, descended from a Pantheonic faith influenced by Shining Way theology and centered on the divine status of kings and conquerors. The Church venerates the Emperors and sustains them as demigods through this worship, supposedly. It is not an exclusive faith, but it is an organized state religion that suits the conquering Imperial people. The Empire conquers and contracts irregularly, leaving these churches behind in periods of decline.
 
 ## # Where can we go to buy standard equipment?
+The protagonist can buy equipment in the city, or get it from the barony.
+
 ## # Where can we go to get platemail custom fitted for this monster I just befriended?
+The capitol to the far south is the largest city on the island, with the largest availability of strange goods and services. If you needed a very odd item of modern manufacture, that's where you would go first.
+
 ## # Who is the mightiest wizard in the land?
+
+
 ## # Who is the greatest warrior in the land?
+
+
 ## # Who is the richest person in the land?
 ## # Where can we go to get some magical healing?
 ## # Where can we go to get cures for the following conditions: poison, disease, curse, level drain, lycanthropy, polymorph, alignment change, death, undeath?
