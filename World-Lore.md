@@ -1,7 +1,28 @@
 ## # What are the major points of interest?
+[[The World]]
+[[The Sea]]
+[[The Lands]]
+[[The Islands]]
+[[The Island]]
+[[The Kingdom]]
+[[The Baronies]]
+[[The Cities]]
+[[The Capitol]]
+[[The Barony]]
+[[The City]]
+[[The Estate]]
+[[The Keep]]
+
+
 City AA
 Capitol BB
 Barony CC
+Captain AA
+Emperor BB
+Champion
+Cannons
+Pikemen
+
 
 ## # What is the deal with my cleric's religion?
 There are four major religions in the area of The Sea:
