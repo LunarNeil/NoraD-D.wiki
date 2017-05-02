@@ -1,0 +1,13 @@
+The World is simply called the world, the lands, the mortal realm, or so forth. It is a planetoid of larger than Earthlike dimensions. There is a great deal of water on the planet's surface, several large continental bodies, and a great deal of human habitation--but the danger of the natural world hems in human populations and keeps a great deal of the world wild. It is relatively new geologically--younger than Earth, and more tumultuous. There is one sun and three small moons. The sun is an average yellow star.
+
+The first moon is a normal dust and ice moon that orbits relatively frequently and close, providing stability and night brightness due to the fact it has absorbed so many celestial impacts. It is brighter than our moon, due to the ice content, and it more like Ceres than Luna.
+
+The second and third moons are smaller and orbit more distantly, with a weaker but noticeable impact upon tides. One is a reddish methane moon like Sedna that orbits at a more irregular period, and the other is a yellowish sulphuric moon like Io. Their orbits are elliptical and can be thought of as captured dwarf planets that cause some perceptible wobble in the planetary system, and other small planets make appearances in-system to further confuse primitive astronomy.
+
+The various faiths have different perceptions of the world and it's systems, but all follow a relatively similar understanding of these as great creator spirits, with the sun as mother, the Sky as the father, and the moons and stars as sons as daughters. The moons are often considered male, and the other planets (flying stars) as female.
+
+There are some specific differences
+
+* The Pantheon of Divines believes these to be creator spirits--great beings that live apart from the world, but had some hand in it. The creator spirits are like other nature spirits, but there's no reason to worship them, as they have no interaction with you. The seasons are seen as a cycle of overtly feminine rebirth, shared by all the spirits, according to their own times.
+
+* The Imperial Church and the Shining Way both believe in the divinity of the sun in a more literal manner. The Shining Way thinks the sun is a watchful god that surveys the lands and brings warmth, love, and life in a literal way. It has ethical demands of the people, and can be vindictive in control over heat and weather. The seasons are viewed through this lens as periods of blessing and then of sacrifice and reflection. This sun desires observance and delivers obscure wisdom, and those who live according to its precepts have the opportunity for divine advancement. The Imperial Church shares a very similar understanding, but with the sun as benevolent mother and protector of their avatars of the realms.
