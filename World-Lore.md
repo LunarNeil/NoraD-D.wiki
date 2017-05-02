@@ -2,8 +2,6 @@
 * [[The World]]
 * [[The Sea]]
 * [[The Lands]]
-* [[The Islands]]
-* [[The Island]]
 * [[The Kingdom]]
 * [[The Baronies]]
 * [[The Cities]]
