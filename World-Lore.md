@@ -3,7 +3,6 @@
 * [[The Sea]]
 * [[The Lands]]
 * [[The Kingdom]]
-* [[The Baronies]]
 * [[The Cities]]
 * [[The Capitol]]
 * [[The Barony]]
