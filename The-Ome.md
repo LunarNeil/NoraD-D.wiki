@@ -14,7 +14,7 @@ Ome are not aggressive, but are territorial and unpredictable, and can be driven
 
 ### Attributes
 * Size:	Small	
-* Type:	Humanoid (Kobold)	
+* Type:	Humanoid (Ome)	
 * Alignment:	Neutral Evil	
 * AC:	12	
 * HP:	5 (2d6-2)	
