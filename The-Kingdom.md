@@ -7,6 +7,10 @@ The King of Saccoria is Reggio Gustaf Azumo, and The Queen is Regina Paola Appa.
 
 Each principality is ruled by the "princes" which are heads of the four families. King Azumo's family rules the Liglio Principality and his Queen's family (The Appas) rules Casseta Principality. These princes delegate a lot of the administrative duties (raising and delivering of taxes, etc) to the barons, who are the lowest "entitled class" of the island.
 
-Manetola Principality is ruled by the Obino family, who are represented by Princessa Livia Obino and her two adult children, Zoesepa Obino and Caius Obino.
+## Politics
+The Kingdom is well in-hand by the four families, and court intrigues are few. The day to day struggles of existence are enough for the barons, who are spread such that they can administrate lands but not survive independently. These barons, while established, are not ancient families. While no baron has been replaced or disposessed of their lands in living memory, it is not forgotten that the Princes can divide their lands as they see fit.
 
-The Barony of Egleno lies at the north-western tip of Saccoria, on rich grounds for coral harvesting and near the good-sized city of Corso. It is not a frequent target by pirates, but the north-western region of the island has treacherous terrain that makes it hard to patrol and easy to allow ships to make landfall. It is also along a north-south corridor that provides good targets for piracy.
+The Principalities were similarly divided to grant equal wealth to each great family, though it is clear that the capitol city of Orgliano is the greatest jewel of the island. These days there are greater tensions between the principalities, as trade to the north AND south has faltered, increasing the power of the islands by comparison, and the Empire to the east is an untrustworthy neighbor. Some imagine stomping out the Redsail pirates to the south, or to the north to the nearby island Concalla, with imperial ambitions.
+
+## Monstrous Ecology
+Saccoria is an island 
