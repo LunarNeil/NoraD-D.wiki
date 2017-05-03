@@ -12,33 +12,26 @@ Ome are not aggressive, but are territorial and unpredictable, and can be driven
 * or
 * Spear: Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage or 5 (1d8 + 1) piercing damage if used with two hands to make a melee Attack.
 
-Attributes
-
-Size	Small	
-Type	Humanoid (Kobold)	
-Alignment	Lawful Evil	
-AC	12	
-HP	5 (2d6-2)	
-Speed	30 ft.	
-STR	7	
-DEX	15	
-CON	9	
-INT	8	
-WIS	7	
-CHA	8	
-Senses	Darkvision 60 Ft.	
-Passive Perception	8	
-Languages	Common, Draconic	
-Challenge Rating	1/8	
-Roll 0	
-1d20 + 3
-1d6+1	
-Roll 1	
-1d20 + 4
-1d4+2
+#### Attributes
+* Size:	Small	
+* Type:	Humanoid (Kobold)	
+* Alignment:	Neutral Evil	
+* AC:	12	
+* HP:	5 (2d6-2)	
+* Speed	30 ft., burrow 10 ft.
+* STR:	7	
+* DEX:	15	
+* CON:	9	
+* INT:	6	
+* WIS:	12	
+* CHA:	5	
+* Senses: Darkvision 60 Ft.	
+* Passive Perception:	8	
+* Languages:	Skree
+* Challenge Rating:	1/8	
 
 ## Monster Lore
-They are not aggressive, but they can be territorial, especially during the summer mating season. It is easy for travelers or homesteaders blunder across a warren and provoke a defensive response from the Ome living there. Furthermore, it can be difficult to predict the numbers of Ome in a burrow, or where the defenders would strike from, or even if the burrow is connected to a warren of other Ome that will rise to defense. The distributed nature of Ome burrows, with multiple disguised entrances and exits, bolt holes, vents, and guard posts. Ome have excellent night senses, and the claustrophobic burrows can be a nightmare to enter. Fire is often used to combat Om burrows.
+Ome are not aggressive, but they can be territorial, especially during the summer mating season. It is easy for travelers or homesteaders blunder across a warren and provoke a defensive response from the Ome living there. Furthermore, it can be difficult to predict the numbers of Ome in a burrow, or where the defenders would strike from, or even if the burrow is connected to a warren of other Ome that will rise to defense. The distributed nature of Ome burrows, with multiple disguised entrances and exits, bolt holes, vents, and guard posts. Ome have excellent night senses, and the claustrophobic burrows can be a nightmare to enter. Fire is often used to combat Om burrows.
 
 They are intelligent, but not intellectual. They are belligerent, but risk averse, which makes them not a dangerous indigenous population. They do become more dangerous once they lose their fear of humans, a situation which reinforces a terrible cultural animosity. They have no language, but do create symbols as literal representations and do posses a number of barking vocalizations for communicating at distance. Like all intelligent creatures they do possess the foundations of culture, but the harshness of their society and the weakness of their intellectual life prevents it from resembling much beside monster cultism. Particularly they venerate powerful local monsters as patrons, beasts as spiritual sacrifices, and a particularly popular strain of cargo-cult worship of the bull-horned [[Wild Gods]].
 
