@@ -3,7 +3,7 @@ The Ome or the Silent People are the original monstrous people of the island, ha
 ## Stats
 Ome are not aggressive, but are territorial and unpredictable, and can be driven to violence by desperation.
 
-#### Traits
+### Traits
 * Keen Smell. The ome has advantage on Wisdom (Perception) checks that rely on smell.
 * Pack Tactics. The ome has advantage on an Attack roll against a creature if at least one of the rat’s allies is within 5 feet of the creature and the ally isn’t Incapacitated.
 
