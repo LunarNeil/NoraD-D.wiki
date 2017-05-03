@@ -1,0 +1,3 @@
+Manetola Principality is ruled by the Obino family, who are represented by Princessa Livia Obino and her two adult children, Zoesepa Obino and Caius Obino.
+
+The Barony of Egleno lies at the north-western tip of Saccoria, on rich grounds for coral harvesting and near the good-sized city of Corso. It is not a frequent target by pirates, but the north-western region of the island has treacherous terrain that makes it hard to patrol and easy to allow ships to make landfall. It is also along a north-south corridor that provides good targets for piracy.
