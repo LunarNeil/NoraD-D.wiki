@@ -13,15 +13,10 @@ The Kingdom is well in-hand by the four families, and court intrigues are few. T
 The Principalities were similarly divided to grant equal wealth to each great family, though it is clear that the capitol city of Orgliano is the greatest jewel of the island. These days there are greater tensions between the principalities, as trade to the north AND south has faltered, increasing the power of the islands by comparison, and the Empire to the east is an untrustworthy neighbor. Some imagine stomping out the Redsail pirates to the south, or to the north to the nearby island Concalla, with imperial ambitions.
 
 ## Monstrous Ecology
-Saccoria is an island home to a great number of beasts, a diverse population of spirits, and an ancient race of monsters that has retreated below ground and into the inhospitable interior. During the blistering summer months the island is most alive with monstrous ecology, and during the winter the human population thrives as both natural and supernatural creatures rest and recede. Here are some you have to know:
+Saccoria is an island home to a great number of beasts and a diverse population of spirits. During the blistering summer months the island is most alive with monstrous ecology, and during the winter the human population thrives as both natural and supernatural creatures rest and recede. Only a few of these monsters are important enough to shake up regional politics, however. Here are the ones that you have to know:
 
-#### Spirits
-
-#### Beasts
-
-#### Monsters
 * [[The Ome]] or the Silent People are an ever-present monstrous people endemic to the island, similar to a kind of goblin. Territorial but nor organized, or even very social, the Ome generally pose no threat to human settlements. Travelers and homesteaders rightly them however, as they are thieves and livestock butchers who can, once they lose their fear, treat humans as an opposing tribe to be pushed out.
 
 * [[The Drullo]] or the Giants are a population of nocturnal, wooly stone troll native to the interior. The Giants prefer to live in rocky ravines, murky grottos, or caves, where they grow to tremendous size over their long lifespans. They are solitary, intelligent, opportunistic hunters of large game, and powerful users of blood magic. Tombs to the giants, filled with giant's bones, can be found in the desolate peaks of mountains. Long ago, the Drullo were captured and forced to perform magic at the behest of humans, a point of some contention to this day.
 
-* [[The Igani]] or the Wild Gods are a mysterious number of similar creatures with different habits. They are bull or ram-horned beast men, seemingly intelligent, who watch over the wild sheep and game of the wilds. They warn them away from hunters, or playfully disturb travelers. But an Igano has been reportedly chained into the sea, and once a year slips his chains to cause havoc and drown swimmers.
+* [[The Erchitu]] or the Wild Gods are a mysterious number of similar creatures with different habits. They are bull or ram-horned beast men, seemingly intelligent, who watch over the wild sheep and game of the wilds. They warn them away from hunters, or playfully disturb travelers. But Erchitu also appear in cities, bellowing as a dire warning to the inhabitants within, or reportedly chained into the sea, and once a year slips his chains to cause havoc and drown swimmers.
