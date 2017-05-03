@@ -3,7 +3,7 @@
 * [[The Sea]], known as The Great Sea or The Middle Sea.
 * [[The Lands]] surrounding The Great Sea.
 * [[The Kingdom]] of Saccoria.
-* [[The Barony]] of Manetola.
+* [[The Barony]] of Egleno.
 * [[The City]] of Corso.
 * [[The Estate]]
 
