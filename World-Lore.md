@@ -6,8 +6,6 @@
 * [[The Barony]] of Manetola.
 * [[The City]] of Corso.
 * [[The Estate]]
-* [[The Keep]]
-
 
 City AA
 Capitol BB
