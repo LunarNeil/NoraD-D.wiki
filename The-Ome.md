@@ -1,17 +1,16 @@
 The Ome or the Silent People are the original monstrous people of the island, having appearances similar to a humanoid hare, otter, or weasel. They get their name from their habit of moving silently and wordlessly. Aside from some sparse barking vocalizations, loud piercing screams, and the thumping of their legs, they make extremely little noise.
 
 ## Stats
-Ome are not aggressive, but can be driven to violence by desperation, and are unpredictable to the extreme.
+Ome are not aggressive, but are territorial and unpredictable, and can be driven to violence by desperation.
 
 #### Traits
-* Sunlight Sensitivity: While in sunlight, the kobold has disadvantage on Attack rolls, as well as on Wisdom (Perception) checks that rely on sight.
-* Pack Tactics: The kobold has advantage on an Attack roll against a creature if at least one of the kobold's allies is within 5 ft. of the creature and the ally isn't Incapacitated.
+* Keen Smell. The ome has advantage on Wisdom (Perception) checks that rely on smell.
+* Pack Tactics. The ome has advantage on an Attack roll against a creature if at least one of the rat’s allies is within 5 feet of the creature and the ally isn’t Incapacitated.
 
 #### Actions
-
-Dagger: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.
-
-Sling: Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 4 (1d4 + 2) bludgeoning damage.
+* Bite: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage.
+* or
+* Spear: Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage or 5 (1d8 + 1) piercing damage if used with two hands to make a melee Attack.
 
 Attributes
 
@@ -32,8 +31,8 @@ Passive Perception	8
 Languages	Common, Draconic	
 Challenge Rating	1/8	
 Roll 0	
-1d20 + 4
-1d4+2	
+1d20 + 3
+1d6+1	
 Roll 1	
 1d20 + 4
 1d4+2
