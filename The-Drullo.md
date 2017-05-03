@@ -32,7 +32,7 @@ Drullo are patient and opportunistic hunters, and they will strike at opponents 
 * Senses:	Darkvision 60 Ft.	
 * Passive Perception:	14	
 * Skills:	Athletics +12, Perception +4	
-* Languages:	Drul	
+* Languages:	Common, Drul	
 * Challenge Rating:	7
 
 ## Monster Lore
