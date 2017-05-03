@@ -1,10 +1,10 @@
 ## # What are the major points of interest?
-* [[The World]]
-* [[The Sea]]
-* [[The Lands]]
-* [[The Kingdom]]
-* [[The Barony]]
-* [[The City]]
+* [[The World]] of adventure, known as the realms.
+* [[The Sea]], known as The Great Sea or The Middle Sea.
+* [[The Lands]] surrounding The Great Sea.
+* [[The Kingdom]] of Saccoria.
+* [[The Barony]] of Manetola.
+* [[The City]] of Corso.
 * [[The Estate]]
 * [[The Keep]]
 
