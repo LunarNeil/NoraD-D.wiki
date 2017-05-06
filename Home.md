@@ -14,6 +14,8 @@ The primary campaign setting is the Middle Sea (or the Great Sea as it is called
 
 This is a sandbox setting, but it's for a party of one--my wife--and I'm pretty sure she'll hang around the people and places she cares about. That's fine, there's a ton to do in the Middle Sea. Obviously this is a personal project, and a work in process, so I'm not planning on publishing it or doing anything except sharing while I plot out the interesting things for the campaign to do.
 
+## Table of Contents
+
 * [[World Lore]]
 * [[Campaign Diary]]
 * [[Character Sheets]]
