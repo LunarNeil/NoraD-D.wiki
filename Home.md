@@ -1,6 +1,6 @@
 Hi Reddit! Welcome to the NoraD&D wiki!
 
-##Setting Premise##
+## Setting Premise
 
 Renaissance-era world of adventure set around a great Middle Sea between several major powers. The realms seem ready to embrace a new age of order and reason, but history is long, and old ghosts sleep but softly.
 
