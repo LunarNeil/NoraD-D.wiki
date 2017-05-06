@@ -1,6 +1,7 @@
 Hi Reddit! Welcome to the NoraD&D wiki!
 
 ##Setting Premise##
+
 Renaissance-era world of adventure set around a great Middle Sea between several major powers. The realms seem ready to embrace a new age of order and reason, but history is long, and old ghosts sleep but softly.
 
 The realms as an adventuring environment are run according to Fairy-tale rules of magic and fate, which favors a monstrous ecology that reflects the "world of spirits" that arises from an animist understanding of the realms. Little spirits inhabit all things, and great spirits are touched by the things around them. Religious opinions differ, but this is how magical currency moves through the realms.
