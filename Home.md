@@ -17,6 +17,7 @@ This is a sandbox setting, but it's for a party of one--my wife--and I'm pretty 
 ## Table of Contents
 
 * [[World Lore]]
+* [[Game Resource: Campagign Plotter]]
 * [[Campaign Diary]]
 * [[Character Sheets]]
 * [[Future Seeds]]
