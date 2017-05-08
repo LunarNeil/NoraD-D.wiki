@@ -1,0 +1,4 @@
+[[The Tragic Arc]]
+Start at the end by creating the central villain's moment of tragic revelation. This is a point in the story where the villain realizes is confronted with the truth that their desires and methods are destructive to their own needs, but is incapable of turning away from the path they have set out. This usually comes close to their victory or defeat, but it gives the ending additional weight.
+
+Note that not all antagonists and opponents are villains. The villain, in this structure, is special because their tragic motivates the downfall of the world. These are intelligent instigators capable of complex plots and learning from their mistakes. This makes them flexible opponents to motivate the forces of the plot, and allows us to examine the complexity of their motivations in a way that gives the whole structure greater dramatic weight.
