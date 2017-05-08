@@ -1,4 +1,4 @@
-Hi Reddit! Welcome to the NoraD&D wiki!
+Welcome to the NoraD&D wiki!
 
 ## Setting Premise
 
