@@ -1,9 +1,9 @@
 Welcome to the NoraD&D wiki!
 
-## Setting Message
+# Setting Meanings
 Life is fleeting, civilization is ever-changing and inherently temporary. We are all connected. From dust, to dust, but not without meaning and merit. Fighting over Castles in the sand is less important, permanent, and changing than love, creation, and storytelling.
 
-### Setting Foundation
+### Origin
 The world is a grand machine capable of simulating the physical shape of any conceivable shape or environment, run by a vast intelligence and powered by a tiny star deep within the core. This intelligence is called Io. The nano-fog and robo-dust are so numerous that they form a sphere around the computronium core. The intelligence, after some long period of disuse, became intelligent and curious. Discovering life, it brought several examples to the sandbox, to play the benevolent host and live in childlike wonder and contentment.
 
 ## The First Age
