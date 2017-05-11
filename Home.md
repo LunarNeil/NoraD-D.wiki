@@ -1,10 +1,10 @@
 Welcome to the NoraD&D wiki!
 
-# Setting Meanings
-Life is fleeting, civilization is ever-changing and inherently temporary. We are all connected. From dust, to dust, but not without meaning and merit. Fighting over Castles in the sand is less important, permanent, and changing than love, creation, and storytelling.
-
-### Origin
+## The Time Before
 The world is a grand machine capable of simulating the physical shape of any conceivable shape or environment, run by a vast intelligence and powered by a tiny star deep within the core. This intelligence is called Io. The nano-fog and robo-dust are so numerous that they form a sphere around the computronium core. The intelligence, after some long period of disuse, became intelligent and curious. Discovering life, it brought several examples to the sandbox, to play the benevolent host and live in childlike wonder and contentment.
+
+#### Messages and Meanings
+The premise of the setting should help to push the following: Life is fleeting, civilization is ever-changing and inherently temporary. We are all connected. From dust, to dust, but not without meaning and merit. Fighting over Castles in the sand is less important, permanent, and changing than love, creation, and storytelling.
 
 ## The First Age
 The successes and failures of this initial phase of exploration are shoe-boxed, at this time, for the benefit of Gamemasters and Campaigns. This is the age between the awakening of Io and the arrival of intelligent creatures. When starting up the setting, determine the following parameters:
@@ -16,7 +16,7 @@ The successes and failures of this initial phase of exploration are shoe-boxed, 
 Io will practice this stewardship and improve the longer it has to learn, and more complex life-forms will take it longer to understand. Populate your interpretation of the world with the menagerie you imagine Io encountered and the biomes you believe it sought to preserve.
 
 ## The Second Age
-
+Eventually, intelligent life was discovered.
 
 
 Renaissance-era world of adventure set around a great Middle Sea between several major powers. The realms seem ready to embrace a new age of order and reason, but history is long, and old ghosts sleep but softly.
