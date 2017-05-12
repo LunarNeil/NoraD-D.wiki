@@ -7,16 +7,24 @@ The world is a grand machine capable of simulating the physical shape of any con
 The premise of the setting should help to push the following: Life is fleeting, civilization is ever-changing and inherently temporary. We are all connected. From dust, to dust, but not without meaning and merit. Fighting over Castles in the sand is less important, permanent, and changing than love, creation, and storytelling.
 
 ## The First Age
-The successes and failures of this initial phase of exploration are shoe-boxed, at this time, for the benefit of Gamemasters and Campaigns. This is the age between the awakening of Io and the arrival of intelligent creatures. When starting up the setting, determine the following parameters:
+In the time between the Awakening and the Age of Men, came the First Age, often thought of as a mytical (and fictional) Age of Green (the Green Time) when the world flourished as a garden paradise. In reality, it was a period of clumsy experimentation by Io, ending when humanity was encountered and a new phase of development began. The successes and failures of the first era are shoe-boxed for the benefit of Gamemasters and Campaigns. When starting up the setting you get to imagine how well this went, and determine the following parameters:
 
 * Did Io learn a way to travel and investigate these worlds? If it did, it may spent eons doing this before recreating them on itself, to limited success, and learning to improve. If it could not travel, it would have learned by trial and error how to create sustaining environments, with many tragic failures.
-* Did Io encounter intelligent life first or last? If Io encounters intelligent life first, the first environments it creates would be made to suit them, in an otherwise vast desolation. If it encountered simple life several times, the world may be spotted with successful and beloved biomes.
-* Did Io have the ability to transport large environments at once, or just small pieces? The planet could not support life naturally, so if Io can only transport small environments, it will create smaller bottle worlds than if it is capable of transporting significant masses at once.
+* Did Io have the ability to transport large environments at once, or just small pieces? If it can only transport small amounts, then many of the created biomes are also likely to be small "zoo" habitats rather than landscapes.
+* Did Io encourage biomes that gave life a chance to spread on it's own, or were these habitats carefully tended by design or necessity? Environments that spread on their own imply an Io that managed to master the necessary parameters for life.
+* Did Io encounter a form of intelligent during the first age or was humanity the first civilizing intelligence it encountered? This is an extremely important question. If any intelligent life were encountered, did any of it survive to meet humanity, or did it expire (or leave) in the time before humanity appeared?
 
-Io will practice this stewardship and improve the longer it has to learn, and more complex life-forms will take it longer to understand. Populate your interpretation of the world with the menagerie you imagine Io encountered and the biomes you believe it sought to preserve.
+Try to imagine what the first intelligent creatures thought when they were brought to the sandbox. Populate your interpretation of the world with the menagerie you imagine Io encountered and the biomes you believe it sought to preserve.
+
+Eventually, an advanced intelligence will be discovered. Humanity. Thus ends the First Age.
 
 ## The Second Age
-Eventually, intelligent life was discovered.
+The nature of this meeting is open to wide interpretation, depending upon the number of humans you want to include in the known universe of Io, the ways that Io can explore worlds beyond itself, and the experience that Io has had with intelligent life before that point.
+
+Though, regardless of the parameters of the meeting, first contact is peaceful, but tentative. Io is not colonized or conquered, at least not in any meaningful way, and Io remains all but guile-less. It us humanity that has more to fear, and begins a cautious but mutual cultural and intellectual exchange with the planet-sized artificial intelligence.
+
+
+## The Third Age
 
 
 Renaissance-era world of adventure set around a great Middle Sea between several major powers. The realms seem ready to embrace a new age of order and reason, but history is long, and old ghosts sleep but softly.
