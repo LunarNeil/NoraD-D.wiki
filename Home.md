@@ -43,6 +43,7 @@ This is a sandbox setting, but it's for a party of one--my wife--and I'm pretty 
 
 * [[World Lore]]
 * [[Game Resource: Campaign Plotter]]
+* [[Sequence]]
 * [[Campaign Diary]]
 * [[Character Sheets]]
 * [[Future Seeds]]
