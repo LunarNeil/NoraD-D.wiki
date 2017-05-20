@@ -18,31 +18,51 @@ Someone is beaten to death right in the middle of the busiest street of the bigg
 
 Not long after, several more bodies turn up, murdered in precise fashion at the docks. Shortly after, the magistrate ends investigation and warns the PC off of examining any further. This is because the Crows have discovered what was going on, killed some of the rogue Crows in a confrontation with them and agents of Murgo, and have told the constabulary to leave it alone and that the bloodshed is probably mostly over. Murgo has de-docked for the time being and it seems like everything has settled down.
 
-However, one of the people in the crowd near the murdered man was a Raven as well, and understood the cryptic clue to be a literal roadmap to the location of a powerful relic. Other Ravens, once they hear the clue, would also understand how to get to there.
+What happened is this: an outside agent of the Empire came to disrupt the Republic in their search for powerful artifacts related to the Crucible. Bits of history, legend, and rumor suggested that these were located inland and to look for a temple complex in the rough terrain that had never been conquered since the time of the old Solar Imperium. Saccoria is a neutral party, but neither side could risk informing the nation of what was being looked for and having it fall into Saccorian hands. So instead, the Republic had retained Murgo's thuggish syndicate of pirates, bandits, and crooked barons for heavy lifting and to hide their efforts, and payoffs, as simple smuggling and banditry. Meanwhile, the Empire had contracted a band of rogue Crows and Ravens to infiltrate Murgo's operation and sabotage it, steal an artifact, and expose the connection between the Republic and Murgo without revealing the nature of their intentions.
 
-Clues will eventually fall into the PC's grasp as Murgo sends its agents to help the PC and lead them to the location of this interesting treasure. When this happens, another big confrontation will occur, leading to more of the subtle war between the Evening Chorus, Murgo's goons, and the outside agent (the third man) that started this all off.
+However, Murgo's plan was to pit both the Empire and Republic forces against themselves and to help usher in new age of chaos. Murgo needed the mission to become a bloodbath that would alert the Saccorians to two-sided treachery, reveal the artifacts, and have both external factions fail and lose their forces. To do this, Murgo reached out to a cowardly Crow on the team and flipped him--essentially convincing the Raven to stay true to his real allies and to covertly subvert the mission of the rogue Crows--and pointed him in the direction of information that would reveal the aims of the Republic agents and the Imperial spies that hired the Crow team. The coward basically has two options--go ahead with the objective and be revealed later as a traitor and implicate the rest of the Ravens, or inform on them and turn both sets of rogue Saccorian criminals against each other.
 
-Introductory Session: I'll have mentioned the theme/location et cetera of the campaign before hand so a little bit of time will be spent checking sheets as people should have had time to build one and I have a light hearted session whilst people explore the locale or how being X instead of Shadowrunners feels.
-Plot Mission I: This run will lay some of the groundwork for the rest of the campaign. One of the many elements displayed will have some connection to my planned over-arching storyline. Something for people to look back on and go oooh! Also since it always happens it gets the team gossiping and theorising about various things they see.
-Explore fun aspect of Theme/Location: This is the run where if they are Yakuza they'll be shaking down local gangs or if they are in the Caribbean they'll have a boat chase with the law whilst trying to move a lot of black tar heroine.
-Faction Mission: I'll offer them a list of jobs going about and they can sign on for one. They aren't given much in the way of details until they sign on proper. This helps introduce Faction X and also gives the players some time to decide on how they feel about Faction X.
-Personal Arc: Choose whoevers been the longest without one and use their contacts/backstory to dig up a run to scratch at the surface of the character.
-Plot Mission II: Depending on how the winds are blowing I'll introduce another facet of the campaign and set the tone. If HMVV is going to be the kicker this is the day they raid that Feral Ghoul Warren. With my Caribbean Campaign I had them rescue their fixer from some Naval types.
-Personal Arc II, Location/Theme Mission II and Faction Mission II in no particular order.
-Dark Mission: Whilst the Shadowrun setting can be a generally dark place, sometimes it's worth having a notably dark session to put some perspective on things and make the runners do something decent for a change. To be used sparingly, otherwise it loses it's affect.
-Plot Mission III: This is where I introduce the Minor Bad. Whilst not the head honcho he will be the proverbial thorn in the teams side and will get a lot more face time. I'll also leave some more tangental evidence on the major plot, but the players should still be in the dark about the real stakes for a while.
+This goes pear-shaped for everyone it turns out that the Crows had contracted with a Raven to help with the infiltration and that plans had been stolen from the archives. This was not part of the plan, and the Raven's information disrupts what Murgo's team knew, and allowed the Raven to nick the item without anyone noticing. Murgo had not planned for this, and it puts him in a major bind. Furthermore, the expected bloodbath fails to pay off as Murgo's corrupt baron wimps out and reserves most of his personal thugs to defend himself, allowing the Crows to decimate the Syndicate forces on their way out--two escape, and one surrenders. Murgo undocks with the Crow and awaits the big implosion, but the two escapees catch up with the Raven and beat him to death in the town square before being tracked down by the other Crows and assassinated themselves. That breaks the plan in half, until the PC gets involved and is aided by Murgo's agents. But the PC is also following the trail left by the Raven and it is leading them to places Murgo, the Empire, and the Republic did not predict.
+
+Introductory Session: Getting to know the city. Introductions to the role, some light-hearted mystery investigations, and an introduction to some of the gentler strata of the criminal underworld.
+
+Plot Mission I: This run will lay some of the groundwork for the rest of the campaign. The meeting between the Raven and the PC goes sideways and now there's a big mystery involved. The mission should be a success when the PC saves the fence from being implicated in the murder, by discovering hints about the Ravens and Crows, and determines that it was the shadowrunner team of Crows who murdered the Raven. This sets off a chain of events leading to the murder of the rogue Crows.
+
+Explore fun aspect of Theme/Location: Boat chase versus some pirates running a smuggling operation.
+
+Faction Mission: The magistrate will offer them a list of jobs going about and they can sign on for one. They aren't given much in the way of details until they sign on proper. This helps introduce the law enforcement and also gives the players some time to decide on how they feel about the way the local government operates. Basically small quests to solve problems on behalf of the people.
+
+Personal Arc: Something related to family which also dovetails into going back to the spring spirit to reconnect a bit with the land. Compassion is the solution here.
+
+Plot Mission II: More Crows are dead and the magistrate says that line of inquiry is over. The fence is now willing to share more information, and backstory on the murdered Raven is investigated by going to his home and learning more about the mysterious organization.
+
+Personal Arc II, Location/Theme Mission II and Faction Mission II in no particular order. Some missions will need to be made on behalf of the underworld before they'll share much.
+
+Dark Mission: Whilst the Shadowrun setting can be a generally dark place, sometimes it's worth having a notably dark session to put some perspective on things and make the runners do something decent for a change. To be used sparingly, otherwise it loses it's affect. This could be blood magic in the interior, which is something the Rooks would approve of.
+
+Plot Mission III: This is where I introduce the Minor Bad. Whilst not the head honcho he will be the proverbial thorn in the teams side and will get a lot more face time. I'll also leave some more tangential evidence on the major plot, but the players should still be in the dark about the real stakes for a while.
+
 Personal Mission III, IV, Faction Mission III, Theme Location Mission III: Once again in no particular order.
 After this the pace will start to quicken, plot missions will become increasingly common.
+
 Plot Mission IV: The Incentive, this is where I lay the stones to make the team want to be the ones who go directly up against my big bad. Dangle rewards, kill an NPC, destroy some gear, threaten their livelihoods or make it a save the world situation. By this time in the campaign you should have a good idea of motives.
+
 Tying the Personal Arcs I: I like to get the personal arcs intertwined a little because it helps join the team in a few ways that they weren't previously.
+
 Whatever way the wind blows: Pick a mission type you feel your players are appreciating more and pursue that for a session. Remember the goal is to have fun, so if it seems like people are having fun exploring one aspect let them do so.
+
 Plot Mission V: The Reckoning, this is when I set shit to hit the fan. Team should get hurt a little but also do a little damage themselves.
 Where-ever the Windblows II
+
 Plot VI: The Reveal, most of the antagonists plans are laid out for all to see. Also give them something deal with to make the plan fail, however it'll be incredibly dangerous so they'll need to prepare.
 Tying the Personal Arcs II: This is typical the conclusion of the tying of the personal arcs.
+
 Plot Mission VII/VIII: Setting up the pieces. This is where I have the runners do something or set something up so they'll have a snowballs chance in hell to pull this off.
+
 The Silence before the Storm: A light hearted mission where I'll explore one thing or another before everything goes south.
+
 Plot Mission IX: But wait! Something will happen, it will be invariably bad and unplanned for. This entire session will be sorting it out or compensating for it.
+
 Plot Mission X: THE FINAL SHOWDOWN! Everything will be resolved and the runners will either be victorious or broken. Depending on how I feel about the campaign I may let them bask in the glory, show them it was just the tip of the iceberg or give them something vaguely ominous to ponder on.
 
 
