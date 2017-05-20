@@ -32,18 +32,18 @@ Explore fun aspect of Theme/Location: Boat chase versus some pirates running a s
 
 Faction Mission: The magistrate will offer them a list of jobs going about and they can sign on for one. They aren't given much in the way of details until they sign on proper. This helps introduce the law enforcement and also gives the players some time to decide on how they feel about the way the local government operates. Basically small quests to solve problems on behalf of the people.
 
-Personal Arc: Something related to family which also dovetails into going back to the spring spirit to reconnect a bit with the land. Compassion is the solution here.
+Personal Arc: Something related to family which also dovetails into going back to the spring spirit to reconnect a bit with the land. Compassion is the solution here, and it's a pretty happy day.
 
 Plot Mission II: More Crows are dead and the magistrate says that line of inquiry is over. The fence is now willing to share more information, and backstory on the murdered Raven is investigated by going to his home and learning more about the mysterious organization.
 
 Personal Arc II, Location/Theme Mission II and Faction Mission II in no particular order. Some missions will need to be made on behalf of the underworld before they'll share much.
 
-Dark Mission: Whilst the Shadowrun setting can be a generally dark place, sometimes it's worth having a notably dark session to put some perspective on things and make the runners do something decent for a change. To be used sparingly, otherwise it loses it's affect. This could be blood magic in the interior, which is something the Rooks would approve of.
+Dark Mission: Whilst the Shadowrun setting can be a generally dark place, sometimes it's worth having a notably dark session to put some perspective on things and make the runners do something decent for a change. To be used sparingly, otherwise it loses it's effect. This could be blood magic in the interior, by the Ogre folks to power storms to drive out the encroaching humans, using captured townsfolk. This raises questions, but saves communities, which is something the Rooks would approve of.
 
-Plot Mission III: This is where I introduce the Minor Bad. Whilst not the head honcho he will be the proverbial thorn in the teams side and will get a lot more face time. I'll also leave some more tangential evidence on the major plot, but the players should still be in the dark about the real stakes for a while.
+Plot Mission III: This is where I introduce the Minor Bad. Whilst not the head honcho he will be the proverbial thorn in the teams side and will get a lot more face time. In this case it's the Bad Baron of the center principality and his connections to organized crime. He's on the outs with Murgo so he's in a delicate spot right now. I'll also leave some more tangential evidence on the major plot, but the players should still be in the dark about the real stakes for a while.
 
 Personal Mission III, IV, Faction Mission III, Theme Location Mission III: Once again in no particular order.
-After this the pace will start to quicken, plot missions will become increasingly common.
+After this the pace will start to quicken, plot missions will become increasingly common. It should become clear that the Baron is taking foreign money to prop up his position, possibly with plans to take on the Princes or the King as a traitorous puppet.
 
 Plot Mission IV: The Incentive, this is where I lay the stones to make the team want to be the ones who go directly up against my big bad. Dangle rewards, kill an NPC, destroy some gear, threaten their livelihoods or make it a save the world situation. By this time in the campaign you should have a good idea of motives.
 
@@ -52,18 +52,20 @@ Tying the Personal Arcs I: I like to get the personal arcs intertwined a little 
 Whatever way the wind blows: Pick a mission type you feel your players are appreciating more and pursue that for a session. Remember the goal is to have fun, so if it seems like people are having fun exploring one aspect let them do so.
 
 Plot Mission V: The Reckoning, this is when I set shit to hit the fan. Team should get hurt a little but also do a little damage themselves.
+
 Where-ever the Windblows II
 
-Plot VI: The Reveal, most of the antagonists plans are laid out for all to see. Also give them something deal with to make the plan fail, however it'll be incredibly dangerous so they'll need to prepare.
+Plot VI: The Reveal, most of the antagonists plans are laid out for all to see. Also give them something deal with to make the plan fail, however it'll be incredibly dangerous so they'll need to prepare. Here we have the big Invasion of Saccoria by the Republic. The heroes are captured, but they escape together.
+
 Tying the Personal Arcs II: This is typical the conclusion of the tying of the personal arcs.
 
-Plot Mission VII/VIII: Setting up the pieces. This is where I have the runners do something or set something up so they'll have a snowballs chance in hell to pull this off.
+Plot Mission VII/VIII: Setting up the pieces. This is where I have the runners do something or set something up so they'll have a snowballs chance in hell to pull this off. The heroes go and explore some of the other problems.
 
-The Silence before the Storm: A light hearted mission where I'll explore one thing or another before everything goes south.
+The Silence before the Storm: A light-hearted mission where the PC team gets to show they know what they're doing and actually be ready to go be big damn heroes. Maybe they recover an artifact without much problem from a puzzle dungeon. They end by resolving to head off to Pilen and follow up on an important lead.
 
-Plot Mission IX: But wait! Something will happen, it will be invariably bad and unplanned for. This entire session will be sorting it out or compensating for it.
+Plot Mission IX: But wait! Something will happen, it will be invariably bad and unplanned for. Pilen is discovered, the stakes go way up, and it's revealed the Empire is willing to bury Saccoria under the destructive sand and fog to eliminate the Crucible. Things are screwed up unless the heroes really go and stop things right now!
 
-Plot Mission X: THE FINAL SHOWDOWN! Everything will be resolved and the runners will either be victorious or broken. Depending on how I feel about the campaign I may let them bask in the glory, show them it was just the tip of the iceberg or give them something vaguely ominous to ponder on.
+Plot Mission X: THE FINAL SHOWDOWN! The battle between the big nations, the conquered Saccorians' lives hanging in the balance, the PC escapes, and the big win for compassion.
 
 
 
