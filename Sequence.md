@@ -12,6 +12,8 @@ Sir Alle sends word to the PC through whatever channels are appropriate, asking 
 
 The first job of the PCs will be to prove their personal innocence, which they do by investigating the friends, writing, and secretive life of Sir Alle. When the PCs start to learn more, with the help of a local theater producer close to Sir Alle, blame shifts to the producer, due to irregular financial transactions that suggest money problems and debts owed. The PCs have to hurry their investigation, discover that Sir Alle was actually a gentleman thief, the producer was an underworld fence, and round up clues in the works of Sir Alle and his correspondence that suggest it was not a simple robbery... but the planned assassination by a shadowy group identified as the Crows. People are cleared of suspicion, but at the cost of their reputations.
 
+From here, the PCs investigate the death of Sir Alle and are swept into the search for the mysterious artifact, between rival empires striving for ultimate power, and into the path of legend as forces that shape the world bear down on them.
+
 #### Mission Sequence: #### 
 
 Introductory Arc: Getting to know the city. Introductions to the mechanics of investigating, some light-hearted mysteries, and a gentle introduction to the social strata of the area. This may stretch on a little bit as the PCs do some missions and establish a good reputation and get attention of Sir Alle.
