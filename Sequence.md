@@ -18,6 +18,13 @@ From here, the PCs investigate the death of Sir Alle and are swept into the sear
 
 Introductory Arc: Getting to know the city. Introductions to the mechanics of investigating, some light-hearted mysteries, and a gentle introduction to the social strata of the area. This may stretch on a little bit as the PCs do some missions and establish a good reputation and get attention of Sir Alle.
 
+* [[Day One: Home and Hearth, or How to Get On The Road]]
+* [[Day Two: Sign of the Bandit, or How to Crack Skulls Gently]]
+* [[Day Three: Stab in the Dark, or How to Do Downtime and Recuperate]]
+* [[Day Four: Beasts of the Field, or How to Stop Monsters]]
+* [[Day Five: Marriage Plots, or How to Meddle Effectively]]
+* [[Day Six: Dirty Deeds, or How to Bust Rural Rum Smugglers]]
+
 Plot Mission I: This run will lay some of the groundwork for the rest of the campaign. Sir Alle sends word that they want to meet, but the meeting turns into a murder and suddenly a mystery is afoot. Who murdered Sir Alle? What was the item he was trying to deliver? What is up with the red gold found at his body? Where is the cryptic location alluded to in his poetic final words? The PCs are the first suspects, and the local Magistrate (basically just a judge with little police force, but a lot of sentencing power) is planning on moving forward with the charges, but just as they clear themselves the theater's money-man gets implicated by financial records that suggest the theater was having money problems and that Sir Alle had debts that the money-man was upset about. It is only by digging into the friendships and secret life of Sir Alle, including his writings, that the players reveal his identity as a gentleman thief and reveal that the money-man is actually Alle's fence in the underworld. These same links suggest that the murder was not a common robbery, or a shake-down, but a planned assassination by a group known as the Crows. This clears the players and the fence of charges, but it damages the reputation of this well-loved man and throws the fence into a bad spot. He asks to help them in some legitimate business in exchange for a cut of the profits, and can be very helpful in selling information, pointing them to underworld contacts, and helping to track down Sir Alle's killers.
 
 Theme Mission I: Straight-forward crime ring bust ending in a boat chase versus some pirate smugglers. This is just a fun side mission that helps introduce the sailing and chase mechanics against a group of enemies that can't really threaten the players. Crucially, this gets the PCs in the good graces of the magistrate, who doesn't have a real "police force" to do this kind of thing.
