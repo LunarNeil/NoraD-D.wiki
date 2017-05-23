@@ -6,12 +6,13 @@
 
 # Progression:
 
-* Room 1
-* Room 2
+* *Test*
+* **Entrance and Guardian.**
+* **Skill Challenge.**
 * Secret 1
-* Room 3
-* Room 4
-* Room 5
+* **Trick or Setback.**
+* **Conflict.**
+* **Revelation.**
 * Secret 2
-* Room 6
+* **Reward.**
 * Secret 3
