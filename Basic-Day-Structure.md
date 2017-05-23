@@ -1,4 +1,5 @@
 # *Dungeon Delving*
+- or how I learned to stop planning and love the dice.
 
 ## Hook.
 
@@ -20,3 +21,10 @@
 
 # *Reference Section*
 
+## Map.
+
+## Characters.
+
+## Monsters.
+
+## Gizmos.
