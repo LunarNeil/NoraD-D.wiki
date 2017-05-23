@@ -15,6 +15,7 @@ The first job of the PCs will be to prove their personal innocence, which they d
 From here, the PCs investigate the death of Sir Alle and are swept into the search for the mysterious artifact, between rival empires striving for ultimate power, and into the path of legend as forces that shape the world bear down on them.
 
 ## Mission Sequence: ##
+[[Basic Day Structure]]
 
 Introductory Arc: Getting to know the city. Introductions to the mechanics of investigating, some light-hearted mysteries, and a gentle introduction to the social strata of the area. This may stretch on a little bit as the PCs do some missions and establish a good reputation and get attention of Sir Alle.
 
