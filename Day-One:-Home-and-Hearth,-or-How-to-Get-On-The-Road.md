@@ -6,13 +6,12 @@
 
 # Progression:
 
-* *Test*
+* *Journey.*
 * **Entrance and Guardian.**
 * **Skill Challenge.**
-* Secret 1
+* *Lore.*
 * **Trick or Setback.**
 * **Conflict.**
+* *Foreshadow.*
 * **Revelation.**
-* Secret 2
 * **Reward.**
-* Secret 3
