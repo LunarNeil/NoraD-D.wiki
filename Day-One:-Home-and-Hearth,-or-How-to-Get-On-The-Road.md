@@ -12,6 +12,6 @@
 * *Lore.*
 * **3. Trick or Setback.**
 * **4. Chokepoint.**
-* *Foreshadow.*
-* **5. Climax.**
-* *Reward.*
+* *Foreshadowing.*
+* **5. Big Climax.**
+* *Resolution.*
