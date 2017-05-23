@@ -7,11 +7,11 @@
 # Progression:
 
 * *Journey.*
-* **Entrance and Guardian.**
-* **Skill Challenge.**
+* **1. Entrance and Guardian.**
+* **2. Skill Challenge.**
 * *Lore.*
-* **Trick or Setback.**
-* **Conflict.**
+* **3. Trick or Setback.**
+* **4. Chokepoint.**
 * *Foreshadow.*
-* **Revelation.**
-* **Reward.**
+* **5. Climax.**
+* *Reward.*
