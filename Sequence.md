@@ -1,4 +1,4 @@
-Campaign Name: A Murder of Crows
+## Campaign Name: A Murder of Crows ##
 
 ### Premise: ###
 Sir Alle is a gentleman of means, a theater owner, poet, actor, and advocate for the people. When he sends word to the PC, whom he knows by reputation only, that he would like to meet them, thank them for their good deeds, and share some information with them, it seems like things are looking up. But when Sir Alle sets out that morning he is confronted by assailants and beaten to death right in the middle of the busiest street of the biggest city of the Island, robbed of a mysterious antiquity, and utters a cryptic clue with his last breath. Yet nobody in the mourning crowd claims to have any information about the assailants, and it is only the PC, who Sir Alle had sent word that he wanted to meet them later that day, who can get to the bottom of this nobleman's gruesome and mysterious murder. 
@@ -14,7 +14,7 @@ The first job of the PCs will be to prove their personal innocence, which they d
 
 From here, the PCs investigate the death of Sir Alle and are swept into the search for the mysterious artifact, between rival empires striving for ultimate power, and into the path of legend as forces that shape the world bear down on them.
 
-#### Mission Sequence: #### 
+## Mission Sequence: ##
 
 Introductory Arc: Getting to know the city. Introductions to the mechanics of investigating, some light-hearted mysteries, and a gentle introduction to the social strata of the area. This may stretch on a little bit as the PCs do some missions and establish a good reputation and get attention of Sir Alle.
 
