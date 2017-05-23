@@ -1,10 +1,10 @@
-# Setting:
+# *Dungeon Delving*
 
-## Premise:
+## Hook.
 
-## Hook:
+## Set the Scene.
 
-# Progression:
+# *Plot Progression*
 
 * *Needs.*
 * *Journey.*
@@ -17,3 +17,6 @@
 * **5. Big Climax.**
 * *Decision.*
 * *Resolution.*
+
+# *Reference Section*
+
