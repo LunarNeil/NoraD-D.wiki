@@ -2,9 +2,10 @@
 **Or How to Get On The Road**
 
 ## Set the Scene.
-Describe the session for yourself. It'll be nice as a reminder later! Also, give a good run-down on how you premise the activity of the day.
+Lady Rosina plans her campaign to root out the Bandits of the hill country, is swept up in a tale of young love by a couple of kids from the town, and stops some nefarious highwaymen.
 
 ## The Bait.
+The **Need** Reward is helping to unite some young lovers despite the quarrel between their families.
 This is the most important thing to consider! What is the reward at the end of the tunnel? Try to consider having both a physical treasure to stoke their **Desire**, and some other ephemeral reward that can address a deeper **Need** that keeps the character from being happy. This is where you can mine backstory and character interaction for good reasons to get these people into trouble.
 
 If your team hasn't thought about their character's motivations, and do not want to, then your job is even easier. All a team of unrepentant rat-catchers needs is a shot at the big time, but once they're running their own pirate ship or crime den, they're suddenly going to need a lot more. You tricked them into thinking about their character motivations! 
