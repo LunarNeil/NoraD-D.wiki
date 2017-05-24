@@ -27,7 +27,7 @@ Saccoria is an island home to a great number of beasts and a diverse population 
 
 During the blistering summer months the island is most alive with monstrous ecology and spirit activity, and during the winter the human population thrives as both natural and supernatural creatures rest and recede. Only a few of these monsters are important enough to shake up regional politics, however. Here are the ones that you have to know:
 
-* [[The Bandits]]
+* [[Bando's Bandits]]
 
 * [[The Ome]] or the Silent People are an ever-present monstrous people endemic to the island, similar to a kind of goblin. Territorial but nor organized, or even very social, the Ome generally pose no threat to human settlements. Travelers and homesteaders rightly them however, as they are thieves and livestock butchers who can, once they lose their fear, treat humans as an opposing tribe to be pushed out.
 
