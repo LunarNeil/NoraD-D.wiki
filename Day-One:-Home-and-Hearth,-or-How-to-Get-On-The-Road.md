@@ -5,8 +5,8 @@
 Wherein the Lady Rosina plans her campaign to root out the Bandits of the hill country, is interrupted by two families of criminals and a tale of young love, and stops some nefarious highwaymen who stumbled into this mess by kidnapping the young lady.
 
 ## The Bait.
-**The Desire**: find the shipment of jewelry that was waylaid and save Pietro Maratea the Jeweler of Corso from losing his business. He promises to return the favor in some way, though he wouldn't offer anything insulting like money or a gift.
-**The Need**: is helping to unite some young lovers despite the quarrel between their criminal families. Their two families are feuding 
+* **The Desire**: find the shipment of jewelry that was waylaid and save Pietro Maratea the Jeweler of Corso from losing his business. He promises to return the favor in some way, though he wouldn't offer anything insulting like money or a gift.
+* **The Need**: is helping to unite some young lovers despite the quarrel between their criminal families. Their two families are feuding 
 
 ## The Hook.
 There is a quarrel between two crime families that has ended with a stabbing in the street. The player will need to stop the violence and arrest the kids so they can be interrogated. The captain of the guard, and the guards, will then be required to actually do their job for a change. Then the wealthy jeweler merchant Master Surano Saracco will send for assistance, saying his shipment of jewelry has not made it to the Capital and he fears he'll lose is business if he can't pay his creditors. He petitions her to look for it.
@@ -35,15 +35,15 @@ Tracking the shipment is not very difficult, and Pigarro is actually somewhat he
 ## Map.
 
 ## Characters.
-Sir Pietro Escalus, Baronal Heir and jilted lover
-Madam Livia Guida, Magistrate
-Master Surano Saracco, Jeweler and Merchant
---Piggaro, servant to Master Saracco
-Master Martella, the father of the Martella clan
---Rufo Martella
-Master Caprio, the father of the Caprio clan
-Mistress Caprio, the mother of the Caprio clan
---Julia Caprio
+#### Sir Pietro Escalus, Baronal Heir and jilted lover
+#### Madam Livia Guida, Magistrate
+#### Master Surano Saracco, Jeweler and Merchant
+#### Piggaro, servant to Master Saracco
+#### Master Martella, the father of the Martella clan
+#### Rufo Martella
+#### Master Caprio, the father of the Caprio clan
+#### Mistress Caprio, the mother of the Caprio clan
+#### Julia Caprio
 
 
 ## Monsters.
