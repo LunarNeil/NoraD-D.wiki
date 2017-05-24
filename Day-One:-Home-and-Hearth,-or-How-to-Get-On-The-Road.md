@@ -45,7 +45,7 @@ Tracking the shipment is not very difficult, and Pigarro is actually somewhat he
 #### Mistress Caprio, the mother of the Caprio clan
 #### Julia Caprio
 
-
 ## Monsters.
+[[Bando's Bandits]]
 
 ## Gizmos.
