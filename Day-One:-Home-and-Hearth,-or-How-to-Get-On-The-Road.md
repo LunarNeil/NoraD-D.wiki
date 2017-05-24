@@ -1,5 +1,5 @@
 # *Home and Hearth*
-**Or How to Get On The Road
+** Or How to Get On The Road **
 
 ## Set the Scene.
 Describe the session for yourself. It'll be nice as a reminder later! Also, give a good run-down on how you premise the activity of the day.
