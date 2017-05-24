@@ -27,6 +27,8 @@ Saccoria is an island home to a great number of beasts and a diverse population 
 
 During the blistering summer months the island is most alive with monstrous ecology and spirit activity, and during the winter the human population thrives as both natural and supernatural creatures rest and recede. Only a few of these monsters are important enough to shake up regional politics, however. Here are the ones that you have to know:
 
+* [[The Bandits]]
+
 * [[The Ome]] or the Silent People are an ever-present monstrous people endemic to the island, similar to a kind of goblin. Territorial but nor organized, or even very social, the Ome generally pose no threat to human settlements. Travelers and homesteaders rightly them however, as they are thieves and livestock butchers who can, once they lose their fear, treat humans as an opposing tribe to be pushed out.
 
 * [[The Drullo]] or the Giants are a population of nocturnal, wooly stone troll native to the interior. The Giants prefer to live in rocky ravines, murky grottos, or caves, where they grow to tremendous size over their long lifespans. They are solitary, intelligent, opportunistic hunters of large game, and powerful users of blood magic. Tombs to the giants, filled with giant's bones, can be found in the desolate peaks of mountains. Long ago, the Drullo were captured and forced to perform magic at the behest of humans, a point of some contention to this day.
