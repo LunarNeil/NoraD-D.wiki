@@ -1,5 +1,15 @@
 Welcome to the NoraD&D wiki!
 
+## Table of Contents
+
+* [[World Lore]]
+* [[Game Resource: Campaign Plotter]]
+* [[Sequence]]
+* [[Campaign Diary]]
+* [[Character Sheets]]
+* [[Future Seeds]]
+* [[Notes In Progress]]
+
 ## The Time Before
 The world is a grand machine capable of simulating the physical shape of any conceivable shape or environment, run by a vast intelligence and powered by a tiny star deep within the core. This intelligence is called Io. The nano-fog and robo-dust are so numerous that they form a sphere around the computronium core. The intelligence, after some long period of disuse, became intelligent and curious. Discovering life, it brought several examples to the sandbox, to play the benevolent host and live in childlike wonder and contentment.
 
@@ -38,16 +48,6 @@ Those changes reflect my personal baggage with the idea of "D&D races" and an un
 The primary campaign setting is the Middle Sea (or the Great Sea as it is called by the inhabitants of the area) and it reflects a not-too-subtle reworking of Sardinia. That reflects her heritage and lets us play around in the interesting folklore of a people who have been conquered time and time again, and whose stories reflect influences from all sides of the sea. I'm also trying to make it work as a D&D campaign but it's fun to imagine stuff up.
 
 This is a sandbox setting, but it's for a party of one--my wife--and I'm pretty sure she'll hang around the people and places she cares about. That's fine, there's a ton to do in the Middle Sea. Obviously this is a personal project, and a work in process, so I'm not planning on publishing it or doing anything except sharing while I plot out the interesting things for the campaign to do.
-
-## Table of Contents
-
-* [[World Lore]]
-* [[Game Resource: Campaign Plotter]]
-* [[Sequence]]
-* [[Campaign Diary]]
-* [[Character Sheets]]
-* [[Future Seeds]]
-* [[Notes In Progress]]
 
 Setting Premise: Renaissance-era Fairy Tale.
 Natural Spirits and fairy creatures (animism).
