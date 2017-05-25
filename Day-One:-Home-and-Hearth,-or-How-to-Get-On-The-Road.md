@@ -59,12 +59,14 @@ Bando is a hideous figure who lost an eye to alchemist's fire when trying blow t
 ## Monsters.
 #### Sir Pietro Escalus, Baronal Heir and jilted lover
 Sir Pietro is a nobleman, but enjoys humiliating his rivals and has a great deal of skill with his high-quality rapier. While no match for a few armed men at once, he is capable of defending himself in a duel or a street confrontation.
-[[Sir Pietro]]
+* [[Sir Pietro]]
 
 #### Black-Eye Bando Accorto, who takes no prisoners
 Bando is a vicious bandit and ruthless combatant, but he didn't have a chance to show it this outing.
-[[Bando's Bandits]]
+* [[Bando's Bandits]]
 
 #### Tibaldo Caprio 
+Tibaldo is an arrogant swordsman who is extremely capable by the standard of young street toughs, but the "Prince of Cats" is overconfident with a sword in his hand and would flee if he seriously considered his life in danger. Still got a real mouth on him though.
+* [[Tibaldo]]
 
 ## Gizmos.
