@@ -4,9 +4,11 @@ Bandits rove in gangs and are sometimes led by thugs, veterans, or spellcasters.
 Bando's Bandits are violent thugs who will not hesitate to kill.
 
 ### Traits
+* **Cunning Action.** On each of their turns, Bando's Bandit can use a Bonus Action to take the Dash, Disengage, or Hide action.
+* **Sneak Attack (1/Turn).** Bando's Bandit deals an extra 3 (1d6) damage when it hits a target with a weapon Attack and has advantage on the Attack roll, or when the target is within 5 ft. of an ally that isn't Incapacitated and it doesn't have disadvantage on the Attack roll.
 
 ### Actions
-* Long Knife: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.
+* Shortsword: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.
 * or
 * Blunderbuss: Ranged Weapon Attack: +3 to hit, range 80 ft./320 ft., one target. Hit: 5 (1d8 + 1) piercing damage.
 
