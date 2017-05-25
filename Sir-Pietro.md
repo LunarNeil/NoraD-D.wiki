@@ -12,8 +12,8 @@ Sir Pietro is unprepared to kill an opponent, believing in his ability to yield 
 
 ### Attributes
 * Size	Medium	
-* Type	Humanoid (Any Race)	
-* Alignment	Any Alignment	
+* Type	Humanoid (Human)	
+* Alignment	Unaligned	
 * AC	15 (Breastplate)	
 * HP	58 (9d8+18)	
 * Speed	30 ft.	
