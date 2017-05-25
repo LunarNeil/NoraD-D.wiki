@@ -71,16 +71,25 @@ Sir Pietro is heir to the Barony of Stistano (Baron Escalus) which lies directly
 #### Black-Eye Bando Accorto, who takes no prisoners
 Bando is a hideous figure who lost an eye to alchemist's fire when trying blow the safe of a Prince's stagecoach. He rides a black horse, wears a black scarf across his face, and dresses in wine-colored red leather from his big pirate-y hat to his eyepatch and his boots. Bando has developed a reputation for taking no prisoners, but can be treated with for enough money, though he thrives on cruelty more than coin. He hides his burned face and wears an eyepatch while Highwaymanning to maintain some status as a "Gentleman of the Road" and not just a murderous thug, but it's just an act: he is a violent, deeply insecure man of small stature and no patience.
 #### Madam Livia Guida, Magistrate
+Short, plump and bespectacled, the Magistrate is nonetheless of woman of commanding stature in the community and possessed of a remarkable intellect. She is also badly under-staffed.
 #### Master Surano Saracco, Jeweler and Merchant
+This would-be snake-oil salesman has decent wares. He's dressed in all black, with a black robe, black studded doublet, short hair that sits flat to his head, and a tight and somewhat oily mustache and detached goatee. He has a velvet cap that he likes to wear in the marketplace when he's selling. He seems an odd fit for the role, and is actually a retired Rook.
 #### Piggaro, servant to Master Saracco
+Dopey, lanky, teenage servant who has some "natural philosophy" about work, servitude, and payments. His father is a sailmaker in Uccio. Master Saracco treats him relatively well, but has no patience Piggaro's laziness.
 #### Master Martella, the father of the Martella clan
+Dad of the Martellas. Severe, tall, dusky skin. Dark hair. Cranky.
 #### Rufo Martella
+Not see much of him, but he's handsome and in his early twenties. Still young enough to be a total dope. If pressured later, will say he stole the vial from Master Pennyman.
 #### Mercutio Martella
+Does not show up unless things go awry. Tall, barely into his teens, hole in his liver.
 #### Master Caprio, the father of the Caprio clan
+Dad of the Caprios. Severe, tall, dusky skin. Dirty blonde hair. Cranky.
 #### Mistress Caprio, the mother of the Caprio clan
+Sympathetic mother of the Caprio family. Dark curly hair, very beautiful, tired and pained. Misses her daughter. Helpful but hard to locate.
 #### Julia Caprio
+Late teens, tall, strong, feisty. Good shot with a pistol, not bad with brass knuckles either.
 #### Tibaldo Caprio 
-
+Very tall, wiry muscles, arrogant sneer, bad hair.
 
 ## Monsters.
 #### Sir Pietro Escalus, Baronal Heir and jilted lover
