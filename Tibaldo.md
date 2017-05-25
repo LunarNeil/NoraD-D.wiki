@@ -10,7 +10,7 @@ Tibaldo would not hesitate to kill a cowering opponent, but he would yield almos
 
 ### Actions
 * Shortsword: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.
-*
+* or
 * Pistol: Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.
 
 ### Attributes
