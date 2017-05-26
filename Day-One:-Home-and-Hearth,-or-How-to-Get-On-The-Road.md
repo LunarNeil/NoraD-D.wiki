@@ -110,7 +110,7 @@ Dopey, lanky, teenage servant who has some "natural philosophy" about work, serv
 #### Master Martella, the father of the Martella clan
 Dad of the Martellas. Severe, tall, dusky skin. Dark hair. Cranky.
 #### Rufo Martella
-Not see much of him, but he's handsome and in his early twenties. Still young enough to be a total dope. If pressured later, will say he stole the vial from Master Pennyman.
+Not see much of him, but he's handsome and in his early twenties. Still young enough to be a total dope. If asked, will say he stole the vial from Master Pennyman.
 #### Mercutio Martella
 Does not show up unless things go awry. Tall, barely into his teens, hole in his liver.
 #### Master Caprio, the father of the Caprio clan
