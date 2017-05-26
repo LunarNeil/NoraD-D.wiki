@@ -1,3 +1,5 @@
+[[Test]]
+
 # *Dungeon Delving*
 **Or how I learned to stop planning and love the dice.**
 
