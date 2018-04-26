@@ -1,5 +1,21 @@
 Welcome to the NoraD&D wiki!
 
+* **Tier 7: Decomposers**
+* **Tier 6: Monsters**
+* **Tier 5: Apex Predators**
+* **Tier 4: Secondary Consumers**
+* **Tier 3: Primary Consumers**
+* **Tier 2: Herbivores**
+* **Tier 1: Producers**
+
+* **Tier 7: Decomposers**
+* **Tier 6: Monsters**
+* **Tier 5: Apex Predators**
+* **Tier 4: Secondary Consumers**
+* **Tier 3: Primary Consumers**
+* **Tier 2: Herbivores**
+* **Tier 1: Producers**
+
 ## Table of Contents
 
 * [[World Lore]]
