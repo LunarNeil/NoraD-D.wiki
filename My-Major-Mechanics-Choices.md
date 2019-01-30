@@ -1,4 +1,7 @@
 * [[Gods and Magic]]
+* [[Planes and Celestial Realms]]
+* [[Mundane Realms]]
+* [[The Soul]]
 * [[Alignment]]
 * [[Roleplaying]]
 * [[Campaign Diaries]]
