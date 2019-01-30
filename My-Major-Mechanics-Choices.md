@@ -1,5 +1,6 @@
-* [[Roleplaying]]
+* [[Gods and Magic]]
 * [[Alignment]]
+* [[Roleplaying]]
 * [[Campaign Diaries]]
 * [[Overland Travel]]
 * [[Rests and Downtime]]
