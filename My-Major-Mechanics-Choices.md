@@ -1,6 +1,7 @@
-* [[Gods and Magic]]
+* [[Gods]]
 * [[Planes and Celestial Realms]]
 * [[Mundane Realms]]
+* [[Magic Systems]]
 * [[The Soul]]
 * [[Alignment]]
 * [[Roleplaying]]
