@@ -15,5 +15,7 @@
 * [[Wounds and Lasting Injury]]
 * [[Death and Return]]
 * [[Ghosts and the Undead]]
+* [[Celestial or Extraplanar Encounters]]
+* [[Spirits and Supernatural Natural Encounters]]
 * [[Fae Encounters]]
 * [[Monstrous Encounters]]
