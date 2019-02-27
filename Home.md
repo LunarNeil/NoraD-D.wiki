@@ -1,4 +1,6 @@
 Welcome to the NoraD&D wiki!
+* [[Salt-Lands RPG Setting]]
+
 
 * **Tier 7: Decomposers**
 * **Tier 6: Monsters**
