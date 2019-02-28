@@ -1,3 +1,48 @@
+## Roles/Class Hybrid
+* Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
+* Scholar **Tactician** - leadership skills, logistics, planning, warfare
+* Scholar **Diplomat** - social skills, compromise, negotiator, manipulator, charisma, understanding
+* Warrior **Empty Fist** - unarmed combat skills, wisdom, kung fu, mysticism, validation, enlightenment
+* Warrior **Monk**- philosopher warriors of the massive "landed estate temples" that also advise, educate, and promote health
+* Warrior **Paladin**- government servants, palatines, the twelve peers, chivalrous warriors of the court
+* Warrior **Ranger**- companies of soldiers who patrol between heavily fortified settlements, conducting recon, fighting when encountering enemies or moving to deliver retribution, and acting as scouts or guides in offensive operations. Skilled in irregular warfare.
+* Warrior **Barbarian**- anyone who speaks a different, unintelligible language, cultural outsider
+* Warrior **Powderkeg** - explosive combat skills, escapes, surprise, chaos, amusement, disdain, suicide
+* Warrior **Shield** - defensive combat skills, armor, health, avoidance, size, endurance, protection
+* Warrior **Hammer** - offensive combat skills, weapons, damage, spectacle, destruction
+* Warrior **Fighter** - person who fights
+* Rogue **Dagger** - murder skills, assassination, poisons, sneaking, violation
+* Rogue **Rogue**- begger, vagabond, vagrant, conman pretending to be a scholar
+* Rogue **Trickster** - disruptive skills, murder, confusion, humiliation
+* Rogue **Sneak** - stealth skills, thievery, evasion, spying, scheming, deception
+* Rogue **Scout** - detection skills, hunting, ambush, preparation, rangering, perception
+* Rogue **Outsider** - mysterious fate, enemies, rivals, lost lineages, destiny
+* Rogue **Lost Man** - unknown direction, allies, family, missing connections, return
+* Rogue **Demon** - antisocial skills, threats, demands, intimidation, rear, reputation, impulsive, menace
+* Rogue **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms or normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet. 
+* Mage **Fire Mage** - blasting magic, lethality, crowd clearing, power, damage, dominance
+* Mage **Water Mage** - transformation magic, fluidity, context, responsiveness, size, impressiveness
+* Mage **Air Mage** - utility magic, flexibility, buffing, healing, control
+* Mage **Warlock**- trucebreaker, oathbreaker
+* Mage **Sorceror**- fortune teller, fates, teller of fortunes by lots, 'sorter' or 'liner up'
+* Mage **Wizard**- philosopher, sage, to know things, to be wise
+* Mage **Druid**- high status religious and legal leaders, diviners, nature lore, oak seer, wren augury
+* Mage **Cleric**- clergyman of a specific faith
+
+## Core Classes
+* **Warlock**- trucebreaker, oathbreaker
+* **Sorceror**- fortune teller, fates, teller of fortunes by lots, 'sorter' or 'liner up'
+* **Wizard**- philosopher, sage, to know things, to be wise
+* **Druid**- high status religious and legal leaders, diviners, nature lore, oak seer, wren augury
+* **Cleric**- clergyman of a specific faith
+* **Monk**- philosopher warriors of the massive "landed estate temples" that also advise, educate, and promote health
+* **Paladin**- government servants, palatines, the twelve peers, chivalrous warriors of the court
+* **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms or normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet. 
+* **Ranger**- companies of soldiers who patrol between heavily fortified settlements, conducting recon, fighting when encountering enemies or moving to deliver retribution, and acting as scouts or guides in offensive operations. Skilled in irregular warfare.
+* **Barbarian**- anyone who speaks a different, unintelligible language, cultural outsider
+* **Rogue**- begger, vagabond, vagrant, conman pretending to be a scholar
+* **Fighter**- a person who fights
+
 ## Core Roles
 * **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
 * **Tactician** - leadership skills, logistics, planning, warfare
@@ -46,18 +91,3 @@
 * **Healing Magic Haver**- healer and protector from mistakes
 * **Meaty Dedicated Defender**- stops the monsters from doing things
 * **Meaty Dedicated Offender**- stops the conversation from doing things
-
-## Classes
-1. **Warlock**- trucebreaker, oathbreaker
-1. **Sorceror**- fortune teller, fates, teller of fortunes by lots, 'sorter' or 'liner up'
-1. **Wizard**- philosopher, sage, to know things, to be wise
-1. **Druid**- high status religious and legal leaders, diviners, nature lore, oak seer, wren augury
-1. **Cleric**- clergyman of a specific faith
-1. **Monk**- philosopher warriors of the massive "landed estate temples" that also advise, educate, and promote health
-1. **Paladin**- government servants, palatines, the twelve peers, chivalrous warriors of the court
-1. **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms for normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet. 
-1. **Ranger**- companies of soldiers who patrol between heavily fortified settlements, conducting recon, fighting when encountering enemies or moving to deliver retribution, and acting as scouts or guides in offensive operations. Skilled in irregular warfare.
-1. **Barbarian**- anyone who speaks a different, unintelligible language, cultural outsider
-1. **Rogue**- begger, vagabond, vagrant, conman pretending to be a scholar
-1. **Fighter**- a person who fights
-
