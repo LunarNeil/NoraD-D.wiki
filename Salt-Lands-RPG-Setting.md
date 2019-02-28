@@ -2,6 +2,14 @@
 * Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
 * Scholar **Tactician** - leadership skills, logistics, planning, warfare
 * Scholar **Diplomat** - social skills, compromise, negotiator, manipulator, charisma, understanding
+* Mage **Fire Mage** - blasting magic, lethality, crowd clearing, power, damage, dominance
+* Mage **Water Mage** - transformation magic, fluidity, context, responsiveness, size, impressiveness
+* Mage **Air Mage** - utility magic, flexibility, buffing, healing, control
+* Mage **Warlock**- trucebreaker, oathbreaker
+* Mage **Sorceror**- fortune teller, fates, teller of fortunes by lots, 'sorter' or 'liner up'
+* Mage **Wizard**- philosopher, sage, to know things, to be wise
+* Mage **Druid**- high status religious and legal leaders, diviners, nature lore, oak seer, wren augury
+* Mage **Cleric**- clergyman of a specific faith
 * Warrior **Empty Fist** - unarmed combat skills, wisdom, kung fu, mysticism, validation, enlightenment
 * Warrior **Monk**- philosopher warriors of the massive "landed estate temples" that also advise, educate, and promote health
 * Warrior **Paladin**- government servants, palatines, the twelve peers, chivalrous warriors of the court
@@ -20,14 +28,6 @@
 * Rogue **Lost Man** - unknown direction, allies, family, missing connections, return
 * Rogue **Demon** - antisocial skills, threats, demands, intimidation, rear, reputation, impulsive, menace
 * Rogue **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms or normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet. 
-* Mage **Fire Mage** - blasting magic, lethality, crowd clearing, power, damage, dominance
-* Mage **Water Mage** - transformation magic, fluidity, context, responsiveness, size, impressiveness
-* Mage **Air Mage** - utility magic, flexibility, buffing, healing, control
-* Mage **Warlock**- trucebreaker, oathbreaker
-* Mage **Sorceror**- fortune teller, fates, teller of fortunes by lots, 'sorter' or 'liner up'
-* Mage **Wizard**- philosopher, sage, to know things, to be wise
-* Mage **Druid**- high status religious and legal leaders, diviners, nature lore, oak seer, wren augury
-* Mage **Cleric**- clergyman of a specific faith
 
 ## Core Classes
 * **Warlock**- trucebreaker, oathbreaker
