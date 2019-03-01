@@ -1,9 +1,20 @@
-[[Peoples]]
-[[Lineages]] aka Races
-[[Places]]
-[[Heroic Sparks]] Destinies, Fates?
-[[Classes]] Base Classes could be Professions, Occupations, etc?
-[[Magics]]
+* Idea [[Basic Concept]]
+* Body [[Lineage]] aka 5e Races, could also include some element of 'power lineage' for those who have one
+* Body [[Mortal Attributes]] aka attributes and ability scores
+* Body [[Bonuses and Saves]]
+* Body [[Health]]
+* Deeds [[Background]]
+* Deeds [[Classes]] Base Classes could be Professions, Occupations, etc?
+* Deeds [[Level-Ups]] to the base heroic level
+* Deeds [[Bonus Health]]
+* Deeds [[Equipment]]
+* Fate [[Heroic Traits]] Traits, Ideals, Bonds, Flaws
+* Fate [[Alignment]] when used, could be replaced with some other kind of oath, pact, destiny, or whatever
+* Fate [[Magics]]
+* ========================
+* [[Historical Locations]]
+* [[Major Current Setting Locations]]
+
 
 ## Roles/Class Hybrid
 * Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
