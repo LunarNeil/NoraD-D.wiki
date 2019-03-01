@@ -27,7 +27,21 @@
 * Rogue **Outsider** - mysterious fate, enemies, rivals, lost lineages, destiny
 * Rogue **Lost Man** - unknown direction, allies, family, missing connections, return
 * Rogue **Demon** - antisocial skills, threats, demands, intimidation, rear, reputation, impulsive, menace
-* Rogue **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms or normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet. 
+* Rogue **Bard**- Possibly highly trained, sometimes court officials. Satirists, would be Novelists. Kennings to add fancy terms or normal words (wound-hoe for sword, water-horse for boat). derogatory for interant musician or poet.
+
+## Magic Schools
+* *Fae Magic* - magic of the faeries and the realm of faerie. Partially based in deception, partially in transformation of nature, partially a magic of passages. Related to the power of the land, life, the world, natural cycles, and strange quirks of the Fae. Notable for the binary "on/off" expression and adherence to special situational or contextual rules, such as Oaths, or eating their food, and the like.
+* *Old Magic* - magic of the old gods and hallowed antiquity, as well as inevitability of fate. Related to lore magic and the power of spirits, but magnified and concentrated by time and entropy. Think also of "deep magic" and "eldritch magic" and magic related to time. Inhuman in perspective and consideration, though not evil, because such a concept would require even a human context.
+* *Shadow Magic* - magic of the shadows and the shadow realm, related to misery and hate and loss. Corruptive and self destructive. Expressed in many forms by many of the most malign presences.
+* *Rune Magic* - conjure power and luck into objects or individuals by scribing them with specific runes in specific places in specific ways.
+* *Chant Magic* - trigger magical effects through the repetition of sounds, words, phrases, chants, songs, and the like. Conceptually based in the idea of a divine or magical language. Spoken or scribed.
+* *Theurgic Magic* - magical rituals to invoking the actions or evocating the presence of spirits, deities, and divinities with the eventual goal of achieving divine communication, possession, and self-perfection.
+* *Spirit Magic* - magical rituals in the old necromantic and divination senses, same as Theurgy but focused on the spirits of people and animals, as well as 'small gods' and animal gods, though these latter would be Theurgistic.
+* *Blood Magic* - binds the magic power of others to you through their blood and bodies, manifestations are strength, power, wealth, and transformation. Cruel and exploitive to the extreme.
+* *Lore Magic* - binds magic power through the power of stories, secrets, legends, beliefs, and so on. Related to the core fundamental powers of magic. Expressed also as laws and traditions.
+* *Alchemy* - the broadest possible umbrella term for preternatural chemistry, especially as it relates to the transmutation or 'purification' of metals into their divine form, or of earth into arable land, but as well as other forms of magical material sciences. Core to the industrial manufacture of stored 'work' that allows for the creation of magic batteries and such things.
+* *Divination* - the broadest possible umbrella term for fortune telling, fate-binding, seeing the future, and getting answers from beyond the mortal realms. Divination is a fundamental aspect of magic as it relates to time, fate, destiny, memory, history, and so on. The most limited expression would be 'good signs' and lucky 'breaks' on a stick, the most extreme would be a prophetic revelation.
+* *Enlightenment* - the broadest possible umbrella term for physical perfection and transcendence of the spiritual form. May involve a crossing over of forms. This is a goal as well as a path for some. Philosophical, scientific, and intellectual enlightenment seeks the same form of wisdom, though the form of true enlightenment requires the alignment of the self to the form of the divinity sought. May not always be fun or useful.
 
 ## Core Classes
 * **Warlock**- trucebreaker, oathbreaker
