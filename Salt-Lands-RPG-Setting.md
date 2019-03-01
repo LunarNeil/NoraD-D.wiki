@@ -1,3 +1,10 @@
+[[Peoples]]
+[[Lineages]] aka Races
+[[Places]]
+[[Heroic Sparks]] Destinies, Fates?
+[[Classes]] Base Classes could be Professions, Occupations, etc?
+[[Magics]]
+
 ## Roles/Class Hybrid
 * Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
 * Scholar **Tactician** - leadership skills, logistics, planning, warfare
