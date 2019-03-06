@@ -55,7 +55,9 @@
 * *Chant Magic* - trigger magical effects through the repetition of sounds, words, phrases, chants, songs, and the like. Conceptually based in the idea of a divine or magical language. Spoken or scribed.
 * *Theurgic Magic* - magical rituals to invoking the actions or evocating the presence of spirits, deities, and divinities with the eventual goal of achieving divine communication, possession, and self-perfection.
 * *Spirit Magic* - magical rituals in the old necromantic and divination senses, same as Theurgy but focused on the spirits of people and animals, as well as 'small gods' and animal gods, though these latter would be Theurgistic.
-* *Blood Magic* - binds the magic power of others to you through their blood and bodies, manifestations are strength, power, wealth, and transformation. Cruel and exploitive to the extreme.
+* *Blood Magic* - binds the magic power of others to you through their blood and bodies, manifestations are strength, power, wealth, and transformation. Lets you get personally stronger and bigger. Cruel and exploitive to the extreme.
+* *Pact Magic* - no idea
+* *Worm Magic* - no idea
 * *Fire Magic* - unpredictable magic of a traditional type.
 * *Lore Magic* - binds magic power through the power of stories, secrets, legends, beliefs, and so on. Related to the core fundamental powers of magic. Expressed also as laws and traditions.
 * *Alchemy* - the broadest possible umbrella term for preternatural chemistry, especially as it relates to the transmutation or 'purification' of metals into their divine form, or of earth into arable land, but as well as other forms of magical material sciences. Core to the industrial manufacture of stored 'work' that allows for the creation of magic batteries and glass 'crystals' containing the 'breath of magic' and other such things. 
