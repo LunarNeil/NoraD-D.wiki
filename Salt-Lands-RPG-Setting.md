@@ -126,3 +126,9 @@
 * **Healing Magic Haver**- healer and protector from mistakes
 * **Meaty Dedicated Defender**- stops the monsters from doing things
 * **Meaty Dedicated Offender**- stops the conversation from doing things
+
+## Character Physiology Types
+* Human Chosen
+* Revenant
+* Dhampir
+* 
