@@ -134,8 +134,94 @@
 ## Themes
 
 ## Critters
-* Human
+* People
 * * Chosen
-* Revenant
-* Dhampir
-* 
+* * Hero (a cut above, supernatural)
+* * Immortal
+* * Sun King
+* * Vampire
+* * Revenant
+* * Hollow
+* * Lycanthrope
+* * Ogre
+* * Ghoul
+* * Worm Cultist
+* * Monsters (defined as 'transgressive' half-and-half human things)
+* * Human Ghosts (see ghosts)
+* Beastmen
+* Lich
+* Dragon
+* Demons
+* Old Ones
+* Old Gods
+* Outer Gods
+* Wildlife
+* * 'Free Energy' Food Source (supercharge ecosystem)
+* * Angry Trees
+* * Angry Fungi
+* * * Fungimen?
+* * Insects
+* * Animals
+* * * Wolves (and lycanthropes)
+* * * Big Rodents
+* * * Snakes 
+* * * Spiders (everyone hates these)
+* * * Dinosaurs
+* * * Birds (and dinobirds)
+* * Beasts (like monsters, but of the animal realm)
+* * Animal Gods
+* * Animal Ghosts (see ghosts)
+* * Wildlife Faerie (see faerie)
+* Small Gods
+* Faerie (both the outer fae and the 'nature sprite' fae)
+* * Changeling
+* * Goblin
+* * Gnome
+* * Sprite
+* * Troll
+* Human Fighting Teams
+* * Knight
+* * Bandit
+* * * Mobsters
+* * * Angry Mob
+* * Soldier
+* * * Veteran
+* * * Irregular
+* * * Conscript
+* * * Regular Levvy
+* * * Legionnaire
+* * * Centurion
+* * * Praetorian
+* * Mercenary
+* * * Mercenary Levvy
+* * * Mercenary Guild (such as the viking guard)
+* * * Licensed Pirates
+* * * Licensed Adventurers
+* * * Mercenary Knight (Lu Bu and other sellsword heroes)
+* * * Professional Soldier
+* * * Private Army
+* * * Faithful Army
+* * * * Temple Knights
+* * * * Faith Assassin
+* * * * Kung Fu School
+* * Covert Fighter
+* * * Guerilla
+* * * Partisan
+* * * Court Spy
+* * * Shinobi Cell
+* * * Rogues Guild
+* * * Detective
+* * * Stalker
+* * * Hunter
+* Ghosts (in general)
+* Spirits (in general)
+* The Flesh
+* The Rot
+* Angel
+* Snatcher
+* Hag
+* Wraith
+* Hormunculi
+* Colossi
+* Ooze
+* Shadows
