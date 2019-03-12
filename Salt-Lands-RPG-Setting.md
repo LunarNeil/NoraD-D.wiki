@@ -150,39 +150,7 @@
 * * Human Ghosts (see ghosts)
 * --
 * Beastmen
-* Lich
-* Dragon
-* Demons
-* Old Ones
-* Old Gods
-* Outer Gods
 * --
-* Wildlife
-* * 'Free Energy' Food Source (supercharge ecosystem)
-* * Angry Trees
-* * Angry Fungi
-* * * Fungimen?
-* * Insects
-* * Animals
-* * * Wolves (and lycanthropes)
-* * * Big Rodents
-* * * Snakes 
-* * * Spiders (everyone hates these)
-* * * Dinosaurs
-* * * Birds (and dinobirds)
-* * Beasts (like monsters, but of the animal realm)
-* * Animal Gods
-* * Animal Ghosts (see ghosts)
-* * Wildlife Faerie (see faerie)
-* --
-* Small Gods
-* --
-* Faerie (both the outer fae and the 'nature sprite' fae)
-* * Changeling
-* * Goblin
-* * Gnome
-* * Sprite
-* * Troll
 * Human Fighting Teams
 * * Knight
 * * Bandit
@@ -218,15 +186,53 @@
 * * * Stalker
 * * * Hunter
 * --
-* Ghosts (in general)
-* Spirits (in general)
+* Wildlife
+* * 'Free Energy' Food Source (supercharge ecosystem)
+* * Angry Trees
+* * Angry Fungi
+* * * Fungimen?
+* * Insects
+* * Animals
+* * * Wolves (and lycanthropes)
+* * * Big Rodents
+* * * Snakes 
+* * * Spiders (everyone hates these)
+* * * Dinosaurs
+* * * Birds (and dinobirds)
+* * Beasts (like monsters, but of the animal realm)
+* * Animal Gods
+* * Animal Ghosts (see ghosts)
+* * Wildlife Faerie (see faerie)
+* --
+* Demons
+* --
+* Spirits
+* * Ghosts (spirits of humans)
+* * * Wraith (some sort of ex-human spirit nasty)
+* * * Lich (if at all)
+* * Shadows (spirits of wounded nature, maybe spirits of dead small gods?)
+* * Great Spirits
+* * * Small Gods
+* * * Animal Gods (see wildlife)
+* * * Colossi (presumably?)
+* * * Outer Gods
+* * * Old Gods
+* * * Old Ones
+* * * Dragon (spirits of greed?)
+* * Faerie (both the outer fae and the 'nature sprite' fae)
+* * * Changeling
+* * * Goblin
+* * * Gnome
+* * * Sprite
+* * * Troll
+* * * Hag (not a fan of this placement but it kinda fits)
+* --
 * The Flesh
 * The Rot
-* Angel
-* Snatcher
-* Hag
-* Wraith
-* Hormunculi
-* Colossi
+* --
+* Homunculi
 * Ooze
-* Shadows
+* --
+* Angel
+* --
+* Snatcher
