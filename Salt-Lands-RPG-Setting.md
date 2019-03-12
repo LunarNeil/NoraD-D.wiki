@@ -148,6 +148,7 @@
 * * Worm Cultist
 * * Monsters (defined as 'transgressive' half-and-half human things)
 * * Human Ghosts (see ghosts)
+* --
 * Beastmen
 * Lich
 * Dragon
@@ -155,6 +156,7 @@
 * Old Ones
 * Old Gods
 * Outer Gods
+* --
 * Wildlife
 * * 'Free Energy' Food Source (supercharge ecosystem)
 * * Angry Trees
@@ -172,7 +174,9 @@
 * * Animal Gods
 * * Animal Ghosts (see ghosts)
 * * Wildlife Faerie (see faerie)
+* --
 * Small Gods
+* --
 * Faerie (both the outer fae and the 'nature sprite' fae)
 * * Changeling
 * * Goblin
@@ -213,6 +217,7 @@
 * * * Detective
 * * * Stalker
 * * * Hunter
+* --
 * Ghosts (in general)
 * Spirits (in general)
 * The Flesh
