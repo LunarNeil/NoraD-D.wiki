@@ -149,8 +149,6 @@
 * * Monsters (defined as 'transgressive' half-and-half human things)
 * * Human Ghosts (see ghosts)
 * --
-* Beastmen
-* --
 * Human Fighting Teams
 * * Knight
 * * Bandit
@@ -204,8 +202,6 @@
 * * Animal Ghosts (see ghosts)
 * * Wildlife Faerie (see faerie)
 * --
-* Demons
-* --
 * Spirits
 * * Ghosts (spirits of humans)
 * * * Wraith (some sort of ex-human spirit nasty)
@@ -230,9 +226,13 @@
 * The Flesh
 * The Rot
 * --
-* Homunculi
-* Ooze
+* Homunculi (Isz or other gross cauldron-born nonsense monster)
+* Ooze (fan favorites)
 * --
 * Angel
 * --
-* Snatcher
+* Snatchers (what do I want to do with that idea?)
+* --
+* Beastmen
+* --
+* Demons
