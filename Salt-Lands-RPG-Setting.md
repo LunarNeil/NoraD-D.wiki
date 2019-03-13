@@ -132,25 +132,49 @@
 ## Setting Requirements
 
 ## Systems
-* Equal Sink and Flow of Gold, XP, and Power
-* Gradual Movements Forward
-* Iconic Landmarks
-* Future History (prophecies, visions)
-* Fates
-* Political Tensions
-* Challenging Exploration
-* Unmapped Territories (flexible geography)
-* Player Claimable Lands
-* Obvious Business Opportunities
-* Roadmaps to Power
-* Escalating Risks (sector security ratings)
-* One Day Dungeons
-* Adventurer Regulations and Licensing
-* Patronage and Apprenticeship Opportunities
-* Squires and Apprentices Available
-* Leadership and Rulership Options
-* Monstrous Ecology
-* Player Personal Investment Hooks
+* Exploration
+* * One Day Dungeons (many small interesting things)
+* * Iconic Landmarks (ruined kingdoms, geography, creature habitats)
+* * Challenging Overland Travel
+* * Unmapped Territories (flexible geography)
+* * Player Claimable Lands
+* Living World
+* * Gradual Changes (not static)
+* * Monstrous Ecology
+* * Wildness Ratings (when wildness drops, people flows increase)
+* * Border Ratings (push and pull of populations, borders, and wildness)
+* * Flow of Humanity (adjust people counts to match changes in risk ratings)
+* * Cinematic Action Markers (cinematic changes after big events)
+* Social Webs
+* * Farms (populations have upkeep demands, connect people to the land)
+* * Towns (population centers that grow to the safety capacity of the region)
+* * Connections (people know their neighbors, connections to family and home are power and life-sustaining)
+* * Networking (elites know other elites of the same power level)
+* * Trade (follows the easiest paths, trade creates power, attracts danger)
+* * Political Tensions
+* * Adventurer Regulations and Licensing (players are dangerous, are put into the system)
+* * Social Charisma (reactions improve with language, looks, similarity, status)
+* * Systems of Control (organized regions have organized control)
+* * Patronage and Apprenticeship Opportunities
+* * Squires and Apprentices Available
+* * Leadership and Rulership Options
+* Investment and Connection Hooks
+* * Homes (encourage players to have homes, bases of operations are invaluable)
+* * Families (encourage players to have living family, connections to others are vital)
+* * History (cultures, traditions, languages, lineages, nations, memory, sins, debts, lives)
+* * Community Building (new towns)
+* * Business Opportunities (funnels for resource-hungry players)
+* * Power Roadmaps (lore, legends, quests, and hierarchies give players power for engaging with the world)
+* Mortal Limitations
+* * Equal Sink and Flow of Gold, XP, and Power
+* * Magic is Cumbersome and Strange
+* * Spirits are Powerful and Knowable (but not necessarily predictable or reasonable)
+* * Humanity is Very Small
+* * Favor Collaborative Solutions
+* * Personal Power Requires Sacrifice (of humanity, connections to others, fate)
+* Fate
+* * Heroic Fates
+* * Future History (prophecies, visions)
 
 ## Mechanics
 * Mortal Attributes
@@ -168,6 +192,10 @@
 * Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
 
 ## Themes
+* Animism
+* The Fisher King
+* The Land and the King are one
+* Who does the grail serve?
 * Dust to Dust
 * Peoples, not Races
 * Despair and Regret
