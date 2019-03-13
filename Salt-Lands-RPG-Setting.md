@@ -131,7 +131,77 @@
 
 ## Setting Requirements
 
+## Systems
+* Equal Sink and Flow of Gold, XP, and Power
+* Gradual Movements Forward
+* Iconic Landmarks
+* Future History (prophecies, visions)
+* Fates
+* Political Tensions
+* Challenging Exploration
+* Unmapped Territories (flexible geography)
+* Player Claimable Lands
+* Obvious Business Opportunities
+* Roadmaps to Power
+* Escalating Risks (sector security ratings)
+* One Day Dungeons
+* Adventurer Regulations and Licensing
+* Patronage and Apprenticeship Opportunities
+* Squires and Apprentices Available
+* Leadership and Rulership Options
+* Monstrous Ecology
+* Player Personal Investment Hooks
+
+## Mechanics
+* Mortal Attributes
+* Heroic Traits
+* Story
+* Track Age of Character
+* Physical HP
+* Ablative Story HP
+* Expanded Combat Action List
+* Combat Encounter Skills
+* Early Access to Defining Class Benefits
+* Buy XP with Gold
+* Buy Skills with XP
+* Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic, +20 = Divine
+* Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
+
 ## Themes
+* Dust to Dust
+* Peoples, not Races
+* Despair and Regret
+* Inevitability
+* Transfigurative and Transgressive Monstrosity
+* Change is Necessary
+* Tyranny of History
+* Failures of Memory and History
+* Everything has a Price
+* Magic always has a Price
+* Keep what you Kill
+* You are what you do
+* You worship what you do
+* Kill cleanly
+* The strangeness of the violent
+* The horrors of violence
+* Adventure changes you
+* Trade humanity for power
+* Systemic Problems
+* Light is Time, Dark is Timeless
+* Fate
+* Incrementalism vs Revolutions
+* Categeories vs Unity
+* Kami and Nature Spirits
+* Home and family are the greatest rewards
+* Happy people don't adventure
+* The journey home
+* Kitchen magic is benign and good
+* Running out of time
+* Sands through the hourglass, sandcastles, sandboxes
+* Suspended decay
+* Create/birth a new world
+* Demon Haunted World
+* Magic has a Language
 
 ## Critters
 * --
