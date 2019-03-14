@@ -137,31 +137,70 @@
 `― Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark`
 
 ## Themes
-* Themes of the Natural and Supernatural Wild World
-* * Animism (the world is alive with spirits like our own)
-* * The Fisher King (connections between the world and humans, they flow into each other)
+* Demon-Haunted World, with a Light in the Darkness
+* * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance
+* * Dark is not evil. Dark is solitary or lonely, without help or community. Demons thrive in the dark but that does not make the dark evil
+* * The Demon-Haunted World is a world where ignorance is driven out but not destroyed. Demons are the decayed shadow spirits of ignorance, superstition, fear, and division (hierarchy and domination) and are an allegory for the cruelty allowed to happen because of bad ideas (race, religion, national superiority) that people hold in themselves and are motivated by
+* * Demons are not the only allegorical bad monster thing but they are the truest representation of the banal evil of human ignorance, rather than the aggressive evil of violence (hate) which is corruption, or the destructive evil of exploitation (climate change, clearcutting, conquest) which is waste. These are curses (the curse of violence is corruption that breeds monsters that beget more violence, the curse of exploitation is seeing your conquests wasting to sand or ash, the curse of ignorance and division is to live in a shrinking world of darkness)
+* * Demons are not a moral incarnation, they are spirits that we call demons because their lack of all the essential virtues (harmony, togetherness, love) makes them sad, small, shriveled, hungry, scared shadows of spirits (points of light) and these bad thoughts touch others and encourage them to do these things we call bad for us and each other, but they do not cause badness (or corruption) and are not the ancestral origin of badness, and the demons will always be there where we do not shine the light and be brave to confront them (in ourselves)
+* * Demons (shadows) are not powerful themselves. They are old lies. Demons are infectious and ancient and gain power as others learn to fear or worship them, as does give them room to grow
+* * Demons are specifically the spirits of intelligent creatures with moral agency
+* * Demons are often invisible, can remain in places that have not cast light everywhere (ie, racist ideas in good people) and reflect us or are in us rather than having their own form. Demons are deadly but can be banished
+* * Demons do not possess people, but people can let in the demons and be guided by them, like Theodan was. Demons are 'full of knowledge' but that knowledge is wrong, unlike the knowledge of good spirits
+* * The Demons do not 'possess' or rule the world, they merely 'haunt' it
+* * Most 'Bad Opinions' are held by Good People (but you must still defend other good people from the effects of bad actions made from bad opinions) so most Demons are held by Good People too. You can reject even good people and side against them without hating them. You need to choose what you let other people do, too
+* Violence and Misery (cruelty, domination, greed, want, desire, etc) wound the spirit of the victim (trauma) and of the violent (also trauma) and of the land (waste, as a loaded term) all at once and traumas invite corruption (spreadable disease, creeping rot, seeping poison, or shadows) which further harms everyone and corrupts communities
+* * The Fisher King (spiritual/physical wound causes decline in the king, family, and land, the connections between the world and human flow into each other)
+* * The Old War is a summation of the cruelty of the past, all old slights and tribal identities that must be overcome to allow life to come together and for it to help heal, and be healed with, our world. Kingdoms of the Old War are built on this foundation and reflect its wrongs, and most are gone and fading (optimistic view) and the weapons it fought with are both real weapons and allegorical weapons
+* * The Old War would certainly destroy the world and all humans if it began again
+* * Humanity must move on past the violent cruelties of the Old War so that it can endure. This can mean making an accounting for the misdeeds or just burying the past and embracing each other with empathy
+* * The world is broken and cannot support life well, so the world must heal from the wounds of the Old War to be able to provide a home for life again. The world provides an example to humanity to follow
+* * Broken People and Broken Lands carry wounds, and hurts cause them to hurt others. Compassion is the cure
+* * Heroes should take upon them the corruption of the world and purify it with their good acts and sacrifices
+* Fate is a force of justice, fairness, judgment. Your destiny allows redemption and rebirth, a form of duty to each other and ourselves
+* * Fates lead us away from history
+* * Fates lead us together
+* * Fates allow us to come to terms, accept, regret, and move on from trauma
 * * Fates weave our destinies to the world and each other
-* * Magic always has a Price
-* Themes of Personally Reflecting What You Do
-* * You worship what you do (you stand for the actions that you take, not what you say)
-* * Who does the Grail serve? (he who serves the grail, you are what you do) 
-* * Despair and Regret at the injuries of 'past lives'
-* * Keep what you Kill
-* * Kill cleanly
-* Themes of Ending, Changing, Healing, and New Birth
-* * Dust to Dust (impermanence)
-* * Inevitability
-* * Change is Necessary
+* * Fates can be earned. All fates are as kind as they can be
+* * Heroes can embrace a fate of purifying the world, which requires them to drink up corruption
+* * The nature of a successful hero is to find a path to enlightenment, which allows them to purify the corruption they have taken from others and the world
+* The world is alive with living spirits, like our own spirits, that are in everything and everyone and connect us on a physical and spiritual level.
+* * Animism and Kami (the world is alive with spirits like our own)
+* * Animal Gods exist (like in Princess Mononoke or the Dain books)
+* * Everyone and everything is worthy of empathy and kindness (emapthy is not approval)
+* * Disrespectful treatment of the slain and (recent) dead can cause them to come back
+* * Where the world is broken, it is dangerous and cruel. Where people are kind, the world is whole and green
+* * Spirits are kinder where the world is more whole. Kindness heals the world as it spreads.
+* * Harmony is good and virtuous (not balance, harmony is working as a good steward of your land)
+* Broken Lands is slowly healing from the wounds of past violence (greed, hatred, dominance) and must 'move on' from the past
+* * 'Settled' ruins of Old War kingdoms are abandoned, being taken apart by humans, or being reclaimed by nature
+* * 'Unsettled' ruins are barren places of spiritual loss and despair, where history is held to and repeats, and ghosts dwell. Wastelands and Deserts, where crumbling castles set in the sand are propped up, defended, or remembered, are tragic monuments of futility, ignorance, defiance of inevitability, lack of wisdom
 * * Tyranny of History (we live in the world our history gives us)
 * * Old Ghosts (we live in a world haunted by the actions of people long gone)
-* * Failures of Memory and History
-* * Forgetting is not the same as erasing
-* * Light is Time, Dark is Timeless
-* * Running out of time
-* * Sands through the hourglass, sandcastles, sandboxes
-* * Suspended decay
-* * Create/birth a new world
-* * Demon-Haunted World
+* * Failures of Memory and History (people believe things and do things based on history that never happened)
+* Broken People must heal themselves by moving on from their past, repairing their connections to the land and each other, by rejecting violence and domination, performing self-love and self-care, gaining enlightenment
+* * The external can self reflect the internal self (but beauty is not truth) when it cries for help or is 'revealed'
+* * To be evil is not the same as to be ugly or scary. Evil can be attractive
+* * Kill cleanly. Dirty hands, bloody hands, viscera, spread disease and corruption (an allegory for acts of violence)
+* * Keep what you Kill (the dead do not rest alone, you have to make peace before you move on from old ghosts)
+* * Despair and Regret are wounds caused by the injuries and transgressions of 'past lives' and stand in the way of healing, they cause corruption and are toxic
+* Magic is an expression for the power of our connected ability (made through imagination, belief, and conviction, or effort)
+* * Magic comes on the connection between the spirit and the world and each other. It is the clearest crystallization of the ideas that togetherness, smallness, kindness, and harmony are good, that it is better to ask for help than to command, that seeking the power or glory to harm or lord over others comes at a cost of your humanity, that change is necessary and a force of creation, that violence causes corruption, that fear and ignorance hide the right paths (shed darkness) and stir the old demons, and that culture (language, history, ritual) are powerful tools that must be carefully wielded for good.
+* * Magic used for violence is tragic
+* * Magic is sadly often exploitive in nature (harvested by the labor of others, their blood, by chants to ignorance)
+* * Magic always has a Price (this price can be gentle but magic is wanted for it's power)
+* * You 'believe' what you choose to do (the grail serves he who serves the grail)
+* Embracing change is passing the torch, investing in your children's future, willingness to share, acceptance of community or of new thoughts. The world must have cycles because it must expand and must not tell others who they are
+* * Dust to Dust (impermanence) is also soil to soil, as we take we give back for others
+* * To turn soil into sand by draining it of life is the ultimate vampiric selfish cruelty
+* * Change is Necessary, transmutation and conversion (swords to plowshares)
+* * To live forever or last forever is to defy change and time
+* * Running out of time is a universal fear
+* * Light is Time, Dark is Timeless, Mist is hazy memory
+* * Gray is suspended decay: ash, burnt wood, mist, haze, dirty stone
+* * Sands through the hourglass, sandcastles, sandboxes, mixes time and broken world imagery
+* * Objective to create/birth a new world
 * Kindness is Harmony and Virtue
 * * Peoples, not Races
 * * The Journey Home is hard healing
