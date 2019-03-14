@@ -9,22 +9,20 @@ authored by Dungeonmaster Yournamer
 # Set the Scene
 Describe the session for yourself. It'll be nice as a reminder later! Also, give a good run-down on how you premise the activity of the day.
 
-# The Bait
+## The Bait
 This is the most important thing to consider! What rewards or boons are worth the risk of death or dismemberment?
 
-Getting into Needs versus Desires is serious storytelling machinery that may seem clunky and strange at first. But just asking what motivates the characters, and why that motivates them, can give your players a cool story that they can tell all by themselves, instead of you having threatened the world each week to compel them to act.
+Players are motivated by all number of different things and it is impossible to predict what situations one player will find engaging and another will find boring, confusing, or offensive. However, players of all sorts agree that meaningful choices with meaningful results are fun and empowering to play out.
 
-You may not want to do this first. Get the adventure working first, and then consider an appropriate bait.
+The best way to deliver these consistently is to identify the Needs and Desires of characters. These communicate what motivates the characters within the narrative, but they are also ways for players to communicate their expectations to the DM.
 
-Treasure is a good place to start, but this is where you should push yourself to mine backstory and character interaction for good reasons why these characters are willing to risk certain death. Doing it to "prove myself" is a good place to start. Prove what about yourself to whom?
-
-People do all kinds of crazy things to meet societal expectations, so don't just take for granted that all people and players assume bravery is virtuous and wealthy noble.
+When designing an adventure you should consider what obvious bait you can throw out there to address the wants and needs of your characters, but if nothing leaps out then set this aside and get busy plotting out the adventure. The bait will usually become more obvious as the adventure takes shape, and giving yourself extra flexibility here will let you design a reward that suits the adventure. You might be surprised how creative you can be!
 
 ### The Desires
 Try to consider having both a physical treasure to stoke their Desire for material gain and power...
 
 ### The Needs
-...and some other ephemeral reward that can address a deeper unfulfilled Need or motivation that keeps the character from being happy.a
+...and some other ephemeral reward that can address a deeper unfulfilled Need or motivation that keeps the character from being happy.
 
 ### But what if they're Murder-Hobos?
 All a team of unrepentant rat-catchers needs is a shot at the big time, but once they're running their own pirate ship or crime den, they're suddenly going to need a lot more. You tricked them into thinking about their character motivations!
@@ -32,16 +30,29 @@ All a team of unrepentant rat-catchers needs is a shot at the big time, but once
 Rule of thumb is to make sure that the presence of this bait is pretty obvious to the players. You want to offer bait to get them to bite on your adventure, not hide your treasure so that they never find it.
 
 # The Hook
-The second most important thing to consider is the hook! Since this is a fishing metaphor, think of the hook as something that hurts the heroes if they go any direction except toward greater danger. In this way, the hook steers the players subtly but does not restrict their options.
+The second most important thing to consider is the hook! Since this is a fishing metaphor, think of the hook as something that hurts the heroes if they go any direction except toward greater danger. In this way, the hook steers the players subtly but does not restrict their options. 
 
-Put another way, the kidnapped villager isn't the hook--they're bait, a chance to be seen as a hero! The clock ticking down to utter disaster is the hook.
+Put another way, kidnapped villagers aren't a hook--they're bait, a chance to be seen as a hero! The setting sun, while knowing that the villagers are to be sacrificed to a werewolf demigod under the light of the full moon, tonight, is a hook.
 
-Remember that going toward danger is what you want and should be rewarded when at all possible. Matt didn't expect his heroes to venture into the mysterious fog after having just had a grueling fight, but they actually made their life easier and more interesting by going toward danger.
+In that situation just asking "How long do your characters spend planning their next move?" is add some panic.
 
-That's taking the hook and getting reeled in.
+Hooks should also have a good way of communicating their presence, or else it can feel punitive and arbitrary. The urgency of a ticking clock is a good hook if the players can tell how much time is passing, but a terrible one if they cannot.
+
+Worse, a hook that you cannot interact with will have no good way of steering players back in the right direction. Hooks have to communicate where they are so that players can follow them, and they should help establish the expected boundaries of the adventure in a way that encourages engagement with the plot and discourages leaving the play area.
+
+Remember that going toward danger (and strangeness) is what you want them to do and should be rewarded when at all possible. That's taking the hook and getting reeled in.
+
+### Set The Hook
+What does the hook say will happen to the characters, their community, and their world? What are the costs of staying at home or walking away? How can it be made very clear what the hook threatens to do if they fail?
+
+The reason for the hook is narrative but the exercise of it is a pro-social game mechanic. Players perform all manner of disruptive behavior if they assume that you have prepared a devious plan to destroy them and their success is to be found by undermining your preparations. This is the normal way to approach many games, where the designer creates ambushes and impossible situations and then rewards creative thinking or situational awareness. This is especially true for Harrison Ford inspired characters that just want to get their money and stay out of trouble, which is not only good thinking but natural for the kind of person who puts themselves into danger for money!
+
+The hook is a way to subvert this antisocial behavior at the table by inverting the risk assessment. If the DM is working with the players to steer them along the safest path to victory then the hook feels more like a legitimate threat that exists on the borders of the 'decision tree' and less like a punitive tool for steering players.
+
+You want the hook to get really well 'set' into the characters so that they can make meaningful decisions and not just flail around or get resentful. They do not have to trust the world of the game in order to trust you the DM. The hook is a way for you to set up a 'third party' 
 
 ### Yank The Hook
-It would probably also be smart to consider what happens if the players begin to waste time or get lost and frustrated.
+Consider what happens to the game if the players begin to waste time, or act out, or just get lost and frustrated. What can you do to get things moving, back in theme, and back on track?
 
 Does the giant they escaped pick up on their scent? Is the tomb full the restless dead? Do they start running out of torches? Yank on that hook!
 
@@ -52,7 +63,9 @@ Does the giant they escaped pick up on their scent? Is the tomb full the restles
 
 > Raymond Chandler, author of the The Big Sleep
 
-The best kinds of hook-yanks open a new way forward while also raising the stakes and threat level. Random encounters are a classic way D&D lets the DM control the pace of activity, so let us pause a moment to think up a few seemingly random events that would get the session moving again.
+The best kinds of hook-yanks open a new way forward while also raising the stakes and threat level. 
+
+Random encounters are a classic way D&D lets the DM control the pace of activity, so let us pause a moment to think up a few seemingly random events that would get the session moving again.
 
 If you want, go ahead and customize this list of random events that I think would work in almost any session.
 
