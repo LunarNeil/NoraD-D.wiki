@@ -131,6 +131,55 @@
 
 ## Setting Requirements
 
+`“I worry that, especially as the Millennium edges nearer, pseudoscience and superstition will seem year by year more tempting, the siren song of unreason more sonorous and attractive. Where have we heard it before? Whenever our ethnic or national prejudices are aroused, in times of scarcity, during challenges to national self-esteem or nerve, when we agonize about our diminished cosmic place and purpose, or when fanaticism is bubbling up around us - then, habits of thought familiar from ages past reach for the controls.`
+
+`The candle flame gutters. Its little pool of light trembles. Darkness gathers. The demons begin to stir.” `
+`― Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark`
+
+## Themes
+* Themes of the Natural and Supernatural Wild World
+* * Animism (the world is alive with spirits like our own)
+* * The Fisher King (connections between the world and humans, they flow into each other)
+* * Fates weave our destinies to the world and each other
+* * Magic always has a Price
+* Themes of Personally Reflecting What You Do
+* * You worship what you do (you stand for the actions that you take, not what you say)
+* * Who does the Grail serve? (he who serves the grail, you are what you do) 
+* * Despair and Regret at the injuries of 'past lives'
+* * Keep what you Kill
+* * Kill cleanly
+* Themes of Ending, Changing, Healing, and New Birth
+* * Dust to Dust (impermanence)
+* * Inevitability
+* * Change is Necessary
+* * Tyranny of History (we live in the world our history gives us)
+* * Old Ghosts (we live in a world haunted by the actions of people long gone)
+* * Failures of Memory and History
+* * Forgetting is not the same as erasing
+* * Light is Time, Dark is Timeless
+* * Running out of time
+* * Sands through the hourglass, sandcastles, sandboxes
+* * Suspended decay
+* * Create/birth a new world
+* * Demon-Haunted World
+* Kindness is Harmony and Virtue
+* * Peoples, not Races
+* * The Journey Home is hard healing
+* * Community is vital (families and friends)
+* * Homes are reflections of the self
+* * Kitchen magic is benign and good
+* * Danger and Adventure wound you (change you)
+* * Happy people don't Adventure (leaving home as being lost, searching, or forgotten)
+* * Misery is not caused by individuals alone, but by systems that allow it
+* * Magic has a Language (speaking is a connection, understanding is remembering)
+* Violence is Transfigurative
+* * The strangeness of the violent
+* * Violence disrupts the natural world
+* * Seeking the power to do violence begets Monsters
+* * Monsters are disharmonious (they are a mishmash)
+* * Trade humanity for power
+* * Everything has a Price
+
 ## Systems
 * Exploration
 * * One Day Dungeons (many small interesting things)
@@ -209,50 +258,6 @@
 * * Gold can be used to buy experiences (training, travel to special locales, etc) which grant XP
 * * Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic or Masterwork, +20 = Divine
 * * Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
-
-## Themes
-* Themes of the Natural and Supernatural Wild World
-* * Animism (the world is alive with spirits like our own)
-* * The Fisher King (connections between the world and humans, they flow into each other)
-* * Fates weave our destinies to the world and each other
-* * Magic always has a Price
-* Themes of Personally Reflecting What You Do
-* * You worship what you do (you stand for the actions that you take, not what you say)
-* * Who does the Grail serve? (he who serves the grail, you are what you do) 
-* * Despair and Regret at the injuries of 'past lives'
-* * Keep what you Kill
-* * Kill cleanly
-* Themes of Ending, Changing, Healing, and New Birth
-* * Dust to Dust (impermanence)
-* * Inevitability
-* * Change is Necessary
-* * Tyranny of History (we live in the world our history gives us)
-* * Old Ghosts (we live in a world haunted by the actions of people long gone)
-* * Failures of Memory and History
-* * Forgetting is not the same as erasing
-* * Light is Time, Dark is Timeless
-* * Running out of time
-* * Sands through the hourglass, sandcastles, sandboxes
-* * Suspended decay
-* * Create/birth a new world
-* * Demon Haunted World
-* Kindness is Harmony and Virtue
-* * Peoples, not Races
-* * The Journey Home is hard healing
-* * Community is vital (families and friends)
-* * Homes are reflections of the self
-* * Kitchen magic is benign and good
-* * Danger and Adventure wound you (change you)
-* * Happy people don't Adventure (leaving home as being lost, searching, or forgotten)
-* * Misery is not caused by individuals alone, but by systems that allow it
-* * Magic has a Language (speaking is a connection, understanding is remembering)
-* Violence is Transfigurative
-* * The strangeness of the violent
-* * Violence disrupts the natural world
-* * Seeking the power to do violence begets Monsters
-* * Monsters are disharmonious (they are a mishmash)
-* * Trade humanity for power
-* * Everything has a Price
 
 ## Critters
 * --
