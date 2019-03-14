@@ -177,59 +177,82 @@
 * * Future History (prophecies, visions)
 
 ## Mechanics
-* Mortal Attributes
-* Heroic Traits
-* Story
-* Track Age of Character
-* Physical HP
-* Ablative Story HP
-* Expanded Combat Action List
-* Combat Encounter Skills
-* Early Access to Defining Class Benefits
-* Buy XP with Gold
-* Buy Skills with XP
-* Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic, +20 = Divine
-* Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
+* Judgement Calls
+* * DMs determine how 'risky' or dangerous a situation is
+* * DMs determine when a problem is 'interesting' enough to warrant dice
+* * Players determine what is a 'reasonable' solution to a problem the DM put to them
+* * DMs determine how 'effective' are the solutions the players put to them
+* * DMs resolve a situation and determine what 'consequences' the players experience
+* * Players determine which events in the story match their character cores
+* Narrative Hero Design
+* * Early Access to Class Benefits
+* * Character Core: their story, their fates, their key themes, and their plot momentum
+* * * Story: the mundane history and plot hooks of the character
+* * * Fates: the heroic paths the character is on
+* * * Themes: needs a better title, but a list of which world conflicts they exist in tension with
+* * * Plot Momentum: needs a better title, but a thing to track movement or milestone progress toward their next steps in the main plot, their own story, and the fates and themes. Basically, an XP system mixed with milestones and narrative networking/connections.
+* * Procedural Core: the conflict resolution numbers, special rules, mix of heroic and mortal attributes
+* * * Mortal Attributes: the mundane abilities of the character, outside of narrative, fate, or heroic context
+* * * * Age: the physical age of the character
+* * * Heroic Traits: the exceptional conflict resolution abilities of the character, these are essential characteristics
+* * * Hitpoints: a small pool of mortal HP under two layers of ablative heroic and narrative HPs
+* * * * Stress and Trauma: a result of being put into dangerous or violent or upsetting situations, trauma provides the same mechanical value as a physical wound (increases cost of injury) but provides roleplaying options rather than mechanical liabilities
+* * * * Conviction: maybe a pool of this to be your drama points, may be related to stress and pushing yourself
+* * * * Giving In: choosing to drop or concede on your own turn prevents an enemy from deleting you once you no longer can put up a fight
+* * * Skills: the task resolution numbers, mundane and heroic, used whenever you want to resolve a task or a conflict
+* * * * Combat Skills: skills used in combat
+* * * * Actions: options to use trained skill applications or maneuvers, includes combat maneuvers
+* Narrative Hero Advancement
+* * Characters gain XP by interacting with their character cores and exerting effort in the field
+* * Mundane XP is used to gain Skills and other mortal attributes
+* * Heroic XP is used to advance your level and gain Heroic Traits
+* * Gold can be used to buy experiences (training, travel to special locales, etc) which grant XP
+* * Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic or Masterwork, +20 = Divine
+* * Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
 
 ## Themes
-* Animism
-* The Fisher King
-* The Land and the King are one
-* Who does the grail serve?
-* Dust to Dust
-* Peoples, not Races
-* Despair and Regret
-* Inevitability
-* Transfigurative and Transgressive Monstrosity
-* Change is Necessary
-* Tyranny of History
-* Failures of Memory and History
-* Everything has a Price
-* Magic always has a Price
-* Keep what you Kill
-* You are what you do
-* You worship what you do
-* Kill cleanly
-* The strangeness of the violent
-* The horrors of violence
-* Adventure changes you
-* Trade humanity for power
-* Systemic Problems
-* Light is Time, Dark is Timeless
-* Fate
-* Incrementalism vs Revolutions
-* Categeories vs Unity
-* Kami and Nature Spirits
-* Home and family are the greatest rewards
-* Happy people don't adventure
-* The journey home
-* Kitchen magic is benign and good
-* Running out of time
-* Sands through the hourglass, sandcastles, sandboxes
-* Suspended decay
-* Create/birth a new world
-* Demon Haunted World
-* Magic has a Language
+* Themes of the Natural and Supernatural Wild World
+* * Animism (the world is alive with spirits like our own)
+* * The Fisher King (connections between the world and humans, they flow into each other)
+* * Fates weave our destinies to the world and each other
+* * Magic always has a Price
+* Themes of Personally Reflecting What You Do
+* * You worship what you do (you stand for the actions that you take, not what you say)
+* * Who does the Grail serve? (he who serves the grail, you are what you do) 
+* * Despair and Regret at the injuries of 'past lives'
+* * Keep what you Kill
+* * Kill cleanly
+* Themes of Ending, Changing, Healing, and New Birth
+* * Dust to Dust (impermanence)
+* * Inevitability
+* * Change is Necessary
+* * Tyranny of History (we live in the world our history gives us)
+* * Old Ghosts (we live in a world haunted by the actions of people long gone)
+* * Failures of Memory and History
+* * Forgetting is not the same as erasing
+* * Light is Time, Dark is Timeless
+* * Running out of time
+* * Sands through the hourglass, sandcastles, sandboxes
+* * Suspended decay
+* * Create/birth a new world
+* * Demon Haunted World
+* Kindness is Harmony and Virtue
+* * Peoples, not Races
+* * The Journey Home is hard healing
+* * Community is vital (families and friends)
+* * Homes are reflections of the self
+* * Kitchen magic is benign and good
+* * Danger and Adventure wound you (change you)
+* * Happy people don't Adventure (leaving home as being lost, searching, or forgotten)
+* * Misery is not caused by individuals alone, but by systems that allow it
+* * Magic has a Language (speaking is a connection, understanding is remembering)
+* Violence is Transfigurative
+* * The strangeness of the violent
+* * Violence disrupts the natural world
+* * Seeking the power to do violence begets Monsters
+* * Monsters are disharmonious (they are a mishmash)
+* * Trade humanity for power
+* * Everything has a Price
 
 ## Critters
 * --
