@@ -5,10 +5,12 @@
 * Body [[Health]]
 * Deeds [[Background]]
 * Deeds [[Classes]] Base Classes could be Professions, Occupations, etc?
+* Deeds [[Social Classes]] Base Classes could be Professions, Occupations, etc?
 * Deeds [[Level-Ups]] to the base heroic level
 * Deeds [[Bonus Health]]
 * Deeds [[Equipment]]
 * Fate [[Heroic Traits]] Traits, Ideals, Bonds, Flaws
+* Fate [[Path]] Destiny, Curse, Purpose
 * Fate [[Alignment]] when used, could be replaced with some other kind of oath, pact, destiny, or whatever
 * Fate [[Magics]]
 * ========================
@@ -207,9 +209,11 @@
 * * Change is Necessary, transmutation and conversion (swords to plowshares)
 * * To live forever or last forever is to defy change and time
 * * Running out of time is a universal fear
+* * The Dreams of Dead Men
 * * Light is also symbolic of Time, of things changing, energy being added, motion, the future
 * * Dark is also symbolic of Timelessness, of things waiting, or forgotten, stillness, the past
 * * Mist and Fog is symbolic of the magic of memory, belief, thoughts. It obscures shapes and paths, it hides the fullness of things, you need light to guide you or you can become lost, but it can be beautiful, and quiet and soft, and mist is not too cold or to hot, and it can be comforting when you are safe and you fear not the beasts unseen
+* * Private Worlds created from your own belief and desire and memory (Independent pocket dimensions aka Dreams aka Nightmares available to anyone who can contact the outsiders, who are sympathetic and try to offer exit) where 'parts of you' go when your spirit gets shattered or is unable to resolve something in the real world, can spill over into the real world
 * * Green of sunny fields are life and positive change, transmutation, complete cycles of life and rebirth, feeding and nurturing the future. Tall trees that blot out the light below break that cycle, but life is not innately 'good' and it is the nature of life (tall trees) to be ambitious, selfish, to compete, to conquer, to favor the strong over the weak, to favor copies of yourself over copies of your neighbor. The state of nature is balanced but it is often cruel. Life captures resources from the land and walls them off to create itself. Only in death is all life once again generous. The cycle is what allows life to be virtuous. Humility and kindness and the wisdom of suffering are virtues that make life worth sharing. It is the gift of man to have the capacity for wisdom and moral agency, and to be good stewards and shepherds and to choose to sacrifice, as well as to seek harmony
 * * Gray is suspended decay or quiet lifelessness: ash, burnt wood, mist, haze, dirty stone
 * * Sand is inevitable decay and collapse, impermanence. Resisting change can bring a curse of wasting and cause things to decay to sand. Sand is used in much imagery of decay and time: sands through the hourglass, castles made of sand, stones and structures and statues decaying into sand
@@ -279,8 +283,33 @@
 * Fate
 * * Heroic Fates
 * * Future History (prophecies, visions)
+* * Luck (fate) bends to local gods (and spirits) which include traditions, expectations, stories, etc
+* Displaced Peoples
+* * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
+* * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
 
 ## Mechanics
+* Attack by Moving: travel into a shared square to attack. provoke an attack by moving to or through enemy square. Ante up counterattacks or multi-attacks. May declare a focused attack during the move.
+* Curses all over the place.
+* Exploring the territory
+* * The Map is not the territory
+* * Exploring the map/territory as a West Marches premise or pilgrimage 
+* The Road / The Path
+* * The Road(s) connects high population with farms/resources to maintain those populations. The Road is dotted with guard stations, taxation assessment stations, towns, places to stop, sleep, eat, and so on. Roads naturally funnel activity between major hubs down certain avenues and so population settles along roads
+* * Pathway of lowest possible risk to connect hubs on the map
+* * Off of the Path is increasingly dangerous in 'regions' measured by travel time from the road
+* Magic Crystals with Aether as banked magic
+* * Aether is 'breath' or magic wind
+* * Magic 'Crystal' aka glass made from sands, like a bottle of 'aether' or 'magic breath' which works like magic battery or a light bulb, but also a narcotic (opium smoke?) broken into like smelling salt vials
+* * Bad Capitalism represented as a kind of labor-extracted Magic (wealth). Can be passed down through families, banked, takes a long time to build up, needs some kind of state favoritism to collect and concentrate, needs infrastructure. Transferrable and generated through the work of many, but can be harvested and given to just one via a system that gives the right to funnel it through to just them. Represented perhaps akin to a 'Focusing Runestones' that gets empowered by the work of many, but which only responds to one person, or only by people further up the chain
+* * Magic 'natural resources' (like oil) which grant magic (money) and can be fought over
+* * Magic economy: taxes and state currency? Magic extraction machinery = churches, faith exercises, state religions, veneration of leaders? Maybe but there also needs to be an idiotic time-wasting labor aspect to this which really hammers it home that this is something which alienates you from the merit of what you do, that you're doing just a part of something that benefits you little directly, and that what you are given in return is not the same thing as how valuable it was to you (in time or literally in terms of the value of what it was you made). These tasks aren't meaningless but they are needlessly exploitive and usually part of a service industry that serves those in power
+* * Magic can be represented bureaucratically (tomes, rituals, agencies, etc) 
+* * Seeing Stones (silver mirrors, bowls, or crystal balls that work like cellphones and are very breakable and a light source)
+* * Luxury Magic is intoxicating, expensive, may leave a stink but doesn't create smog. Cheap and Dirty magic creates smoke, smog, ozone, etc. Pipe Smoke/Mist/Fog is a natural magic.
+* Early Warning
+* * Let players know when they are messing with the lives of the locals
+* * Let players know when they are entering especially dangerous terrain
 * Pacing
 * * 90 minutes 'acts' that ends at cliffhangers (bridge) or resolution with hook
 * * One session could be two 90 minute sessions with a 10-minute intermission in between
@@ -300,13 +329,23 @@
 * * Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Narrative Hero Design
 * * Early Access to Class Benefits
+* * Hillfolk Relationship Network (what do you want from each of these people?)
+* * * Connections are vital for keeping you tethered to the world, keeping you with hope and love, recovering from trauma or building resiliency
+* * * Relationships imply a two-way connection
+* * * Relationships also help keep you from getting relationships with bad things
+* * Character Flaws that the player tries to steer them away from--flaws are 'bad impulses' but not insurmountable, just surmountable at the cost of effort, energy, or options
 * * Access to change, favor, or expand 'options' as you advance rather than just more 'power' to throw around
 * * Character Core: their story, their fates, their key themes, and their plot momentum
+* * * Back of sheet full of flaws to overcome?
+* * * Personal norms are also like phobias and disabilities (like "The King's Speech" with needing to give a speech) but they could be really useful for forcing players to think about the kind of person their character is going to be? Would also be good if there are a set of 'personal norms' for player characters that define the things they can do or not do easily. Is the character able to start a fight? Steal from someone? Rob someone? Murder someone? Can they get up and speak in front of a crowd?
+* * * Social norms? This allows GMs to build a set of "external norms" which encourage players to act a certain way (ie, the way the GM needs them to act to advance the story) without having to actually restrain the player's choices
 * * * Story: the mundane history and plot hooks of the character
 * * * Fates: the heroic paths the character is on
 * * * Themes: needs a better title, but a list of which world conflicts they exist in tension with
 * * * Plot Momentum: needs a better title, but a thing to track movement or milestone progress toward their next steps in the main plot, their own story, and the fates and themes. Basically, an XP system mixed with milestones and narrative networking/connections.
 * * Procedural Core: the conflict resolution numbers, special rules, mix of heroic and mortal attributes
+* * * Clearly stated Dramatic Encumbrance for things that are absurd or cause a lot of disruptive 'drag' so that if they slip by or get in some way, everyone knows how it becomes a weakness too
+* * * Penalties for your Benefits: for example, Tieflings are better at pickpocketing but worse at being sneaky once people see they are there because people watch them closer. Benefit to charisma but others are wary because of it. Layer in 'responsive drawbacks' that require players to finesse their bonus into working, turns strengths into drawbacks and then lets them express drawbacks as strengths -- cool stuff and makes the world feel responsive
 * * * Mortal Attributes: the mundane abilities of the character, outside of narrative, fate, or heroic context
 * * * * Age: the physical age of the character
 * * * Heroic Traits: the exceptional conflict resolution abilities of the character, these are essential characteristics
@@ -327,8 +366,18 @@
 
 ## Critters
 * --
+* Superior Folks (antagonists would be better off exemplfying negative 'superior' characteristics in status quo contexts, like competitiveness and such, and not exemplifying threats to the status quo and repeating that ugliness, or difference, or strangeness equals wrongness and subhumanness)
+* * No Invading Horde Peoples (please no ratfolk)
+* * No Subhuman Peoples (please no dumb or gross subhumans that are somehow a threat to everyone else)
+* * No Violent Savages (please no tribal orcs)
+* * No Magical Noble Savages either (please no shamanistic tribal orcs either)
+* * No Social Corruptors (please no comopolitan decadent social decay peoples)
+* * Yes to otherness being expressed as okay, with strange people having ideas that are still valuable, virtuous, and noble
+* --
 * The Flesh
 * The Rot
+* Gross Mosquito People that provide zilch to anyone and should just be terminated
+* Mad Gods (completely disorganized in thought, who exists for revenge against someone long passed on)
 * --
 * Homunculi (Isz or other gross cauldron-born nonsense monster)
 * Ooze (fan favorites)
@@ -384,6 +433,9 @@
 * * * Chosen
 * * * Hero (a cut above, supernatural)
 * * * Immortal
+* * * Errant Robot Knights of the Round Table (palatines, Paladins)
+* * * War Golems
+* * * Angels
 * * * Sun King
 * * * Vampire
 * * * Revenant
@@ -417,6 +469,7 @@
 * * * * * * Private Army
 * * * * * * Faithful Army
 * * * * * * * Temple Knights
+* * * * * * * Church of the Unbroken Circle (flaming branding iron)
 * * * * * * * Faith Assassin
 * * * * * * * Kung Fu School
 * * * * * Covert Fighter
