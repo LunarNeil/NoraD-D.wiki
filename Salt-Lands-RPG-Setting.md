@@ -137,8 +137,10 @@
 `― Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark`
 
 ## Themes
+* Fantasy of Ultimate Purpose
+* * Our ultimate purpose is to be good to each other and to shepherd the world. We should be unselfish and work toward greater goods. Our virtue is our moral agency and our ability to work together across the gulf of time, so we should work together with our future selves to create the kind of world we wish we lived in now
 * Demon-Haunted World, with a Light in the Darkness
-* * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance
+* * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance (lanterns and lightsabers are ways to 'carry the light' to dark places and serve as ways to call people to you, to rally them to you in dark times, to let them know that you are there and stand with them. Lightsabers would be less a weapon than a statement of purpose, to be a rallying point for those seeking the light)
 * * Dark is not evil. Dark is solitary or lonely, without help or community. Demons thrive in the dark but that does not make the dark evil
 * * The Demon-Haunted World is a world where ignorance is driven out but not destroyed. Demons are the decayed shadow spirits of ignorance, superstition, fear, and division (hierarchy and domination) and are an allegory for the cruelty allowed to happen because of bad ideas (race, religion, national superiority) that people hold in themselves and are motivated by
 * * Demons are not the only allegorical bad monster thing but they are the truest representation of the banal evil of human ignorance, rather than the aggressive evil of violence (hate) which is corruption, or the destructive evil of exploitation (climate change, clearcutting, conquest) which is waste. These are curses (the curse of violence is corruption that breeds monsters that beget more violence, the curse of exploitation is seeing your conquests wasting to sand or ash, the curse of ignorance and division is to live in a shrinking world of darkness)
@@ -192,6 +194,8 @@
 * * Keep what you Kill (the dead do not rest alone, you have to make peace before you move on from old ghosts)
 * * Despair and Regret are wounds caused by the injuries and transgressions of 'past lives' and stand in the way of healing, they cause corruption and are toxic
 * Magic is an expression for the power of our connected ability (made through imagination, belief, and conviction, or effort)
+* * Magic usage cost modifiers: simpler effects, shorter effects, and faster effects are cheaper. Favor limited expressions of magic--if it does just one thing in a simple way, it's cheaper. This should let it get used, but let it be truly fantastic when people do something 'expensive' with their effects
+* * Oppression is a form of power, and the powerful don't get oppressed. Mages who have great innate power would become oppressors or part of the higher valued parts of society, not the oppressed or enslaved. Make sure that innate magic is used more like class or title, that earned magic is more like fame or money, and that traded-for magic is more like an allegiance or alliance. Very little magic should come from 'pure learning' but what does should be similar to other forms of wisdom, philosophy, or science
 * * Magic comes on the connection between the spirit and the world and each other. It is the clearest crystallization of the ideas that togetherness, smallness, kindness, and harmony are good, that it is better to ask for help than to command, that seeking the power or glory to harm or lord over others comes at a cost of your humanity, that change is necessary and a force of creation, that violence causes corruption, that fear and ignorance hide the right paths (shed darkness) and stir the old demons, and that culture (language, history, ritual) are powerful tools that must be carefully wielded for good.
 * * Magic used for violence is tragic
 * * Magic is sadly often exploitive in nature (harvested by the labor of others, their blood, by chants to ignorance)
@@ -277,6 +281,10 @@
 * * Future History (prophecies, visions)
 
 ## Mechanics
+* Pacing
+* * 90 minutes 'acts' that ends at cliffhangers (bridge) or resolution with hook
+* * One session could be two 90 minute sessions with a 10-minute intermission in between
+* * Downtime should be useful to build connections, heal (in all senses) and recover, and to plan
 * Judgement Calls
 * * Players announce 'Actions' which may include a roll but not automatically trigger a result
 * * DMs may ask to 'check' the character or start a 'contest' between two actors or put forward a 'challenge' that lets players coordinate to throw a bunch of skill rolls at something that is dramatic and verbose.
@@ -288,8 +296,11 @@
 * * DMs determine how 'effective' are the solutions the players put to them
 * * DMs resolve a situation and determine what 'consequences' the players experience
 * * Players determine which events in the story match their character cores
+* Warrior Culture
+* * Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Narrative Hero Design
 * * Early Access to Class Benefits
+* * Access to change, favor, or expand 'options' as you advance rather than just more 'power' to throw around
 * * Character Core: their story, their fates, their key themes, and their plot momentum
 * * * Story: the mundane history and plot hooks of the character
 * * * Fates: the heroic paths the character is on
@@ -349,8 +360,9 @@
 * * * Animal Ghosts (see ghosts)
 * * * Wildlife Faerie (see faerie)
 * * Ghosts (spirits of humans)
-* * * Wraith (some sort of ex-human spirit nasty)
-* * * Lich (if at all)
+* * * Wraith (see above)
+* * * Bloodsoaked Warriors (see wraiths)
+* * * Bone Collectors (hill butcher crows)
 * * Shadows (spirits of wounded nature, maybe spirits of dead small gods?)
 * * Supernatural Critters
 * * Great Spirits
