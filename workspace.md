@@ -291,3 +291,126 @@
 * * 90 minutes 'acts' that ends at cliffhangers (bridge) or resolution with hook
 * * One session could be two 90 minute sessions with a 10-minute intermission in between
 * * Downtime should be useful to build connections, heal (in all senses) and recover, and to plan
+
+# Peoples and Spirits
+* --
+* Superior Folks (antagonists would be better off exemplfying negative 'superior' characteristics in status quo contexts, like competitiveness and such, and not exemplifying threats to the status quo and repeating that ugliness, or difference, or strangeness equals wrongness and subhumanness)
+* * No Invading Horde Peoples (please no ratfolk)
+* * No Subhuman Peoples (please no dumb or gross subhumans that are somehow a threat to everyone else)
+* * No Violent Savages (please no tribal orcs)
+* * No Magical Noble Savages either (please no shamanistic tribal orcs either)
+* * No Social Corruptors (please no comopolitan decadent social decay peoples)
+* * Yes to otherness being expressed as okay, with strange people having ideas that are still valuable, virtuous, and noble
+* --
+* The Flesh
+* The Rot
+* Gross Mosquito People that provide zilch to anyone and should just be terminated
+* Awake - Monsters that only come at the very dead of night. If you are sleeping and indoors you're okay. Noise and happiness get their attention. They want to gnaw your bones. Black wind or dead raven monster men. Steal the bones of the dead before raiding others. Mostly come into conflict with other criminals who haunt the night. May leave weapons or treasures to tempt others into violence so they can have the remains, or may attack directly. Prefer to prey on the mentally weakened and out in the field will try to keep you awake with screams and harassment until you surrender and are killed. Nightmares not monsters, they need you to perceive them so they can track and chase you better. They may be able to perceive you in conventional ways but they may really rely on that nightmare vision for confidence. Part of the Victorian Nightmares setting
+* Mad Gods (completely disorganized in thought, who exists for revenge against someone long passed on)
+* --
+* Homunculi (Isz or other gross cauldron-born nonsense monster)
+* Dragons (Relationship between dragons and worms. Worms are larval dragons and the dragon curse is a case of brainworms. Worms may be transmitted by dragon blood)
+* Parasitic Brain Worms (combination of the Gouaould and the Pink Floyd fascist worms that symbolize things and thoughts that rot your brain. Gives the wormfood special senses, which allows them to percieve the weak, the sickly, the ones who don't fit in or follow the worms, and grants a special connection to each other, like a psychic or empathic bond, which allows them to speak and understand a symbolic code. Founds cults and breeds humanity for purity to make them better hosts and eventually to replace them.)
+* Ooze (fan favorites)
+* Make a fantasy antangonist folk (the worms) that are definitively fascist - grand history, superiority, innate drive to dominate and conquer, blood purity, destiny to rise up, and make them completely horrible destructive to themselves and others. Maybe they are part of a cycle of destruction?
+* --
+* Constructs
+* * War Golems
+* * Angels
+* * Beastmen
+* --
+* Demons
+* --
+* Quiet Spirits (departed, contented, respected, resting, absent, despaired, silenced)
+* Unquiet Spirits (living, benevolent, curious, becoming, vengeful, wounded)
+* * Wildlife
+* * * 'Free Energy' Food Source (supercharge ecosystem)
+* * * Angry Trees
+* * * Angry Fungi
+* * * * Fungimen?
+* * * Insects
+* * * Animals
+* * * * Wolves (and lycanthropes)
+* * * * Big Rodents
+* * * * Snakes 
+* * * * Spiders (everyone hates these)
+* * * * Dinosaurs
+* * * * Birds (and dinobirds)
+* * * Beasts (like monsters, but of the animal realm)
+* * * Animal Gods
+* * * Animal Ghosts (see ghosts)
+* * * Wildlife Faerie (see faerie)
+* * Ghosts (spirits of humans)
+* * * Wraith (see above)
+* * * Bloodsoaked Warriors (see wraiths)
+* * * Bone Collectors (hill butcher crows)
+* * Shadows (spirits of wounded nature, maybe spirits of dead small gods?)
+* * Supernatural Critters
+* * Great Spirits
+* * * Small Gods
+* * * Animal Gods (see wildlife)
+* * * Colossi (presumably?)
+* * * Outer Gods
+* * * Old Gods
+* * * Old Ones
+* * * Dragon (spirits of greed?)
+* * Faerie (both the outer fae and the 'nature sprite' fae)
+* * * Changeling
+* * * Goblin
+* * * Gnome
+* * * Sprite
+* * * Troll
+* * * Hag (not a fan of this placement but it kinda fits)
+* * People
+* * * Chosen
+* * * Hero (a cut above, supernatural)
+* * * Immortal
+* * * Errant Robot Knights of the Round Table (palatines, Paladins)
+* * * War Golems
+* * * Angels
+* * * Sun King
+* * * Vampire
+* * * Revenant
+* * * Hollow
+* * * Lycanthrope
+* * * Ogre
+* * * Ghoul
+* * * Worm Cultist
+* * * Monsters (defined as 'transgressive' half-and-half human things)
+* * * Human Ghosts (see ghosts)
+* * * * Warriors
+* * * * * Knight
+* * * * * Bandit
+* * * * * * Mobsters
+* * * * * * Angry Mob
+* * * * * Soldier
+* * * * * * Veteran
+* * * * * * Irregular
+* * * * * * Conscript
+* * * * * * Regular Levvy
+* * * * * * Legionnaire
+* * * * * * Centurion
+* * * * * * Praetorian
+* * * * * Mercenary
+* * * * * * Mercenary Levvy
+* * * * * * Mercenary Guild (such as the viking guard)
+* * * * * * Licensed Pirates
+* * * * * * Licensed Adventurers
+* * * * * * Mercenary Knight (Lu Bu and other sellsword heroes)
+* * * * * * Professional Soldier
+* * * * * * Private Army
+* * * * * * Faithful Army
+* * * * * * * Temple Knights
+* * * * * * * Church of the Unbroken Circle (flaming branding iron)
+* * * * * * * Faith Assassin
+* * * * * * * Kung Fu School
+* * * * * Covert Fighter
+* * * * * * Guerilla
+* * * * * * Partisan
+* * * * * * Court Spy
+* * * * * * Shinobi Cell
+* * * * * * Rogues Guild
+* * * * * * Detective
+* * * * * * Stalker
+* * * * * * Hunter
+* --
