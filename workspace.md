@@ -7,16 +7,110 @@
 * Monster Ecology
 * Broken Tropes
 
-# Themes, Settings, Mechanics, and Systems
-
-## Lore and Metanarrative Setting Fluff
+## Lore
 * World in the process of healing
+* * Objective to create/birth a new world
 * Curses all over the place.
 * Displaced Peoples
 * * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
 * * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
 
+#### Demon-Haunted World
+* Demon-Haunted World, with a Light in the Darkness
+* * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance (lanterns and lightsabers are ways to 'carry the light' to dark places and serve as ways to call people to you, to rally them to you in dark times, to let them know that you are there and stand with them. Lightsabers would be less a weapon than a statement of purpose, to be a rallying point for those seeking the light)
+* * Dark is not evil. Dark is solitary or lonely, without help or community. Demons thrive in the dark but that does not make the dark evil
+* * The Demon-Haunted World is a world where ignorance is driven out but not destroyed. Demons are the decayed shadow spirits of ignorance, superstition, fear, and division (hierarchy and domination) and are an allegory for the cruelty allowed to happen because of bad ideas (race, religion, national superiority) that people hold in themselves and are motivated by
+* * Demons are not the only allegorical bad monster thing but they are the truest representation of the banal evil of human ignorance, rather than the aggressive evil of violence (hate) which is corruption, or the destructive evil of exploitation (climate change, clearcutting, conquest) which is waste. These are curses (the curse of violence is corruption that breeds monsters that beget more violence, the curse of exploitation is seeing your conquests wasting to sand or ash, the curse of ignorance and division is to live in a shrinking world of darkness)
+* * Demons are not a moral incarnation, they are spirits that we call demons because their lack of all the essential virtues (harmony, togetherness, love) makes them sad, small, shriveled, hungry, scared shadows of spirits (points of light) and these bad thoughts touch others and encourage them to do these things we call bad for us and each other, but they do not cause badness (or corruption) and are not the ancestral origin of badness, and the demons will always be there where we do not shine the light and be brave to confront them (in ourselves)
+* * Demons (shadows) are not powerful themselves. They are old lies. Demons are infectious and ancient and gain power as others learn to fear or worship them, as does give them room to grow
+* * Demons are specifically the spirits of intelligent creatures with moral agency. They are the same thing as other intelligent creature spirits (the term basically only means 'wise spirit' and is not itself a term of fear) but the colloquial usage would be to describe spirits as 'spirits' and spirits that give wisdom as 'demons' and especially spirits that give dubious or bad wisdom, since 'good wisdom' could be found (in abundance) from nature spirits. Since being 'good' is the default for people (I'm optimistic) then the ones most motivated to make you act a certain way, or act outside the norm, or search for things outside the known, are the demons
+* * Demons are corrupted spirits the same way that monsters are corrupted people. Corruption is what happens when hate, pain, and fear dig into you and cut you off from others. The sickness, alteration, and empowerment that result from this shift is essentially an 'alignment shift' to evil, so this seems to imply some form of dualism between the whole realm of positive interactions to the realm of negative ones. Corruption implies that bad thoughts, violent actions, and even self-hate or self-fear can cause wounds to your spirit that change your connection from one of nurturing and connection to one of fearful and violent separation and exploitation.
+* * Demons do not transform people, they're just spirits. Monsters may be the result of demonic influence (poisonous wisdom leading to corruption) but you only go monstrous if you're falling to corruption or, for example, cursed that way. There isn't a lot of 'fairness' here. Werewolves may be the result of a 'beast curse' but they are 'monsters' in a classic sense. Medusa was, however, simply a cursed person who didn't deserve her treatment or monstrous transformation. Curses will basically set up an 'alternate set of rules' for transformations (or bad luck) that may or may not be forced, but will probably be the most 'internally consistent' if there's a relationship between the curser and the cursee. Medusa maybe didn't deserve it, but if she was a Cleric of Athena then maybe she was expected to fight against Poseiden, and maybe if she was a Venus disciple she wouldn't have gotten that treatment, but the Greek Gods are notoriously shitty, so...
+* * Demons that can be contacted may remember little of their old identity but have long memories for fears, tribal identities, and the slights and injuries they suffered in life. Demons will play favorites, but Demons cannot directly harm each other. Demons may have a hard time understanding that they are demons or that they are harming others
+* * Demons can also emerge as bits of ragged, wounded, shriveled spirits of the fearful and hateful. These may combine with the spirits of others to create a 'cultural demon' rather than a personal spirit. Others might be people who 'pass on' in a shrunken state. But especially violent, cruel, and willfully malignant people that die on a 'high note', such as during some empowered cruelty (like a fascist dying in a battle over an act of hate) can pass on a spirit that goes from corrupted living spirit to restless demonic ghost and retain a lot of extra power, especially if they are remembered and fed power by devoted followers. Like other ghosts that do not 'move on' and fade away into the vast sea of the spirit world because they have unfinished business, these corrupted ghosts are 'unfinished' in the business of hurting others and stick around. Not sure what to call these things. Horrors or nightmares perhaps. Could those be good 'wraiths?'
+* * Yes, those will be wraiths. Wraith stems from the term for wrath or writhe or wreath, all of which are terms to describe 'twisting' in some way. So creature/spirits/lands that have been 'twisted' or 'wreathed' in a mix of especially angry spirit, flesh, and landscape will describe those kinds of things. The flipside is the fae, which are spirit-creatures that often integrate the landscape (stones, moss, wood) into their descriptions and physicality but do so in a harmonious way 
+* * Demons may have genuine concern for the people they haunt, but it is corrosive and suffocating kind of ignorant concern held by the fearful, hateful, and divisive. Demons may try to protect you by pulling you away from others, by guiding you to attack first, or by identifying the dangers of people not exactly like you. Demons can be embraced and give their power to worthy vessels, but those who can call upon demons to aid them are (by definition) the people who demons think will make the world safer by dividing others, shutting themselves away, gaining personal strength, defying death, defying change, and blotting out the light
+* * Demons are often invisible, can remain in places that have not cast light everywhere (ie, racist ideas in good people) and reflect us or are in us rather than having their own form. Demons are deadly but can be banished
+* * Demons do not possess people, but people can let in the demons and be guided by them, like Theodan was. Demons are 'full of knowledge' but that knowledge is wrong, unlike the knowledge of good spirits
+* * The Demons do not 'possess' or rule the world, they merely 'haunt' it
+* * Most 'Bad Opinions' are held by Good People (but you must still defend other good people from the effects of bad actions made from bad opinions) so most Demons are held by Good People too. You can reject even good people and side against them without hating them. You need to choose what you let other people do, too
+
+### Metanarrative Themes
+
+### Universal Symbols
+* * Light is also symbolic of Time, of things changing, energy being added, motion, the future
+* * Dark is also symbolic of Timelessness, of things waiting, or forgotten, stillness, the past
+* * Mist and Fog is symbolic of the magic of memory, belief, thoughts. It obscures shapes and paths, it hides the fullness of things, you need light to guide you or you can become lost, but it can be beautiful, and quiet and soft, and mist is not too cold or to hot, and it can be comforting when you are safe and you fear not the beasts unseen
+* * Private Worlds created from your own belief and desire and memory (Independent pocket dimensions aka Dreams aka Nightmares available to anyone who can contact the outsiders, who are sympathetic and try to offer exit) where 'parts of you' go when your spirit gets shattered or is unable to resolve something in the real world, can spill over into the real world
+* * Green of sunny fields are life and positive change, transmutation, complete cycles of life and rebirth, feeding and nurturing the future. Tall trees that blot out the light below break that cycle, but life is not innately 'good' and it is the nature of life (tall trees) to be ambitious, selfish, to compete, to conquer, to favor the strong over the weak, to favor copies of yourself over copies of your neighbor. The state of nature is balanced but it is often cruel. Life captures resources from the land and walls them off to create itself. Only in death is all life once again generous. The cycle is what allows life to be virtuous. Humility and kindness and the wisdom of suffering are virtues that make life worth sharing. It is the gift of man to have the capacity for wisdom and moral agency, and to be good stewards and shepherds and to choose to sacrifice, as well as to seek harmony
+* * Gray is suspended decay or quiet lifelessness: ash, burnt wood, mist, haze, dirty stone
+* * Sand is inevitable decay and collapse, impermanence. Resisting change can bring a curse of wasting and cause things to decay to sand. Sand is used in much imagery of decay and time: sands through the hourglass, castles made of sand, stones and structures and statues decaying into sand
+* * Moving water is like a river of time, can be purification and embody rebirth and fulfillment and purification. It brings rejuvenation to the body and soul. It quenches fire, nurtures green, transforms sand to silt and spreads the good earth, and is tragic to corrupt with poison or disease (the dead, filth, blood, etc).
+* * Fire is an allegory for the will to life and power. Fire is transformative, but it is violent, hungry, thirsty, unpredictable, cannibalistic. Fire is power and power feeds on things until it has consumed them and rendered them useless to the fire, and then it moves on. The power of fire can transform things, as power and ambition and industry can, and it can provide warmth, like community and harmony can, and it can provide light, as intelligence and wisdom can, but fire's reach will always exceed its grasp and it is the curse of all fires that they consume themselves into oblivion. To treat with fire it must be contained and limited. Fire will never contain itself. The echos of fire exist in all burning chemical processes, in the sun, and in all life. Fire is the most primitive of all life, and it has a spirit. Fire magic is unique because it touches upon this spirit to bring forth living fires, but it is incredibly dangerous to offer yourself to the fire or to offer the world to the fire. Humanity knows the secrets of fire, or had known them, and knows how fire can be contained, but man is fallible and capable of mistaking his control of flames for dominion over Fire itself, which can never be true. Fire may promise anything truthfully, but a fire is mercurial. Fire cannot disobey its nature
+* * The Suns and Stars are ancient, ancestral fires that burn in their own endless sea of the night sky. These are fires like all fires, that cannot be tamed, but they are so grand and mighty on their celestial thrones that they bestow their light and heat with benevolent generosity. Once they went to war and burned the celestial heavens, conquering the sea of night until nothing but themselves and the worlds remained. Now they are mighty and beloved lords, and contented. But left to nature, in time all the starfires will begin to smoulder, and the stars will grow sullen, withdrawn, violent, and capricious, and will once again go to war in the heavens, corrupted and dark, swallowing each other until nothing but the cold, lonely, timeless, demon-haunted dark remains.
+
+#### Kindness is Harmony and Virtue
+* Fantasy of Ultimate Purpose
+* * Our ultimate purpose is to be good to each other and to shepherd the world. We should be unselfish and work toward greater goods. Our virtue is our moral agency and our ability to work together across the gulf of time, so we should work together with our future selves to create the kind of world we wish we lived in now
+* * Peoples, not Races
+* * The Journey Home is hard healing
+* * Community is vital (families and friends)
+* * Homes are reflections of the self
+* * Kitchen magic is benign and good
+* * Danger and Adventure wound you (change you)
+* * Happy people don't Adventure (leaving home as being lost, searching, or forgotten)
+* * Misery is not caused by individuals alone, but by systems that allow it
+* * Magic has a Language (speaking is a connection, understanding is remembering)
+* Fate is a force of justice, fairness, judgment. Your destiny allows redemption and rebirth, a form of duty to each other and ourselves
+* * Fates lead us away from history
+* * Fates lead us together
+* * Fates allow us to come to terms, accept, regret, and move on from trauma
+* * Fates weave our destinies to the world and each other
+* * Fates can be earned. All fates are as kind as they can be
+* * Heroes can embrace a fate of purifying the world, which requires them to drink up corruption
+* * The nature of a successful hero is to find a path to enlightenment, which allows them to purify the corruption they have taken from others and the world
+
+#### Violence is Transfigurative
+* * The strangeness of the violent
+* * Violence disrupts the natural world
+* * Seeking the power to do violence begets Monsters
+* * Monsters are disharmonious (they are a mishmash)
+* * Trade humanity for power
+* * Everything has a Price
+
+#### The Old War left us a Broken World with Broken People
+* Violence and Misery (cruelty, domination, greed, want, desire, etc) wound the spirit of the victim (trauma) and of the violent (also trauma) and of the land (waste, as a loaded term) all at once and traumas invite corruption (spreadable disease, creeping rot, seeping poison, or shadows) which further harms everyone and corrupts communities
+* * The Fisher King (spiritual/physical wound causes decline in the king, family, and land, the connections between the world and human flow into each other)
+* * The Old War is a summation of the cruelty of the past, all old slights and tribal identities that must be overcome to allow life to come together and for it to help heal, and be healed with, our world. Kingdoms of the Old War are built on this foundation and reflect its wrongs, and most are gone and fading (optimistic view) and the weapons it fought with are both real weapons and allegorical weapons
+* * The Old War would certainly destroy the world and all humans if it began again
+* * Humanity must move on past the violent cruelties of the Old War so that it can endure. This can mean making an accounting for the misdeeds or just burying the past and embracing each other with empathy
+* * The world is broken and cannot support life well, so the world must heal from the wounds of the Old War to be able to provide a home for life again. The world provides an example to humanity to follow
+* * Broken People and Broken Lands carry wounds, and hurts cause them to hurt others. Compassion is the cure
+* * Heroes should take upon them the corruption of the world and purify it with their good acts and sacrifices
+* Broken Lands is slowly healing from the wounds of past violence (greed, hatred, dominance) and must 'move on' from the past
+* * 'Settled' ruins of Old War kingdoms are abandoned, being taken apart by humans, or being reclaimed by nature
+* * 'Unsettled' ruins are barren places of spiritual loss and despair, where history is held to and repeats, and ghosts dwell. Wastelands and Deserts, where crumbling castles set in the sand are propped up, defended, or remembered, are tragic monuments of futility, ignorance, defiance of inevitability, lack of wisdom
+* * Tyranny of History (we live in the world our history gives us)
+* * Old Ghosts (we live in a world haunted by the actions of people long gone)
+* * Failures of Memory and History (people believe things and do things based on history that never happened)
+* Broken People must heal themselves by moving on from their past, repairing their connections to the land and each other, by rejecting violence and domination, performing self-love and self-care, gaining enlightenment
+* * The external can self reflect the internal self (but beauty is not truth) when it cries for help or is 'revealed'
+* * To be evil is not the same as to be ugly or scary. Evil can be attractive
+* * Kill cleanly. Dirty hands, bloody hands, viscera, spread disease and corruption (an allegory for acts of violence)
+* * Keep what you Kill (the dead do not rest alone, you have to make peace before you move on from old ghosts)
+* * Despair and Regret are wounds caused by the injuries and transgressions of 'past lives' and stand in the way of healing, they cause corruption and are toxic
+
+#### Hopeful Future
+* Embracing change is passing the torch, investing in your children's future, willingness to share, acceptance of community or of new thoughts. The world must have cycles because it must expand and must not tell others who they are
+* * Dust to Dust (impermanence) is also soil to soil, as we take we give back for others
+* * To turn soil into sand by draining it of life is the ultimate vampiric selfish cruelty
+* * Change is Necessary, transmutation and conversion (swords to plowshares)
+* * To live forever or last forever is to defy change and time
+* * Running out of time is a universal fear
+* * The Dreams of Dead Men
+
 ### The Known World
+* Lonely spaces, desolate but healing landscapes
 * Exploring the territory
 * * The Map is not the territory
 * * Exploring the map/territory as a West Marches premise or pilgrimage 
@@ -32,8 +126,17 @@
 * * Border Ratings (push and pull of populations, borders, and wildness)
 * * Flow of Humanity (adjust people counts to match changes in risk ratings)
 * * Cinematic Action Markers (cinematic changes after big events)
+* Wasteland and desert where the Sun Fell on the Sacred Lands, the Land of the Gods, obliterating it all and collapsing it toward nothingness. The God Kings/Sun Kings of that Holy Kingdom made their own peoples in their image, causing the 'dark souls' background of that realm but not creating the entire world in that image.
 
 ### The Spirit World
+* The world is alive with living spirits, like our own spirits, that are in everything and everyone and connect us on a physical and spiritual level.
+* * Animism and Kami (the world is alive with spirits like our own)
+* * Animal Gods exist (like in Princess Mononoke or the Dain books)
+* * Everyone and everything is worthy of empathy and kindness (emapthy is not approval)
+* * Disrespectful treatment of the slain and (recent) dead can cause them to come back
+* * Where the world is broken, it is dangerous and cruel. Where people are kind, the world is whole and green
+* * Spirits are kinder where the world is more whole. Kindness heals the world as it spreads.
+* * Harmony is good and virtuous (not balance, harmony is working as a good steward of your land)
 
 ### Supported Social Tensions
 * Power Imbalanced Hierarchy and Social Class
@@ -53,6 +156,14 @@
 * * Leadership and Rulership Options
 
 ### Magic
+* Magic is an expression for the power of our connected ability (made through imagination, belief, and conviction, or effort)
+* * Magic usage cost modifiers: simpler effects, shorter effects, and faster effects are cheaper. Favor limited expressions of magic--if it does just one thing in a simple way, it's cheaper. This should let it get used, but let it be truly fantastic when people do something 'expensive' with their effects
+* * Oppression is a form of power, and the powerful don't get oppressed. Mages who have great innate power would become oppressors or part of the higher valued parts of society, not the oppressed or enslaved. Make sure that innate magic is used more like class or title, that earned magic is more like fame or money, and that traded-for magic is more like an allegiance or alliance. Very little magic should come from 'pure learning' but what does should be similar to other forms of wisdom, philosophy, or science
+* * Magic comes on the connection between the spirit and the world and each other. It is the clearest crystallization of the ideas that togetherness, smallness, kindness, and harmony are good, that it is better to ask for help than to command, that seeking the power or glory to harm or lord over others comes at a cost of your humanity, that change is necessary and a force of creation, that violence causes corruption, that fear and ignorance hide the right paths (shed darkness) and stir the old demons, and that culture (language, history, ritual) are powerful tools that must be carefully wielded for good.
+* * Magic used for violence is tragic
+* * Magic is sadly often exploitive in nature (harvested by the labor of others, their blood, by chants to ignorance)
+* * Magic always has a Price (this price can be gentle but magic is wanted for it's power)
+* * You 'believe' what you choose to do (the grail serves he who serves the grail)
 * Magic Crystals with Aether as banked magic
 * * Aether is 'breath' or magic wind
 * * Magic 'Crystal' aka glass made from sands, like a bottle of 'aether' or 'magic breath' which works like magic battery or a light bulb, but also a narcotic (opium smoke?) broken into like smelling salt vials
