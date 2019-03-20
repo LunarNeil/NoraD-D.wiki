@@ -328,6 +328,17 @@
 * Warrior Culture
 * * Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Narrative Hero Design
+* * Shadow as a Derived Stat
+* * * The generic causes of Shadow (depression) are Biology, Heredity, Grief, Shame, Regret
+* * * other causes of shadow include:
+* * * Disconnection from others (lack of friends or people you can rely on, low in genuine connection, lack of a tribe to connect with in a meaningful way)
+* * * Disconnection caused by trauma (especially childhood abuse to them, to their parents, or growing up with a self deductive home)
+* * * Disconnection from meaningful work (lack of control or safety or respect for the labor you use to gain personal security or to engage with society)
+* * * Disconnection from meaningful values (external values that misalign with internal values cause anxiety and depression, materialistic and capitalistic values encourage depression)
+* * * Disconnection from status (respect, success, positive relationships with authority figures, minimizing power imbalances which feel unfair) 
+* * * Disconnection from a hopeful future (positive outlook and optimism)
+* * * Disconnection from nature (positive contact with the natural world fulfills many subtextual demands)
+* * Several 'Social Class' levels before a 'Hero Class' level
 * * Early Access to Class Benefits
 * * Hillfolk Relationship Network (what do you want from each of these people?)
 * * * Connections are vital for keeping you tethered to the world, keeping you with hope and love, recovering from trauma or building resiliency
