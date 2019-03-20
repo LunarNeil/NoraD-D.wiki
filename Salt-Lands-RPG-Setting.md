@@ -139,6 +139,8 @@
 `― Carl Sagan, The Demon-Haunted World: Science as a Candle in the Dark`
 
 ## Themes
+* Lonely spaces, desolate but healing landscapes
+* Wasteland and desert where the Sun Fell on the Sacred Lands, the Land of the Gods, obliterating it all and collapsing it toward nothingness. The God Kings/Sun Kings of that Holy Kingdom made their own peoples in their image, causing the 'dark souls' background of that realm but not creating the entire world in that image.
 * Fantasy of Ultimate Purpose
 * * Our ultimate purpose is to be good to each other and to shepherd the world. We should be unselfish and work toward greater goods. Our virtue is our moral agency and our ability to work together across the gulf of time, so we should work together with our future selves to create the kind of world we wish we lived in now
 * Demon-Haunted World, with a Light in the Darkness
@@ -306,6 +308,7 @@
 * * Magic economy: taxes and state currency? Magic extraction machinery = churches, faith exercises, state religions, veneration of leaders? Maybe but there also needs to be an idiotic time-wasting labor aspect to this which really hammers it home that this is something which alienates you from the merit of what you do, that you're doing just a part of something that benefits you little directly, and that what you are given in return is not the same thing as how valuable it was to you (in time or literally in terms of the value of what it was you made). These tasks aren't meaningless but they are needlessly exploitive and usually part of a service industry that serves those in power
 * * Magic can be represented bureaucratically (tomes, rituals, agencies, etc) 
 * * Seeing Stones (silver mirrors, bowls, or crystal balls that work like cellphones and are very breakable and a light source)
+* * * The underground as a subculture network and superhighway which connects the surface, upper levels, and deep dark hidden pathways through hidden doors, passwords, and other internet metaphors
 * * Luxury Magic is intoxicating, expensive, may leave a stink but doesn't create smog. Cheap and Dirty magic creates smoke, smog, ozone, etc. Pipe Smoke/Mist/Fog is a natural magic.
 * Early Warning
 * * Let players know when they are messing with the lives of the locals
@@ -388,11 +391,14 @@
 * The Flesh
 * The Rot
 * Gross Mosquito People that provide zilch to anyone and should just be terminated
+* Awake - Monsters that only come at the very dead of night. If you are sleeping and indoors you're okay. Noise and happiness get their attention. They want to gnaw your bones. Black wind or dead raven monster men. Steal the bones of the dead before raiding others. Mostly come into conflict with other criminals who haunt the night. May leave weapons or treasures to tempt others into violence so they can have the remains, or may attack directly. Prefer to prey on the mentally weakened and out in the field will try to keep you awake with screams and harassment until you surrender and are killed. Nightmares not monsters, they need you to perceive them so they can track and chase you better. They may be able to perceive you in conventional ways but they may really rely on that nightmare vision for confidence. Part of the Victorian Nightmares setting
 * Mad Gods (completely disorganized in thought, who exists for revenge against someone long passed on)
 * --
 * Homunculi (Isz or other gross cauldron-born nonsense monster)
+* Dragons (Relationship between dragons and worms. Worms are larval dragons and the dragon curse is a case of brainworms. Worms may be transmitted by dragon blood)
 * Parasitic Brain Worms (combination of the Gouaould and the Pink Floyd fascist worms that symbolize things and thoughts that rot your brain. Gives the wormfood special senses, which allows them to percieve the weak, the sickly, the ones who don't fit in or follow the worms, and grants a special connection to each other, like a psychic or empathic bond, which allows them to speak and understand a symbolic code. Founds cults and breeds humanity for purity to make them better hosts and eventually to replace them.)
 * Ooze (fan favorites)
+* Make a fantasy antangonist folk (the worms) that are definitively fascist - grand history, superiority, innate drive to dominate and conquer, blood purity, destiny to rise up, and make them completely horrible destructive to themselves and others. Maybe they are part of a cycle of destruction?
 * --
 * Constructs
 * * War Golems
