@@ -1,13 +1,5 @@
-* Environment
-* Demeanor
-* Technology
-* Magic
-* Politics
-* Cosmology
-* Monster Ecology
-* Broken Tropes
 
-## Lore
+# Lore
 * World in the process of healing
 * * Objective to create/birth a new world
 * Curses all over the place.
@@ -15,7 +7,7 @@
 * * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
 * * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
 
-#### Demon-Haunted World
+## Demon-Haunted World
 * Demon-Haunted World, with a Light in the Darkness
 * * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance (lanterns and lightsabers are ways to 'carry the light' to dark places and serve as ways to call people to you, to rally them to you in dark times, to let them know that you are there and stand with them. Lightsabers would be less a weapon than a statement of purpose, to be a rallying point for those seeking the light)
 * * Dark is not evil. Dark is solitary or lonely, without help or community. Demons thrive in the dark but that does not make the dark evil
@@ -35,9 +27,7 @@
 * * The Demons do not 'possess' or rule the world, they merely 'haunt' it
 * * Most 'Bad Opinions' are held by Good People (but you must still defend other good people from the effects of bad actions made from bad opinions) so most Demons are held by Good People too. You can reject even good people and side against them without hating them. You need to choose what you let other people do, too
 
-### Metanarrative Themes
-
-### Universal Symbols
+## Universal Symbols
 * * Light is also symbolic of Time, of things changing, energy being added, motion, the future
 * * Dark is also symbolic of Timelessness, of things waiting, or forgotten, stillness, the past
 * * Mist and Fog is symbolic of the magic of memory, belief, thoughts. It obscures shapes and paths, it hides the fullness of things, you need light to guide you or you can become lost, but it can be beautiful, and quiet and soft, and mist is not too cold or to hot, and it can be comforting when you are safe and you fear not the beasts unseen
@@ -49,7 +39,7 @@
 * * Fire is an allegory for the will to life and power. Fire is transformative, but it is violent, hungry, thirsty, unpredictable, cannibalistic. Fire is power and power feeds on things until it has consumed them and rendered them useless to the fire, and then it moves on. The power of fire can transform things, as power and ambition and industry can, and it can provide warmth, like community and harmony can, and it can provide light, as intelligence and wisdom can, but fire's reach will always exceed its grasp and it is the curse of all fires that they consume themselves into oblivion. To treat with fire it must be contained and limited. Fire will never contain itself. The echos of fire exist in all burning chemical processes, in the sun, and in all life. Fire is the most primitive of all life, and it has a spirit. Fire magic is unique because it touches upon this spirit to bring forth living fires, but it is incredibly dangerous to offer yourself to the fire or to offer the world to the fire. Humanity knows the secrets of fire, or had known them, and knows how fire can be contained, but man is fallible and capable of mistaking his control of flames for dominion over Fire itself, which can never be true. Fire may promise anything truthfully, but a fire is mercurial. Fire cannot disobey its nature
 * * The Suns and Stars are ancient, ancestral fires that burn in their own endless sea of the night sky. These are fires like all fires, that cannot be tamed, but they are so grand and mighty on their celestial thrones that they bestow their light and heat with benevolent generosity. Once they went to war and burned the celestial heavens, conquering the sea of night until nothing but themselves and the worlds remained. Now they are mighty and beloved lords, and contented. But left to nature, in time all the starfires will begin to smoulder, and the stars will grow sullen, withdrawn, violent, and capricious, and will once again go to war in the heavens, corrupted and dark, swallowing each other until nothing but the cold, lonely, timeless, demon-haunted dark remains.
 
-#### Kindness is Harmony and Virtue
+## Kindness is Harmony and Virtue
 * Fantasy of Ultimate Purpose
 * * Our ultimate purpose is to be good to each other and to shepherd the world. We should be unselfish and work toward greater goods. Our virtue is our moral agency and our ability to work together across the gulf of time, so we should work together with our future selves to create the kind of world we wish we lived in now
 * * Peoples, not Races
@@ -70,7 +60,7 @@
 * * Heroes can embrace a fate of purifying the world, which requires them to drink up corruption
 * * The nature of a successful hero is to find a path to enlightenment, which allows them to purify the corruption they have taken from others and the world
 
-#### Violence is Transfigurative
+## Violence is Transfigurative
 * * The strangeness of the violent
 * * Violence disrupts the natural world
 * * Seeking the power to do violence begets Monsters
@@ -78,7 +68,7 @@
 * * Trade humanity for power
 * * Everything has a Price
 
-#### The Old War left us a Broken World with Broken People
+## The Old War left us a Broken World with Broken People
 * Violence and Misery (cruelty, domination, greed, want, desire, etc) wound the spirit of the victim (trauma) and of the violent (also trauma) and of the land (waste, as a loaded term) all at once and traumas invite corruption (spreadable disease, creeping rot, seeping poison, or shadows) which further harms everyone and corrupts communities
 * * The Fisher King (spiritual/physical wound causes decline in the king, family, and land, the connections between the world and human flow into each other)
 * * The Old War is a summation of the cruelty of the past, all old slights and tribal identities that must be overcome to allow life to come together and for it to help heal, and be healed with, our world. Kingdoms of the Old War are built on this foundation and reflect its wrongs, and most are gone and fading (optimistic view) and the weapons it fought with are both real weapons and allegorical weapons
@@ -100,7 +90,7 @@
 * * Keep what you Kill (the dead do not rest alone, you have to make peace before you move on from old ghosts)
 * * Despair and Regret are wounds caused by the injuries and transgressions of 'past lives' and stand in the way of healing, they cause corruption and are toxic
 
-#### Hopeful Future
+## Hopeful Future
 * Embracing change is passing the torch, investing in your children's future, willingness to share, acceptance of community or of new thoughts. The world must have cycles because it must expand and must not tell others who they are
 * * Dust to Dust (impermanence) is also soil to soil, as we take we give back for others
 * * To turn soil into sand by draining it of life is the ultimate vampiric selfish cruelty
@@ -109,7 +99,7 @@
 * * Running out of time is a universal fear
 * * The Dreams of Dead Men
 
-### The Known World
+# The Known World
 * Lonely spaces, desolate but healing landscapes
 * Exploring the territory
 * * The Map is not the territory
@@ -128,17 +118,17 @@
 * * Cinematic Action Markers (cinematic changes after big events)
 * Wasteland and desert where the Sun Fell on the Sacred Lands, the Land of the Gods, obliterating it all and collapsing it toward nothingness. The God Kings/Sun Kings of that Holy Kingdom made their own peoples in their image, causing the 'dark souls' background of that realm but not creating the entire world in that image.
 
-### The Spirit World
-* The world is alive with living spirits, like our own spirits, that are in everything and everyone and connect us on a physical and spiritual level.
-* * Animism and Kami (the world is alive with spirits like our own)
-* * Animal Gods exist (like in Princess Mononoke or the Dain books)
-* * Everyone and everything is worthy of empathy and kindness (emapthy is not approval)
-* * Disrespectful treatment of the slain and (recent) dead can cause them to come back
-* * Where the world is broken, it is dangerous and cruel. Where people are kind, the world is whole and green
-* * Spirits are kinder where the world is more whole. Kindness heals the world as it spreads.
-* * Harmony is good and virtuous (not balance, harmony is working as a good steward of your land)
+## Current Technology
+* Environment
+* Demeanor
+* Technology
+* Magic
+* Politics
+* Cosmology
+* Monster Ecology
+* Broken Tropes
 
-### Supported Social Tensions
+## Social Tensions
 * Power Imbalanced Hierarchy and Social Class
 * * Warrior Culture as a way to reinforce and subvert power imbalances. Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Social Webs
@@ -155,7 +145,17 @@
 * * Squires and Apprentices Available
 * * Leadership and Rulership Options
 
-### Magic
+## The Spirit World
+* The world is alive with living spirits, like our own spirits, that are in everything and everyone and connect us on a physical and spiritual level.
+* * Animism and Kami (the world is alive with spirits like our own)
+* * Animal Gods exist (like in Princess Mononoke or the Dain books)
+* * Everyone and everything is worthy of empathy and kindness (emapthy is not approval)
+* * Disrespectful treatment of the slain and (recent) dead can cause them to come back
+* * Where the world is broken, it is dangerous and cruel. Where people are kind, the world is whole and green
+* * Spirits are kinder where the world is more whole. Kindness heals the world as it spreads.
+* * Harmony is good and virtuous (not balance, harmony is working as a good steward of your land)
+
+## Magic
 * Magic is an expression for the power of our connected ability (made through imagination, belief, and conviction, or effort)
 * * Magic usage cost modifiers: simpler effects, shorter effects, and faster effects are cheaper. Favor limited expressions of magic--if it does just one thing in a simple way, it's cheaper. This should let it get used, but let it be truly fantastic when people do something 'expensive' with their effects
 * * Oppression is a form of power, and the powerful don't get oppressed. Mages who have great innate power would become oppressors or part of the higher valued parts of society, not the oppressed or enslaved. Make sure that innate magic is used more like class or title, that earned magic is more like fame or money, and that traded-for magic is more like an allegiance or alliance. Very little magic should come from 'pure learning' but what does should be similar to other forms of wisdom, philosophy, or science
@@ -175,11 +175,15 @@
 * * * The underground as a subculture network and superhighway which connects the surface, upper levels, and deep dark hidden pathways through hidden doors, passwords, and other internet metaphors
 * * Luxury Magic is intoxicating, expensive, may leave a stink but doesn't create smog. Cheap and Dirty magic creates smoke, smog, ozone, etc. Pipe Smoke/Mist/Fog is a natural magic.
 
+## Monster Ecology
+
+## Broken or Subverted Tropes
+
 ### Intentionally Unanswered Questions
 
-## Ludonarrative Mechanics
+# Ludonarrative Mechanics
 
-### Emphasis on Home and Community
+## Emphasis on Home and Community
 * Investment and Connection Hooks
 * * Homes (encourage players to have homes, bases of operations are invaluable)
 * * Families (encourage players to have living family, connections to others are vital)
@@ -188,9 +192,9 @@
 * * Business Opportunities (funnels for resource-hungry players)
 * * Power Roadmaps (lore, legends, quests, and hierarchies give players power for engaging with the world)
 
-## Advanced Setting-Specific Rules
+# Advanced Setting-Specific Rules
 
-### Advanced Exploration Rules
+## Advanced Exploration Rules
 * Exploration
 * * One Day Dungeons (many small interesting things)
 * * Iconic Landmarks (ruined kingdoms, geography, creature habitats)
@@ -198,7 +202,7 @@
 * * Unmapped Territories (flexible geography)
 * * Player Claimable Lands
 
-### Advanced Conflict Resolution Rules
+## Advanced Conflict Resolution Rules
 * Judgement Calls
 * * Players announce 'Actions' which may include a roll but not automatically trigger a result
 * * DMs may ask to 'check' the character or start a 'contest' between two actors or put forward a 'challenge' that lets players coordinate to throw a bunch of skill rolls at something that is dramatic and verbose.
@@ -211,23 +215,23 @@
 * * DMs resolve a situation and determine what 'consequences' the players experience
 * * Players determine which events in the story match their character cores
 
-### Advanced Combat Rules
+## Advanced Combat Rules
 * Attack by Moving: travel into a shared square to attack. provoke an attack by moving to or through enemy square. Ante up counterattacks or multi-attacks. May declare a focused attack during the move.
 
-### Advanced Social Interaction Rules
+## Advanced Social Interaction Rules
 * Early Warning
 * * Let players know when they are messing with the lives of the locals
 * * Let players know when they are entering especially dangerous terrain
 
-### Advanced Healing Rules
+## Advanced Healing Rules
 
-### Advanced Fate Rules
+## Advanced Fate Rules
 * Fate
 * * Heroic Fates
 * * Future History (prophecies, visions)
 * * Luck (fate) bends to local gods (and spirits) which include traditions, expectations, stories, etc
 
-### Advanced Character Creation Rules
+## Advanced Character Creation Rules
 * Narrative Hero Design
 * * Shadow as a Derived Stat
 * * * The generic causes of Shadow (depression) are Biology, Heredity, Grief, Shame, Regret
@@ -269,7 +273,7 @@
 * * * * Combat Skills: skills used in combat
 * * * * Actions: options to use trained skill applications or maneuvers, includes combat maneuvers
 
-### Advanced Character Growth Rules
+## Advanced Character Growth Rules
 * Narrative Hero Advancement
 * * Characters gain XP by interacting with their character cores and exerting effort in the field
 * * Mundane XP is used to gain Skills and other mortal attributes
@@ -278,9 +282,9 @@
 * * Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic or Masterwork, +20 = Divine
 * * Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
 
-### Advanced Magic Usage Rules
+## Advanced Magic Usage Rules
 
-## Errata Rule Patches for Core Systems
+# Errata Rule Patches for Core Systems
 * Game Economy
 * * Equal Sink and Flow of Gold, XP, and Power
 * Pacing
