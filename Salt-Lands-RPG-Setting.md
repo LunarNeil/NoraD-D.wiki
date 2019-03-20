@@ -1,3 +1,5 @@
+* [[workspace]]
+* --
 * Idea [[Basic Concept]]
 * Body [[Lineage]] aka 5e Races, could also include some element of 'power lineage' for those who have one
 * Body [[Mortal Attributes]] aka attributes and ability scores
