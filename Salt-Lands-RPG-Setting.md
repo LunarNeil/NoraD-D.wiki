@@ -380,6 +380,7 @@
 * Mad Gods (completely disorganized in thought, who exists for revenge against someone long passed on)
 * --
 * Homunculi (Isz or other gross cauldron-born nonsense monster)
+* Parasitic Brain Worms (combination of the Gouaould and the Pink Floyd fascist worms that symbolize things and thoughts that rot your brain. Gives the wormfood special senses, which allows them to percieve the weak, the sickly, the ones who don't fit in or follow the worms, and grants a special connection to each other, like a psychic or empathic bond, which allows them to speak and understand a symbolic code. Founds cults and breeds humanity for purity to make them better hosts and eventually to replace them.)
 * Ooze (fan favorites)
 * --
 * Constructs
