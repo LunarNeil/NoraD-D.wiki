@@ -1,12 +1,30 @@
+* Environment
+* Demeanor
+* Technology
+* Magic
+* Politics
+* Cosmology
+* Monster Ecology
+* Broken Tropes
+
 # Themes, Settings, Mechanics, and Systems
-* --
-* Exploration
-* * One Day Dungeons (many small interesting things)
-* * Iconic Landmarks (ruined kingdoms, geography, creature habitats)
-* * Challenging Overland Travel
-* * Unmapped Territories (flexible geography)
-* * Player Claimable Lands
-* --
+
+## Lore and Metanarrative Setting Fluff
+* World in the process of healing
+* Curses all over the place.
+* Displaced Peoples
+* * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
+* * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
+
+### The Known World
+* Exploring the territory
+* * The Map is not the territory
+* * Exploring the map/territory as a West Marches premise or pilgrimage 
+* The Road / The Path
+* * The Road(s) connects high population with farms/resources to maintain those populations. The Road is dotted with guard stations, taxation assessment stations, towns, places to stop, sleep, eat, and so on. Roads naturally funnel activity between major hubs down certain avenues and so population settles along roads
+* * Pathway of lowest possible risk to connect hubs on the map
+* * Settlements and Hubs cluster around important resources
+* * Off of the Path is increasingly dangerous in 'regions' measured by travel time from the road
 * Living World
 * * Gradual Changes (not static)
 * * Monstrous Ecology
@@ -14,7 +32,12 @@
 * * Border Ratings (push and pull of populations, borders, and wildness)
 * * Flow of Humanity (adjust people counts to match changes in risk ratings)
 * * Cinematic Action Markers (cinematic changes after big events)
-* --
+
+### The Spirit World
+
+### Supported Social Tensions
+* Power Imbalanced Hierarchy and Social Class
+* * Warrior Culture as a way to reinforce and subvert power imbalances. Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Social Webs
 * * Farms (populations have upkeep demands, connect people to the land)
 * * Towns (population centers that grow to the safety capacity of the region)
@@ -28,47 +51,8 @@
 * * Patronage and Apprenticeship Opportunities
 * * Squires and Apprentices Available
 * * Leadership and Rulership Options
-* --
-* Investment and Connection Hooks
-* * Homes (encourage players to have homes, bases of operations are invaluable)
-* * Families (encourage players to have living family, connections to others are vital)
-* * History (cultures, traditions, languages, lineages, nations, memory, sins, debts, lives)
-* * Community Building (new towns)
-* * Business Opportunities (funnels for resource-hungry players)
-* * Power Roadmaps (lore, legends, quests, and hierarchies give players power for engaging with the world)
-* --
-* Mortal Limitations
-* * Equal Sink and Flow of Gold, XP, and Power
-* * Magic is Cumbersome and Strange
-* * Spirits are Powerful and Knowable (but not necessarily predictable or reasonable)
-* * Humanity is Very Small
-* * Favor Collaborative Solutions
-* * Personal Power Requires Sacrifice (of humanity, connections to others, fate)
-* --
-* Fate
-* * Heroic Fates
-* * Future History (prophecies, visions)
-* * Luck (fate) bends to local gods (and spirits) which include traditions, expectations, stories, etc
-* --
-* Displaced Peoples
-* * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
-* * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
 
-## Mechanics
-* --
-* Attack by Moving: travel into a shared square to attack. provoke an attack by moving to or through enemy square. Ante up counterattacks or multi-attacks. May declare a focused attack during the move.
-* --
-* Curses all over the place.
-* --
-* Exploring the territory
-* * The Map is not the territory
-* * Exploring the map/territory as a West Marches premise or pilgrimage 
-* --
-* The Road / The Path
-* * The Road(s) connects high population with farms/resources to maintain those populations. The Road is dotted with guard stations, taxation assessment stations, towns, places to stop, sleep, eat, and so on. Roads naturally funnel activity between major hubs down certain avenues and so population settles along roads
-* * Pathway of lowest possible risk to connect hubs on the map
-* * Off of the Path is increasingly dangerous in 'regions' measured by travel time from the road
-* --
+### Magic
 * Magic Crystals with Aether as banked magic
 * * Aether is 'breath' or magic wind
 * * Magic 'Crystal' aka glass made from sands, like a bottle of 'aether' or 'magic breath' which works like magic battery or a light bulb, but also a narcotic (opium smoke?) broken into like smelling salt vials
@@ -79,15 +63,31 @@
 * * Seeing Stones (silver mirrors, bowls, or crystal balls that work like cellphones and are very breakable and a light source)
 * * * The underground as a subculture network and superhighway which connects the surface, upper levels, and deep dark hidden pathways through hidden doors, passwords, and other internet metaphors
 * * Luxury Magic is intoxicating, expensive, may leave a stink but doesn't create smog. Cheap and Dirty magic creates smoke, smog, ozone, etc. Pipe Smoke/Mist/Fog is a natural magic.
-* Early Warning
-* * Let players know when they are messing with the lives of the locals
-* * Let players know when they are entering especially dangerous terrain
-* --
-* Pacing
-* * 90 minutes 'acts' that ends at cliffhangers (bridge) or resolution with hook
-* * One session could be two 90 minute sessions with a 10-minute intermission in between
-* * Downtime should be useful to build connections, heal (in all senses) and recover, and to plan
-* --
+
+### Intentionally Unanswered Questions
+
+## Ludonarrative Mechanics
+
+### Emphasis on Home and Community
+* Investment and Connection Hooks
+* * Homes (encourage players to have homes, bases of operations are invaluable)
+* * Families (encourage players to have living family, connections to others are vital)
+* * History (cultures, traditions, languages, lineages, nations, memory, sins, debts, lives)
+* * Community Building (new towns)
+* * Business Opportunities (funnels for resource-hungry players)
+* * Power Roadmaps (lore, legends, quests, and hierarchies give players power for engaging with the world)
+
+## Advanced Setting-Specific Rules
+
+### Advanced Exploration Rules
+* Exploration
+* * One Day Dungeons (many small interesting things)
+* * Iconic Landmarks (ruined kingdoms, geography, creature habitats)
+* * Challenging Overland Travel
+* * Unmapped Territories (flexible geography)
+* * Player Claimable Lands
+
+### Advanced Conflict Resolution Rules
 * Judgement Calls
 * * Players announce 'Actions' which may include a roll but not automatically trigger a result
 * * DMs may ask to 'check' the character or start a 'contest' between two actors or put forward a 'challenge' that lets players coordinate to throw a bunch of skill rolls at something that is dramatic and verbose.
@@ -99,10 +99,24 @@
 * * DMs determine how 'effective' are the solutions the players put to them
 * * DMs resolve a situation and determine what 'consequences' the players experience
 * * Players determine which events in the story match their character cores
-* --
-* Warrior Culture
-* * Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
-* --
+
+### Advanced Combat Rules
+* Attack by Moving: travel into a shared square to attack. provoke an attack by moving to or through enemy square. Ante up counterattacks or multi-attacks. May declare a focused attack during the move.
+
+### Advanced Social Interaction Rules
+* Early Warning
+* * Let players know when they are messing with the lives of the locals
+* * Let players know when they are entering especially dangerous terrain
+
+### Advanced Healing Rules
+
+### Advanced Fate Rules
+* Fate
+* * Heroic Fates
+* * Future History (prophecies, visions)
+* * Luck (fate) bends to local gods (and spirits) which include traditions, expectations, stories, etc
+
+### Advanced Character Creation Rules
 * Narrative Hero Design
 * * Shadow as a Derived Stat
 * * * The generic causes of Shadow (depression) are Biology, Heredity, Grief, Shame, Regret
@@ -143,7 +157,8 @@
 * * * Skills: the task resolution numbers, mundane and heroic, used whenever you want to resolve a task or a conflict
 * * * * Combat Skills: skills used in combat
 * * * * Actions: options to use trained skill applications or maneuvers, includes combat maneuvers
-* --
+
+### Advanced Character Growth Rules
 * Narrative Hero Advancement
 * * Characters gain XP by interacting with their character cores and exerting effort in the field
 * * Mundane XP is used to gain Skills and other mortal attributes
@@ -151,3 +166,13 @@
 * * Gold can be used to buy experiences (training, travel to special locales, etc) which grant XP
 * * Difficulty Tiers: +2 = Mastery, +5 = Deadbolt, +10 = Olympic or Masterwork, +20 = Divine
 * * Heroes Cross Beyond Mortal Limits at 5 (Epic Level 6)
+
+### Advanced Magic Usage Rules
+
+## Errata Rule Patches for Core Systems
+* Game Economy
+* * Equal Sink and Flow of Gold, XP, and Power
+* Pacing
+* * 90 minutes 'acts' that ends at cliffhangers (bridge) or resolution with hook
+* * One session could be two 90 minute sessions with a 10-minute intermission in between
+* * Downtime should be useful to build connections, heal (in all senses) and recover, and to plan
