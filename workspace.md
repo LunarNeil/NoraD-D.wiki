@@ -7,7 +7,86 @@
 * * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
 * * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
 
-## Demon-Haunted World
+# Shadow as a Core Theme
+Shadow is an allegory for depression. This is the core theme of the setting and the core struggle, under all the other procedural struggles, is the metanarrative battle against the shadow. Places that create misery are places where the shadow lies. People who live in misery live under the shadow. 
+
+Shadow thrives on division and this is a broken world. The world is healing but the shadow grows whenever hope fails. People turn to the old ways. They search for the safety of strength. The Law of Order can hold ground against the shadow. But it can never defeat it. The Law requires sacrifice and obedience to maintain Order. These sacrifices are dear but they can be given. But in time it will require more. It will demand more. 
+
+Adventurers are people who confront the shadow. They all know the shadow in their own ways. They either live under it, struggle against it inside of them, or venture out to battle it. Adventurers understand the shadow and the light. Light banishes the shadow, but it takes brave people to carry and sustain the light. 
+
+Adventurers live a life of suffering. Many fail and succumb to the shadow. All must yield in time and pass their torch to a new generation. It is so easy to forget the future. The light may not reach them all.
+
+## Where the Shadows Lie
+Shadow forms from disconnections in society. These disconnects break down the harmony of society and sow divisions that the shadow travels through. Left unchecked, shadow will exacerbate these divisions and erode the society even faster. Social decay creates misery, fear, hate, and violence, which all lead to corruption of the spirit and land, and to the rise of monsters.
+
+Shadow can emerge anywhere for a few reasons. Loneliness, Grief, Shame, and Regret create the seeds of shadow. These are unavoidable facts of life. Some people are more likely to suffer from shadow from heredity or unique personal factors. Some unpleasant environments are also more likely to foster shadow.
+
+Growing the shadow requires societal breakdown. This can be demonstrated literally, the way Dogs in the Vineyard handles the demon effects on a settlement, but societal breakdown can also be expressed as part of a complex society held together by the Law of Order. The state of most modern societies would fall into this category.
+
+The seven kinds of societal decay which breed shadow are thus:
+
+* Disconnection caused by trauma (especially childhood abuse to them, to their parents, or growing up with a self-destructive home)
+* Disconnection from nature (positive contact with the natural world fulfills many subtextual demands)
+* Disconnection from others (lack of friends or people you can rely on, low in genuine connection, lack of a tribe to connect with in a meaningful way)
+* Disconnection from meaningful work (lack of control or safety or respect for the labor you use to gain personal security or to engage with society)
+* Disconnection from status (respect, success, positive relationships with authority figures, minimizing power imbalances which feel unfair) 
+* Disconnection from meaningful values (external values that misalign with internal values cause anxiety and depression, materialistic and capitalistic values encourage depression)
+* Disconnection from a hopeful future (positive outlook and optimism)
+
+Each cause of shadow is linked to a ludonarrative mechanic and supported by the themes and symbols of the setting. These are the main ludonarrative tropes of the setting.
+
+## Trauma
+Trauma disconnects you from others due to fear, anxiety, and shame. The most damaging forms of trauma are the traumas done to children in their own homes. Adults reflect the circumstances of their childhood. Children are educated by the treatment given to them. Emotional and Physical abuse teach children to be cruel and expect cruelty. Growing up in a violent home, where violence is used against parents or children, causes lasting harm. Children are also harmed by growing up in a home marred by crime or punitive justice.
+
+Trauma is very direct in how it leads to shadow and it also quickly creates monsters. Violence and abuse both inflict trauma and leave wounds. Wounds can be emotional or physical and wounds can become corrupted. Corruption leads to monsters and pollutes the land. This makes it very clear.
+
+Players can heal traumas through listening, reconnection, and finding empathetic solutions to situations (like the Dairy Cow for the landmine traumatized rice farmer) that validate the hurt of the victim.
+
+Players can heal their own traumas by connecting with each other and seeking to resolve the hurt.
+
+## Nature
+Nature connects you to the world and fulfills the deep subtextual needs of the human animal. Positive connection with nature gives you feelings of awe and wonder and can allow you to experience feelings of love and caring for the natural world.
+
+Safe nature spaces also tend to provide fresh air, sunlight, anxiety-reducing tranquility, open vistas, and freedom of movement, and sights of beauty that all satisfy essential needs for the human psyche. People are also more likely to be active near nature spaces, and activity leads to greater physical and emotional health.
+
+Nature is expressed literally and also metaphorically represented through the animist nature of the spirit world. Having a positive personal connection to the spirit world is obviously important in a fantasy setting, and this requires a healthy and respectful relationship to the natural world.
+
+Restoring the broken world and developing a caring relationship with nature is an essential task for any group that seeks to heal a dying land. Weapons of The Old War are also directly coded as dangerous to the natural world. Human societies that seek to use those weapons to defeat monsters will force players to find a connection to the natural world.
+
+Players can diagnose disconnections between characters or communities and the natural world through interacting with the spirits, examining the health of the natural world, and finding ways to bring the two together.
+
+Players can connect with the natural and spiritual world during their adventures. Positive relationships with the Spirit World are essential for any player seeking to drive back the shadow. Spirits give nature enough 'self' that players cannot endorse harm to it from an ethical standpoint.
+
+## Society (Community and Status and Values)
+Community connects you to others in the most fundamental way. Humans need positive and supportive relationships with a community in the same way that children need a positive and supportive home with healthy parents. Bringing people together and repairing broken relationships allow communities to support each other, which creates a feeling of safety and stability, and allows people to build group identity.
+
+Tribes are group identities. Tribalism is a dangerous impulse, but humans need tribes. This is the first good example of a need for connection that also can go too far, or become unhealthy. Tribalism creates divisions between peoples, but tribes give people a sense of shared and unbreakable community with others. Tribes create shared cultures and pass on cultural wisdom, stories, and rituals that deepen the relationship between the tribe, their home, their land, their art, and their world. The need for cultural connections is also expressed as a connection to values.
+
+Internal Values are what you value yourself. External Values are the values put on you by others, like your family or community or society. When these values are misaligned and you have too many external values it can cause anxiety and depression. The materialistic values of a capitalistic society are especially misaligned with the needs for fairness and community. This too is highly related to disconnection from status or respect.
+
+Respect is an essential characteristic of any positive relationship. Societies that are highly unequal create social relationships that reduce social fairness and social respect. Poverty and oppression cause the most misery when those problems are felt disproportionately by some.
+
+Connection to the community depends on a feeling of fairness, respect, and being able to rely on others. Tribes traditionally help each other and help support each other, especially the elderly, or young parents, or children. Tribes are also the way that humans organize us versus them narratives which dehumanize our enemies to the point we can go to war with them.
+
+Players can heal a disconnection from the community by identifying the source of the disconnection and bringing the community back together. Those who are lonely need to be reconnected to a tribe. Communities that are broken can have the sources of that division discovered and resolved. These can be complex problems and make up much of what we call social and political strife. 
+
+Players can heal their own disconnection from a community by building stronger relationships with each other. Players should also seek a stronger relationship with the society (tribal affiliation) that they feel a connection to, and building a home and starting a family there. Putting down roots allows a character to grow as part of a society and gives them a dignified way to transition from adventuring to the next phase of their lives.
+
+Community connections should be one of the primary ways you heal from trauma and community relationships should be essential for tracking down information, gaining access to important people, calling for aid, and building an army for organized defense.
+
+## Work
+Work is what you do with most of your time. This was not always the case. Some communities will be able to spend much more time than we do having festivals, doing music and dance, and sharing stories. But your work and what you provide to your community is important.
+
+Work provides you a valuable connection to your community when it is meaningful and respected. Workers who share the labor and rewards fairly have a more positive connection to their work. Workers who can control their workplaces democratically happier. Workers are happier when they have no bosses, or when their bosses are seen as leaders who provide a meaningful service as part of a team of workers. Workers who do not have a direct sense of ownership over their work, who provide labor and receive wages but do not have a feeling of personal creative impact, are also more likely to be unhappy.
+
+Players can heal the disconnection between workers and their work by helping to create workplaces that are more fair and respectful. Workers should be given more time away from work as well. Many of the problems related to work are societal problems with respect.
+
+Players can heal a disconnect to their own work by adventuring for things that they believe in.
+
+## Fate
+Hope is essential for maintaining a positive worldview and keeping the shadow away.
+
+## The Shadow as The Demon-Haunted World
 * Demon-Haunted World, with a Light in the Darkness
 * * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance (lanterns and lightsabers are ways to 'carry the light' to dark places and serve as ways to call people to you, to rally them to you in dark times, to let them know that you are there and stand with them. Lightsabers would be less a weapon than a statement of purpose, to be a rallying point for those seeking the light)
 * * Dark is not evil. Dark is solitary or lonely, without help or community. Demons thrive in the dark but that does not make the dark evil
@@ -27,17 +106,6 @@
 * * The Demons do not 'possess' or rule the world, they merely 'haunt' it
 * * Most 'Bad Opinions' are held by Good People (but you must still defend other good people from the effects of bad actions made from bad opinions) so most Demons are held by Good People too. You can reject even good people and side against them without hating them. You need to choose what you let other people do, too
 
-## Universal Symbols
-* * Light is also symbolic of Time, of things changing, energy being added, motion, the future
-* * Dark is also symbolic of Timelessness, of things waiting, or forgotten, stillness, the past
-* * Mist and Fog is symbolic of the magic of memory, belief, thoughts. It obscures shapes and paths, it hides the fullness of things, you need light to guide you or you can become lost, but it can be beautiful, and quiet and soft, and mist is not too cold or to hot, and it can be comforting when you are safe and you fear not the beasts unseen
-* * Private Worlds created from your own belief and desire and memory (Independent pocket dimensions aka Dreams aka Nightmares available to anyone who can contact the outsiders, who are sympathetic and try to offer exit) where 'parts of you' go when your spirit gets shattered or is unable to resolve something in the real world, can spill over into the real world
-* * Green of sunny fields are life and positive change, transmutation, complete cycles of life and rebirth, feeding and nurturing the future. Tall trees that blot out the light below break that cycle, but life is not innately 'good' and it is the nature of life (tall trees) to be ambitious, selfish, to compete, to conquer, to favor the strong over the weak, to favor copies of yourself over copies of your neighbor. The state of nature is balanced but it is often cruel. Life captures resources from the land and walls them off to create itself. Only in death is all life once again generous. The cycle is what allows life to be virtuous. Humility and kindness and the wisdom of suffering are virtues that make life worth sharing. It is the gift of man to have the capacity for wisdom and moral agency, and to be good stewards and shepherds and to choose to sacrifice, as well as to seek harmony
-* * Gray is suspended decay or quiet lifelessness: ash, burnt wood, mist, haze, dirty stone
-* * Sand is inevitable decay and collapse, impermanence. Resisting change can bring a curse of wasting and cause things to decay to sand. Sand is used in much imagery of decay and time: sands through the hourglass, castles made of sand, stones and structures and statues decaying into sand
-* * Moving water is like a river of time, can be purification and embody rebirth and fulfillment and purification. It brings rejuvenation to the body and soul. It quenches fire, nurtures green, transforms sand to silt and spreads the good earth, and is tragic to corrupt with poison or disease (the dead, filth, blood, etc).
-* * Fire is an allegory for the will to life and power. Fire is transformative, but it is violent, hungry, thirsty, unpredictable, cannibalistic. Fire is power and power feeds on things until it has consumed them and rendered them useless to the fire, and then it moves on. The power of fire can transform things, as power and ambition and industry can, and it can provide warmth, like community and harmony can, and it can provide light, as intelligence and wisdom can, but fire's reach will always exceed its grasp and it is the curse of all fires that they consume themselves into oblivion. To treat with fire it must be contained and limited. Fire will never contain itself. The echos of fire exist in all burning chemical processes, in the sun, and in all life. Fire is the most primitive of all life, and it has a spirit. Fire magic is unique because it touches upon this spirit to bring forth living fires, but it is incredibly dangerous to offer yourself to the fire or to offer the world to the fire. Humanity knows the secrets of fire, or had known them, and knows how fire can be contained, but man is fallible and capable of mistaking his control of flames for dominion over Fire itself, which can never be true. Fire may promise anything truthfully, but a fire is mercurial. Fire cannot disobey its nature
-* * The Suns and Stars are ancient, ancestral fires that burn in their own endless sea of the night sky. These are fires like all fires, that cannot be tamed, but they are so grand and mighty on their celestial thrones that they bestow their light and heat with benevolent generosity. Once they went to war and burned the celestial heavens, conquering the sea of night until nothing but themselves and the worlds remained. Now they are mighty and beloved lords, and contented. But left to nature, in time all the starfires will begin to smoulder, and the stars will grow sullen, withdrawn, violent, and capricious, and will once again go to war in the heavens, corrupted and dark, swallowing each other until nothing but the cold, lonely, timeless, demon-haunted dark remains.
 
 ## Kindness is Harmony and Virtue
 * Fantasy of Ultimate Purpose
@@ -98,6 +166,18 @@
 * * To live forever or last forever is to defy change and time
 * * Running out of time is a universal fear
 * * The Dreams of Dead Men
+
+## Universal Symbols
+* * Light is also symbolic of Time, of things changing, energy being added, motion, the future
+* * Dark is also symbolic of Timelessness, of things waiting, or forgotten, stillness, the past
+* * Mist and Fog is symbolic of the magic of memory, belief, thoughts. It obscures shapes and paths, it hides the fullness of things, you need light to guide you or you can become lost, but it can be beautiful, and quiet and soft, and mist is not too cold or to hot, and it can be comforting when you are safe and you fear not the beasts unseen
+* * Private Worlds created from your own belief and desire and memory (Independent pocket dimensions aka Dreams aka Nightmares available to anyone who can contact the outsiders, who are sympathetic and try to offer exit) where 'parts of you' go when your spirit gets shattered or is unable to resolve something in the real world, can spill over into the real world
+* * Green of sunny fields are life and positive change, transmutation, complete cycles of life and rebirth, feeding and nurturing the future. Tall trees that blot out the light below break that cycle, but life is not innately 'good' and it is the nature of life (tall trees) to be ambitious, selfish, to compete, to conquer, to favor the strong over the weak, to favor copies of yourself over copies of your neighbor. The state of nature is balanced but it is often cruel. Life captures resources from the land and walls them off to create itself. Only in death is all life once again generous. The cycle is what allows life to be virtuous. Humility and kindness and the wisdom of suffering are virtues that make life worth sharing. It is the gift of man to have the capacity for wisdom and moral agency, and to be good stewards and shepherds and to choose to sacrifice, as well as to seek harmony
+* * Gray is suspended decay or quiet lifelessness: ash, burnt wood, mist, haze, dirty stone
+* * Sand is inevitable decay and collapse, impermanence. Resisting change can bring a curse of wasting and cause things to decay to sand. Sand is used in much imagery of decay and time: sands through the hourglass, castles made of sand, stones and structures and statues decaying into sand
+* * Moving water is like a river of time, can be purification and embody rebirth and fulfillment and purification. It brings rejuvenation to the body and soul. It quenches fire, nurtures green, transforms sand to silt and spreads the good earth, and is tragic to corrupt with poison or disease (the dead, filth, blood, etc).
+* * Fire is an allegory for the will to life and power. Fire is transformative, but it is violent, hungry, thirsty, unpredictable, cannibalistic. Fire is power and power feeds on things until it has consumed them and rendered them useless to the fire, and then it moves on. The power of fire can transform things, as power and ambition and industry can, and it can provide warmth, like community and harmony can, and it can provide light, as intelligence and wisdom can, but fire's reach will always exceed its grasp and it is the curse of all fires that they consume themselves into oblivion. To treat with fire it must be contained and limited. Fire will never contain itself. The echos of fire exist in all burning chemical processes, in the sun, and in all life. Fire is the most primitive of all life, and it has a spirit. Fire magic is unique because it touches upon this spirit to bring forth living fires, but it is incredibly dangerous to offer yourself to the fire or to offer the world to the fire. Humanity knows the secrets of fire, or had known them, and knows how fire can be contained, but man is fallible and capable of mistaking his control of flames for dominion over Fire itself, which can never be true. Fire may promise anything truthfully, but a fire is mercurial. Fire cannot disobey its nature
+* * The Suns and Stars are ancient, ancestral fires that burn in their own endless sea of the night sky. These are fires like all fires, that cannot be tamed, but they are so grand and mighty on their celestial thrones that they bestow their light and heat with benevolent generosity. Once they went to war and burned the celestial heavens, conquering the sea of night until nothing but themselves and the worlds remained. Now they are mighty and beloved lords, and contented. But left to nature, in time all the starfires will begin to smoulder, and the stars will grow sullen, withdrawn, violent, and capricious, and will once again go to war in the heavens, corrupted and dark, swallowing each other until nothing but the cold, lonely, timeless, demon-haunted dark remains.
 
 # The Known World
 * Lonely spaces, desolate but healing landscapes
