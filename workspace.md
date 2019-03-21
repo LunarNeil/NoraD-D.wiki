@@ -1,11 +1,31 @@
 
 # Lore
-* World in the process of healing
-* * Objective to create/birth a new world
-* Curses all over the place.
-* Displaced Peoples
-* * Peoples that displace the animals, then are displaced by others, and others again. America settled by the new native peoples, who form nations and compete, and are then displaced by foreign peoples, and are then displaced and intermingled with by neighboring nations again during refugee and immigration crises
-* * New Kingdoms displacing the old Empires (Rome, Egypt) that defined their worlds, cultures, languages. Defeated identities or 'nations' like 'The South' lead to new identities (aka, white nationalism) which seek to re-try the battles of the past, unable to move on
+In the beginning long ago, Humanity ruled the heavens. But they were not content. Disparity arose and Humanity was divided. The shadow of greed, hate, and ignorance fell over Humanity, and the Heavens went to war.
+
+Humanity ended The Old War one thousand years ago when they called down the Sun and burned the world.
+
+The world was broken and wounded. Corruption spread as the spirits of the land died, replaced by a spreading wasteland. The air, land, and sea were turned to poison, and great darkness fell over the world. The Old Kingdoms were sundered and monsters arose. Humanity retreated and was forgotten by the world.
+
+Much time has passed since then. The world remains cursed by The Old War but green fields have begun to bury the Old Kingdoms. Darkness is lifting and hope is returning. Life is returning to the world.
+
+With this has come an explosion of human expansion. From scattered enclaves of human survivors have risen new peoples. Some of these have founded Great Kingdoms, and these Kingdoms now seek to explore and expand into this wilderness. Already old greeds have returned as power and wealth grow in disparity. Already the old fears have returned as humanity creeps closer to the dark forests and cursed wastelands where mighty spirits dwell. Already the old ways have returned as the ghosts of the past offer their corrupted wisdom to the living.
+
+Humanity has a part to play in the healing of the world. But their fate is uncertain. Many have learned the lessons of The Old War and seek to live in harmony with the world and each other. But not all. This is a tipping point.
+
+What part will you play?
+
+## Lore Themes
+This game is designed to provide the fun of dangerous adventure and noble heroism. The Lore provides a melancholy backdrop full of old wrongs to set right. It casts the conflicts in the setting not as between opposing camps of good and evil, but as between peoples of good intentions and contrasting goals. Players may have many opponents without having many real enemies.
+
+This makes space within the game for a form of noble heroism, which should be understood as a form of heroism based more on the strength of virtues than the virtue of strength. Empathy is one of the highest virtues and noble heroism elevates it to one one of the highest strengths. Protagonists can defeat or overcome an Antagonist without needing to hate them or kill them. 
+
+Everyone in this setting is deserving of empathy. Everyone in this setting experiences some degree of suffering. In many cases, the people who act the worst are the ones who suffer the most and are therefore the most deserving of empathy even as you seek to stop them. If you can, heal them. It is easier to kill than to heal. Virtue is rarely the easiest path.
+
+Distinctions can be drawn between an antagonist and a campaign "villain" though. Villians are broken people with the power, influence, and desire to spread misery through their words and deeds. 
+
+Some are so wounded that they become monsters. Some see cruelty and violence as not merely necessary, but virtuous. Some have such a warped definition of 'good' that they must be prevented from accomplishing their goals. Sometimes their personal influence is so great, and the harm they inflict is so grievous, that even noble heroes will decide that killing the villain is the only solution they can accomplish. It is easier to kill than to heal, and sometimes healing the villain is beyond your ability. But this should not be seen as righteous or virtuous. It may be necessary, but it is tragic. Empathy is how a noble hero understands the choices they have to make or what sides they take. You can imagine what the hardest choice for such a hero would be. The hardest choice for any ethical system. Who lives and who dies?
+
+Do not make that choice lightly.
 
 # Shadow as a Core Theme
 Shadow is an allegory for depression. This is the core theme of the setting and the core struggle, under all the other procedural struggles, is the metanarrative battle against the shadow. Places that create misery are places where the shadow lies. People who live in misery live under the shadow. 
@@ -86,6 +106,12 @@ Players can heal a disconnect to their own work by adventuring for things that t
 ## Fate
 Hope is essential for maintaining a positive worldview and keeping the shadow away. Fates are not unchangeable. But we cannot change our Fates ourselves. To change the Date of humanity will take the labor of all humanity.
 
+Adventurers provide a hopeful future for others by showing that the darkness can be pushed back and that humanity can find a way to survive in harmony with the world. They can also cause great harm by falling to shadow and corruption themselves. This helps to write a few fate for humanity.
+
+Players cannot change their own Fate, but I think we should let our Fates be changed by others. I think that is an interesting narrative choice. So you can only change your fate through your relationship with others. That drives people together and makes a very interesting idea central to how you interact with Fate.
+
+You have no control over who lives, who dies, who tells your story. But our purpose in life, our reason for being, our predestined purpose, is to live for each other and to be generous and good. Your fate was never merely your Fate. We are all interwoven.
+
 ## The Shadow as The Demon-Haunted World
 * Demon-Haunted World, with a Light in the Darkness
 * * Light is wisdom, science, compassion, community, and virtue. Light calls people together and banishes fear and ignorance (lanterns and lightsabers are ways to 'carry the light' to dark places and serve as ways to call people to you, to rally them to you in dark times, to let them know that you are there and stand with them. Lightsabers would be less a weapon than a statement of purpose, to be a rallying point for those seeking the light)
@@ -105,7 +131,6 @@ Hope is essential for maintaining a positive worldview and keeping the shadow aw
 * * Demons do not possess people, but people can let in the demons and be guided by them, like Theodan was. Demons are 'full of knowledge' but that knowledge is wrong, unlike the knowledge of good spirits
 * * The Demons do not 'possess' or rule the world, they merely 'haunt' it
 * * Most 'Bad Opinions' are held by Good People (but you must still defend other good people from the effects of bad actions made from bad opinions) so most Demons are held by Good People too. You can reject even good people and side against them without hating them. You need to choose what you let other people do, too
-
 
 ## Kindness is Harmony and Virtue
 * Fantasy of Ultimate Purpose
