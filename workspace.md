@@ -14,7 +14,7 @@ Humanity has a part to play in the healing of the world. But their fate is uncer
 
 What part will you play?
 
-## Lore Themes
+### Lore Themes
 This game is designed to provide the fun of dangerous adventure and noble heroism. The Lore provides a melancholy backdrop full of old wrongs to set right. It casts the conflicts in the setting not as between opposing camps of good and evil, but as between peoples of good intentions and contrasting goals. Players may have many opponents without having many real enemies.
 
 This makes space within the game for a form of noble heroism, which should be understood as a form of heroism based more on the strength of virtues than the virtue of strength. Empathy is one of the highest virtues and noble heroism elevates it to one one of the highest strengths. Protagonists can defeat or overcome an Antagonist without needing to hate them or kill them. 
