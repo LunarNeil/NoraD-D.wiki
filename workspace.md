@@ -84,7 +84,7 @@ Players can heal the disconnection between workers and their work by helping to 
 Players can heal a disconnect to their own work by adventuring for things that they believe in.
 
 ## Fate
-Hope is essential for maintaining a positive worldview and keeping the shadow away.
+Hope is essential for maintaining a positive worldview and keeping the shadow away. Fates are not unchangeable. But we cannot change our Fates ourselves. To change the Date of humanity will take the labor of all humanity.
 
 ## The Shadow as The Demon-Haunted World
 * Demon-Haunted World, with a Light in the Darkness
