@@ -1,14 +1,14 @@
 
 # Lore
-In the beginning long ago, Humanity ruled the heavens. But they were not content. Disparity arose and Humanity was divided. The shadow of greed, hate, and ignorance fell over Humanity, and the Heavens went to war.
+In the beginning, Humanity flourished and ruled the heavens. They fashioned a world in their image and filled it with all the good things, plants, and animals. Great Kingdoms spread across the world. For a time it was good and all spirits lived in Harmony. But greed, hate, and ignorance crept into the hearts of men. Harmony was broken and disparity emerged. Heaven was divided, and they divided the world into mirror their divisions, and the shadow fell across Humanity. And so the Heavens went to war.
 
 Humanity ended The Old War one thousand years ago when they called down the Sun and burned the world.
 
-The world was broken and wounded. Corruption spread as the spirits of the land died, replaced by a spreading wasteland. The air, land, and sea were turned to poison, and great darkness fell over the world. The Old Kingdoms were sundered and monsters arose. Humanity retreated and was forgotten by the world.
+The world was broken and the spirits of the world were corrupted by Humanity's hate and violence. Barren wasteland spread from the wounds of the war. The air, land, and sea were turned to poison. The Old Kingdoms were sundered and monsters arose. Humanity to dark places above and below and was forgotten by the world.
 
-Much time has passed since then. The world remains cursed by The Old War but green fields have begun to bury the Old Kingdoms. Darkness is lifting and hope is returning. Life is returning to the world.
+Much time has passed since then. The world remains cursed by The Old War but the wounds have begun to heal. Green fields now spread to bury the bones of the Old Kingdoms. The shadow is lifting and hope is returning. Life is returning to the world.
 
-With this has come an explosion of human expansion. From scattered enclaves of human survivors have risen new peoples. Some of these have founded Great Kingdoms, and these Kingdoms now seek to explore and expand into this wilderness. Already old greeds have returned as power and wealth grow in disparity. Already the old fears have returned as humanity creeps closer to the dark forests and cursed wastelands where mighty spirits dwell. Already the old ways have returned as the ghosts of the past offer their corrupted wisdom to the living.
+With this has come an explosion of human expansion. From scattered enclaves of human survivors have risen new peoples. Some of these have founded Great Kingdoms once again, and they already begin to spread across the world. Already old greeds have returned as power and wealth grow in disparity. Already the old fears have returned as humanity creeps closer to the dark forests and cursed wastelands where mighty spirits dwell. Already the old ways have returned as the ghosts of the past offer their corrupted wisdom to the living.
 
 Humanity has a part to play in the healing of the world. But their fate is uncertain. Many have learned the lessons of The Old War and seek to live in harmony with the world and each other. But not all. This is a tipping point.
 
