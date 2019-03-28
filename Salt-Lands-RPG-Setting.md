@@ -21,17 +21,16 @@
 
 
 * -----
-* -----
-* -----
 * **Physical Traits**
-* Species
-* Age
-* Size
-* Aspect
-* Might
-* Agility
-* Armor 
-* Move
+* Species (what special physical traits do you automatically have)
+* Age (how much of life you probably banged into by now)
+* Size (bulk gives advantages in equal tests of shoving and disadvantages to equal tests of speed)
+* Appearence (good looks are unimportant but valuable and maybe it should be a trait of sorts)
+* Might (muscles used to shove)
+* Agility (muscles used for speed)
+* Stamina (muscles used over and over)
+* Move (expected range of movement in a given timeframe)
+* Special Rules (any deviation from the expected rules, such as water-breathing or such)
 * -----
 * **Social Decisionmaking Traits**
 * Culture
@@ -45,6 +44,7 @@
 * **Narrative Traits**
 * Story
 * Fate
+* Luck
 * Renown
 * Motives
 * Personality
@@ -57,8 +57,8 @@
 * Cunning
 * Wisdom
 * Knowledge
-* Skills
 * Leadership
+* Skills
 * -----
 * **Positivity Points**
 * Will
@@ -86,13 +86,12 @@
 * Stances (all, including social focus stances or intellectual focus stances)
 * -----
 * **Drama Points**
-* Luck
+* Luck Points
 * Inspiration
 * Confidence
 * Action Points
 * -----
-* -----
-* -----
+
 
 ## Roles/Class Hybrid
 * Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
