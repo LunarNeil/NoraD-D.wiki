@@ -18,18 +18,22 @@
 * ========================
 * [[Historical Locations]]
 * [[Major Current Setting Locations]]
+
+
 * -----
 * -----
 * -----
-* -----
+* **Physical Traits**
 * Species
 * Age
 * Size
 * Aspect
 * Might
 * Agility
+* Armor 
 * Move
 * -----
+* **Social Decisionmaking Traits**
 * Culture
 * Class
 * Norms
@@ -38,20 +42,54 @@
 * Inner Nature
 * Honor
 * -----
+* **Narrative Traits**
 * Story
 * Fate
 * Renown
+* Motives
 * Personality
 * Charisma
 * Heart
 * Shadow
 * -----
+* **Mental Traits**
 * Wits
 * Cunning
 * Wisdom
 * Knowledge
 * Skills
 * Leadership
+* -----
+* **Positivity Points**
+* Will
+* Courage
+* Resolve
+* Hope
+* Empathy
+* Resilience
+* -----
+* **Negativity Points**
+* Cynicism
+* Weariness
+* Misery
+* Corruption
+* -----
+* **Action Limits**
+* Speed
+* Poise
+* Health
+* Stamina
+* Fatigue
+* -----
+* **Awareness Level** 
+* Perception
+* Stances (all, including social focus stances or intellectual focus stances)
+* -----
+* **Drama Points**
+* Luck
+* Inspiration
+* Confidence
+* Action Points
 * -----
 * -----
 * -----
