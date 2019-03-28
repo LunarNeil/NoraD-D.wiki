@@ -18,7 +18,43 @@
 * ========================
 * [[Historical Locations]]
 * [[Major Current Setting Locations]]
-
+* -----
+* -----
+* -----
+* -----
+* Species
+* Age
+* Size
+* Aspect
+* Might
+* Agility
+* Move
+* -----
+* Culture
+* Class
+* Norms
+* Virtues
+* Vices
+* Inner Nature
+* Honor
+* -----
+* Story
+* Fate
+* Renown
+* Personality
+* Charisma
+* Heart
+* Shadow
+* -----
+* Wits
+* Cunning
+* Wisdom
+* Knowledge
+* Skills
+* Leadership
+* -----
+* -----
+* -----
 
 ## Roles/Class Hybrid
 * Scholar **Savior** - healing skills, restoration, curing, protection, buffs, negation, teamwork
