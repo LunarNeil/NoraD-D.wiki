@@ -22,24 +22,21 @@
 
 * -----
 * **Physical Traits**
-* Species (what special physical traits do you automatically have)
-* Age (how much of life you probably banged into by now)
-* Size (bulk gives advantages in equal tests of shoving and disadvantages to equal tests of speed)
-* Appearence (good looks are unimportant but valuable and maybe it should be a trait of sorts)
-* Might (muscles used to shove)
-* Agility (muscles used for speed)
-* Stamina (muscles used over and over)
+* Species
+* Age
+* Condition (generic strength and fitness and default stamina pool)
 * Move (expected range of movement in a given timeframe)
 * Special Rules (any deviation from the expected rules, such as water-breathing or such)
+* Physical Trait Tags: Size, Might, Agility, Appearance, Etc
 * -----
-* **Social Decisionmaking Traits**
+* **Cultural Traits**
 * Culture
-* Class
-* Norms
-* Virtues
-* Vices
-* Inner Nature
-* Honor
+* Rank (class or cultural status)
+* Virtues (things approved by the culture)
+* Vices (things disapproved by the culture)
+* Points (such as honor)
+* Beliefs
+* Cultural Trait Tags: Rituals, Virtues, Vices, Etc
 * -----
 * **Narrative Traits**
 * Story
@@ -58,7 +55,10 @@
 * Wisdom
 * Knowledge
 * Leadership
-* Skills
+* -----
+* **Skills**
+* Leadership
+* ...and other skills
 * -----
 * **Positivity Points**
 * Will
