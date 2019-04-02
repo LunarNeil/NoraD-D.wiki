@@ -1,8 +1,37 @@
+## Core Mechanic
 * D6 Dicepool System
-* Characters use dice to determine the degree of success or failure they experience when trying to overcome an obstacle, contest an action, or exceed their limitations.
-* Dice Pools are rolled and every die over a certain number is a success. Players apply the success number against the challenge number of the task, conflict, or scene and the result is scored on the Margin of Success slider. 
+* Dice are used to "fairly" resolve the result of actions that are possible, interesting, and unpredictable.
+* Players may be asked to roll dice when their characters try to overcome obstacles, oppose an action, or exceed their limitations.
+* Players can roll multiple dice at once. The number of dice rolled at once is called the dice pool.
 * Players draw dice for their pools from Character abilities and internal or external motivations.
 * Players can add additional dice to their pools by escalating the Conflicts/Tensions of the scene or by adding new Conflicts/Tensions to the scene using the 'Stakes and Wagers' mechanic.
+
+### Taking Actions
+* Players initiate the actions of their character. GMs initiate the actions of other characters.
+* Actions must meet the criteria of possible, interesting, and unpredictable before they require a roll.
+* When an action meets these criteria, the GM will call for a roll to 'resolve' the contested action.
+* Actions which cannot be contested, are beyond the scope of possibility or believability, or would not yield an interesting result, are all examples of actions that should not be rolled, but simply decided as successful or not based upon the judgment of the GM. 
+
+### Resolving Contested Actions
+* Players and GMs each have a role in establishing the parameters for a contested action resolution.
+* GMs determine how risky or dangerous an action, problem, or scene is.
+* Players may determine what are 'reasonable' solutions to the problems the DM put to them.
+* GMs determine what consequences are 'reasonable' given the solutions or actions the Players suggest.
+* Players may raise or lower the Stakes and negotiate with the GM to make an acceptable wager.
+* GMs set the challenge number of the contest.
+* Players draw their dice pool and roll to resolve the contested action.
+* Players and GMs compare the number of successes against the challenge number and determine how 'effective' the action is and what consequences follow as a result.
+
+### Margins of Success
+The premise of the Margin of Success slider is to encourage characters to attempt 'more dramatic' and ambitious actions by scoring some partial failures as a mundane 'consolation' success. Systems that only yield 'pass/fail' results or only score 'levels of success' above a basic attempt will tend to encourage players to make conservative action choices even when the situation favors them or allows for high drama.
+
+By comparison, the Margin of Success slider encourages players to stack dice and call for ambitious attempts that yield middling success, triumphant success, or dramatic hubristic failures that contribute to the cinematic flow of action and can resolve conflicts more quickly. The amount of success or failure, as well as the degree of success versus failure, gives the result of actions more room for description.
+
+It also opens the system for strategic play. Calling for grand actions with a lot of extra drama dice certainly evokes an emotional warrior like Luke in RotJ, each enraged swipe of the sword intended to lop off the head of their opponent. On the defense, calling for simple actions with just your skill dice used would evoke a tightly controlled warrior, like Vader at the end of that fight, focused entirely on defending and outlasting their foe and never over-committing to any action that could be exploited.
+
+Player attitude would influence if you want to have huge swingy results or a narrow range of possibilities. More dice is better, sometimes, but it could also be worse. I think that leads to interesting character play, as well as interesting player strategy, which highlights character differences in a way that remains flexible and responsive to the motivations, mood, and situations at play in any given scene or conflict.
+
+## Scene Design
 * Scenes always have a Central Conflict/Tension which establishes the price of failure. Scenes begin with a low cost of failure and increase it as players escalate or add conflicts.
 * Players have skill pools which represent their capabilities in various categories of procedural obstacle resolution.
 * Players and GMs can add to character pools by raising the stakes of the procedural scene or dramatic conflict.
