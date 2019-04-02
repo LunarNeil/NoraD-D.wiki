@@ -16,11 +16,11 @@
 * Players and GMs each have a role in establishing the parameters for a contested action resolution.
 * GMs determine how risky or dangerous an action, problem, or scene is.
 * Players may determine what are 'reasonable' solutions to the problems the DM put to them.
-* GMs determine what consequences are 'reasonable' given the solutions or actions the Players suggest.
-* Players may raise or lower the Stakes and negotiate with the GM to make an acceptable wager.
-* GMs set the challenge number of the contest.
+* GMs determine what challenge number is 'reasonable' given the solutions or actions the Players suggest.
+* Players may negotiate the challenge number with the GM by changing their intentions/expectations or raising Stakes.
+* GMs may agree to some, all, or none of these requests and call for the roll.
 * Players draw their dice pool and roll to resolve the contested action.
-* Players and GMs compare the number of successes against the challenge number and determine how 'effective' the action is and what consequences follow as a result.
+* GMs and Players together compare the number of successes against the challenge number and determine how 'effective' the action is and what consequences follow as a result.
 
 ### Margins of Success
 The premise of the Margin of Success slider is to encourage characters to attempt 'more dramatic' and ambitious actions by scoring some partial failures as a mundane 'consolation' success. Systems that only yield 'pass/fail' results or only score 'levels of success' above a basic attempt will tend to encourage players to make conservative action choices even when the situation favors them or allows for high drama.
