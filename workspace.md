@@ -539,6 +539,10 @@ Wraith stems from the term for wrath or writhe or wreath, all of which are terms
 * * No Social Corruptors (please no comopolitan decadent social decay peoples)
 * * Yes to otherness being expressed as okay, with strange people having ideas that are still valuable, virtuous, and noble
 * --
+* Necropolis
+* Endless Changing Forest
+* Indigenous Animalfolk? Migrant Animalfolk?
+* --
 * The Flesh
 * The Rot
 * Gross Mosquito People that provide zilch to anyone and should just be terminated
