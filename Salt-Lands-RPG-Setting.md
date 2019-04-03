@@ -1,13 +1,30 @@
 ## Core Mechanic
-* D6 Dicepool System
-* Dice are used to "fairly" resolve the result of actions that are possible, interesting, and unpredictable.
+* The Game is divided into a series of in-character scenes where characters pursue their desires and encounter barriers, questions, or competition. This forms the central conflict of the scene.
+* GMs describe the useful furniture and moving action of the scene. 
+* Players describe their character's thoughts and state the intents (goals, motives, actions, or stances, essentially) of their characters.
+* GMs set the expectations that inform any tension of unpredictability (Bribing a Captain of the Crown, who are known for their uprightness) and calls for actions.
+* Players consider and then submit their action choice.
+* GMs decide the effectiveness of these actions and describe the consequences.
+* GMs may also call for a "fair" roll of dice to determine the effectiveness of any action that is possible, unexpected, interesting, and unpredictable. The GM will describe the consequences of the action according to the result of the roll.
+* This continues until the conflict of the scene has been resolved.
+
+### Motivating Conflicts and Hooking Players
+* GMs should take care to ensure that the natural movement of action in the scene will force a player response.
+* Players are allowed to refuse a 'call to action' and the GM is not required to spoon feed them. If the Players take no actions, or take actions that do not contest or respond to the natural flow of action, then the GM is free to resolve the conflict in favor of 'the scene' and move the characters along.
+* This can sometimes happen if a player feels no investment in a scene, such as a cynical thief feeling no motive to intercede in a street stabbing, or a loner to talk to cheery adventurers in a bar. GMs who expect investment and get none can become stuck waiting for players to move themselves to the next scene. By making the adventure "come to them" you let the scene "mug" the characters and extract a concession or provoke a response.
+* If it is not clear why or how the action can focus on them then that is a sign that the action is 'unmotivated' and should be given a stronger connection to the characters. The action of the scene, driven by the conflict, should push into the characters in some way that they have to yield to it and lose something or push back and win something, such as a positive revelation or progression or whatever. See the Cantina Scene with Han Solo for reference: Luke and Ben go there because they need a disreputable captain, and because they are desperate. Luke the obvious mark is mugged, and Ben revealed to be a badass, because they went to a seedy bar full of desperate and disreputable criminals. That feels motivated! Furthermore, the interaction with Han makes sense because Han is deeply in debt and chased by bounty hunters. He plays it confidently but we realize he is desperate as well, and he gets himself into trouble because he needs the money.
+
+### When to Roll
 * Players may be asked to roll dice when their characters try to overcome obstacles, oppose an action, or exceed their limitations.
-* Players can roll multiple dice at once. The number of dice you can at once is called the dice pool.
-* Players do not have to roll their entire dice pool.
+* GMs are encouraged to utilize 'passive skills' for mundane checks and employ "Yes, and/but" narrating techniques to limit rolling and encourage scene progression.
+
+### Dicepools
+* D6 Dicepool System
 * Players draw dice for their pools from character abilities and internal or external motivations.
+* Players do not have to roll their entire dice pool.
 * Players can add additional dice to their pools by escalating the Conflicts/Tensions of the scene or by adding new Conflicts/Tensions to the scene using the 'Stakes and Wagers' mechanic.
-* Players may be required to use additional dice from character traits in some situations.
 * Resolutions for contested actions are not truly random. Resolutions correspond to a range of 'expected outcomes' determined by the stakes of the conflict and the themes of the campaign. These parameters work to keep outcomes appropriate for the tone of the scene and give players an opportunity to moderate their risk in proportion to their interest or involvement in the scene.
+* Players may be required to use additional dice from character traits in some situations.
 
 ### Scene Design and Campaign Structure
 * Scenes are designed around a central conflict/tension relevant to the characters. Scenes may be conventional puzzles and fights, or they can be moments of exposition, or reflection, or amusement. The different kinds of scenes correspond, in a storytelling structure, to the different kind of 'narrative beats' that make up a story. Each kind of narrative beat focuses on different kinds of conflicts/tensions and challenges characters in different ways. Scenes should obey unity of action, meaning that it should focus on one principal action or mode of action. One fight through a room full of monsters in a dungeon a good example of a single scene. If that room had a puzzle to solve after the monsters were dead then the puzzle solving action would be a separate scene. However, if the characters fought through a few rooms without a break or change in the stakes then that could be seen as one long fight scene. See the fight scene from They Live for reference.
