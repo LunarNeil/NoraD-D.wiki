@@ -366,6 +366,7 @@ Wraith stems from the term for wrath or writhe or wreath, all of which are terms
 * Broken Tropes
 
 ## Social Tensions
+* Fast Travel Hubs
 * Power Imbalanced Hierarchy and Social Class
 * * Warrior Culture as a way to reinforce and subvert power imbalances. Challenging a foe is a respectful way to begin an attempt to murder them. Call out your name, rank or title or allegiance, and whatever claim gives you the right to challenge them. They more or less have to fight you or dismiss your claim to maintain honorable status then.
 * Social Webs
@@ -393,6 +394,9 @@ Wraith stems from the term for wrath or writhe or wreath, all of which are terms
 * * Harmony is good and virtuous (not balance, harmony is working as a good steward of your land)
 
 ## Magic
+* Storytelling is Magic
+* Belief is Magic
+* Magic is the language of Power
 * Magic is an expression for the power of our connected ability (made through imagination, belief, and conviction, or effort)
 * * Magic usage cost modifiers: simpler effects, shorter effects, and faster effects are cheaper. Favor limited expressions of magic--if it does just one thing in a simple way, it's cheaper. This should let it get used, but let it be truly fantastic when people do something 'expensive' with their effects
 * * Oppression is a form of power, and the powerful don't get oppressed. Mages who have great innate power would become oppressors or part of the higher valued parts of society, not the oppressed or enslaved. Make sure that innate magic is used more like class or title, that earned magic is more like fame or money, and that traded-for magic is more like an allegiance or alliance. Very little magic should come from 'pure learning' but what does should be similar to other forms of wisdom, philosophy, or science
