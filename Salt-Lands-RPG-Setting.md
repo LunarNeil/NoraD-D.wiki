@@ -6,7 +6,7 @@
 * This continues until the core conflict of the scene has been resolved.
 * GMs should push characters toward conflicts with interesting stakes and meaningful consequences for the story.
 * Players should seek or avoid conflicts that help them change the world, change their character, and tell the story they want.
-
+* GMs should be mindful to preserve the 'momentum' of a sequence. Everything the characters encounter should either raise questions, reveal answers, raise the tension, provoke a conflict, or condition a response. Characters should continue moving closer to a final resolution or confrontation no matter what they do, and players should feel this sense of movement. Dice should never be used in a situation where failure stops progress. Characters are not invulnerable, but death has to be earned. Characters have to die in a way that is specific to them, or because the stakes are life and death, or because it fits the tone of the scene. Climatic showdowns provide situations that satisfy all three of these, and there is nothing unreasonable about expecting your character to live until the next big showdown.
 ## Conflict Resolution
 * The most important question when resolving player intents is "What could we reasonably expect to happen?"
 * GMs should give players the information they need to set their expectations properly.
