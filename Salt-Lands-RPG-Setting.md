@@ -11,6 +11,7 @@
 * The most important question when resolving player intents is "What could we reasonably expect to happen?"
 * GMs should give players the information they need to set their expectations properly.
 * GMs are encouraged to use colorful descriptions and exposition avoid ambiguity in any situation where character options are limited.
+* GMs should also make sure to establish the tone, themes, and expectations of the setting and campaign with the players before the game starts. Players should talk with the GM about the expectations for their characters as well. Knowing what is reasonable is hugely important.
 * Players are strongly encouraged to state their character thoughts and intents before declaring character actions. Actions should be considered 'live ammo' at all times, while character thoughts and intents can be negotiated.
 * Characters acting with a reasonable expectation of success should succeed unless something interesting is at stake.
 * Characters acting with a reasonable expectation of failure should fail unless something interesting is at stake.
