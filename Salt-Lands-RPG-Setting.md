@@ -1,11 +1,9 @@
 ## Core Mechanic
 * The Game is divided into a series of in-character scenes where characters pursue their desires and encounter barriers, questions, or competition. This forms the central conflict of the scene.
-* GMs describe the useful furniture and moving action of the scene. 
+* GMs set the expectations that inform any tension of unpredictability (Bribing a Captain of the Crown, who are known for their uprightness) and describe the useful furniture and moving action of the scene.
 * Players describe their character's thoughts and state the intents (goals, motives, actions, or stances, essentially) of their characters.
-* GMs set the expectations that inform any tension of unpredictability (Bribing a Captain of the Crown, who are known for their uprightness) and calls for actions.
-* Players consider and then submit their action choice.
-* GMs decide the effectiveness of these actions and describe the consequences.
-* GMs may also call for a "fair" roll of dice to determine the effectiveness of any action that is possible, unexpected, interesting, and unpredictable. The GM will describe the consequences of the action according to the result of the roll.
+* GMs allow this intent and describe the effectiveness or contest the action and call for rolls.
+* Contested Actions use a "fair" roll of dice to determine the effectiveness of any action that is possible, unexpected, interesting, and unpredictable. The GM will describe the consequences of the action according to the result of the roll.
 * This continues until the conflict of the scene has been resolved.
 
 ### Motivating Conflicts and Hooking Players
